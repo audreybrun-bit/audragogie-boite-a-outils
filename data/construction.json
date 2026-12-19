@@ -1,0 +1,10 @@
+{
+  "construitLe": "2026-12-19T12:53:59",
+  "script": "construire_site.py v1.2",
+  "donneesGenereesLe": "2026-12-19",
+  "outils": 63,
+  "gabaritsDocx": 63,
+  "gabaritsMd": 63,
+  "schemasSvg": 31,
+  "schemasDansWord": 0
+}

@@ -1,0 +1,789 @@
+{
+  "meta": {
+    "genereLe": "2026-12-19",
+    "source": "Outils.xlsx, onglet Sources_jalon3",
+    "script": "convertir_excel.py v1.6",
+    "nombre": 71
+  },
+  "items": [
+    {
+      "code": "BASE",
+      "reference": "Base_auteurs.xlsx (version du 15/12/2026, lot 1 reporté), onglets Base_auteurs et Étiquettes",
+      "fichier": "Base_auteurs.xlsx",
+      "nature": "Base du projet",
+      "remarque": "Les fiabilités A, B, C et les statuts de citation de la base s'appliquent.",
+      "luLe": "15/12/2026",
+      "documents": []
+    },
+    {
+      "code": "FAO",
+      "reference": "FAO. (2012). Méthodologies pour le développement de cours e-learning : un guide pour concevoir et élaborer des cours d'apprentissage numérique. FAO. ISBN 978-92-5-207097-9",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/z.Methodo_elearning_FAO.pdf",
+      "nature": "Guide",
+      "remarque": "La page de titre indique « Rome, 2011 » et la mention « © FAO 2012 » : année à trancher. Pages citées = numéros imprimés.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-179"
+      ]
+    },
+    {
+      "code": "UTT",
+      "reference": "Université de Technologie de Troyes, Centre d'Innovation Pédagogique. ([s. d.]). Guide 03 : le guide de la scénarisation pédagogique e-learning (version 1.1)",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/03Guide de la scénarisation pédagogique e-learning UTT .pdf",
+      "nature": "Guide",
+      "remarque": "Date NON TROUVÉE dans le fichier.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-178"
+      ]
+    },
+    {
+      "code": "LANARES",
+      "reference": "Lanarès, J., Laperrouza, M., & Sylvestre, E. (2023). Design pédagogique. Presses polytechniques et universitaires romandes. https://doi.org/10.55430/8015VA01",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Design_pedagogique__ed1_v1 1.pdf",
+      "nature": "Primaire",
+      "remarque": "Auteurs absents de Base_auteurs. Pages citées = numéros imprimés.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-172",
+        "DOC-169"
+      ]
+    },
+    {
+      "code": "BASQUE",
+      "reference": "Basque, J. (2007). L'élaboration du scénario pédagogique (Texte 441, cours EDU 1030). Télé-université",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/2.5.Basque J.Elaboration du scenario.pdf",
+      "nature": "Primaire",
+      "remarque": "Auteure absente de Base_auteurs.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-173"
+      ]
+    },
+    {
+      "code": "BENHENDA",
+      "reference": "Ben Henda, M. (2021). Guide d'un projet de formation hybride ou entièrement à distance. Agence universitaire de la Francophonie. Licence CC BY 4.0",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/z..Guide-HYBRIDE_22012021.pdf",
+      "nature": "Guide",
+      "remarque": "La typologie des formations hybrides y est attribuée à S. Leblanc, sans référence complète.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-174"
+      ]
+    },
+    {
+      "code": "CPU",
+      "reference": "Centre de pédagogie universitaire, Université de Montréal. (2020, juin). Taxonomies",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/3.1.Taxonomies_repartition par domaine.CPU.pdf",
+      "nature": "Guide",
+      "remarque": null,
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-228"
+      ]
+    },
+    {
+      "code": "SDPI",
+      "reference": "Service du développement pédagogique et institutionnel. (2012, janvier). Les méthodes pédagogiques en fonction du niveau taxonomique des habiletés à développer",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/3.2.activites_en_fonction_du_niveau_taxonomique 1.pdf",
+      "nature": "Guide",
+      "remarque": "Établissement NON TROUVÉ dans le fichier.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-229"
+      ]
+    },
+    {
+      "code": "TAXO-COMP",
+      "reference": "Tableau de comparaison des taxonomies de Bloom, Anderson & Krathwohl et SOLO",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/3.3.tableau comparaison des taxonomie de bloom.pdf",
+      "nature": "Synthèse",
+      "remarque": "Non signé ; renvoie à des sources numérotées [1] à [5] sans bibliographie.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-075"
+      ]
+    },
+    {
+      "code": "MODELES-SCENARIO",
+      "reference": "Modèles de scénario « classique » et « à distance » (19 colonnes, guide de complétion)",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Modele scenario classique perso.xlsx ; Modele scenario à distance perso.xlsx",
+      "nature": "Support",
+      "remarque": "Les deux fichiers ont un contenu identique.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-230",
+        "DOC-231"
+      ]
+    },
+    {
+      "code": "TRAME-PROUST",
+      "reference": "Proust-Androwkha, S. Modèle de trame de scénario pédagogique d'une séquence de formation",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Modele_trame_scenario-pedagogique Sonia Proust.A.xlsx",
+      "nature": "Support",
+      "remarque": "Date NON TROUVÉE.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-232"
+      ]
+    },
+    {
+      "code": "PERAYA-PELTIER",
+      "reference": "Peraya, D., & Peltier, C. Ingénierie pédagogique : vingt fois sur le métier remettons notre ouvrage… https://doi.org/10.4000/dms.4817",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Pernin Ingénierie pédagogique.pdf",
+      "nature": "Primaire",
+      "remarque": "Le nom du fichier attribue ce texte à Pernin : c'est un article de Peraya & Peltier. Année à relever dans l'article. La « synthèse » associée (Pernin ingenierie centrée scenario synthese_.pdf) n'est pas signée.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-089",
+        "DOC-088"
+      ]
+    },
+    {
+      "code": "INTERVIEW-PERNIN",
+      "reference": "Notes sur l'intervention de J.-P. Pernin, journée « Scénarisation pédagogique multimédia », 29 mai 2012",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/2.2.Interview_Pernin.pdf",
+      "nature": "Support",
+      "remarque": "Notes de visionnage, pas un texte de l'auteur.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-233"
+      ]
+    },
+    {
+      "code": "VACARESSE",
+      "reference": "Notes sur l'interview de S. Vacaresse, « Pourquoi l'IA ne remplacera PAS les concepteurs pédagogiques » (vidéo YouTube)",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/2.3 Interview vacaresse sylvain IA.pdf",
+      "nature": "Support",
+      "remarque": "Notes de visionnage ; Vacaresse est en fiabilité C dans la base.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-062"
+      ]
+    },
+    {
+      "code": "ACCESS-CHECK",
+      "reference": "Checklist Accessibilité numérique : vérifiez les bonnes pratiques d'accessibilité sur votre site web",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Checklist Accessibilité numérique.pdf",
+      "nature": "Guide",
+      "remarque": "Éditeur et date NON TROUVÉS ; s'appuie sur WCAG 2.1 et RGAA 4.1.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-234"
+      ]
+    },
+    {
+      "code": "WCAG-13",
+      "reference": "Les 13 règles WCAG 2.2",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/les 13 règles WCAG 2.2.pdf",
+      "nature": "Synthèse",
+      "remarque": "Non signé ; sources numérotées sans bibliographie. À vérifier sur le site du W3C.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-235"
+      ]
+    },
+    {
+      "code": "IMAGES-RGAA",
+      "reference": "Grille mémo Images & alternatives, RGAA 1.3 et 1.4 (mise à jour du 26 janvier 2026)",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Grille Mémo - Images Alternatives rgaa.pdf",
+      "nature": "Synthèse",
+      "remarque": "Auteur NON TROUVÉ ; chiffres d'impact non sourcés.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-236"
+      ]
+    },
+    {
+      "code": "BASTIEN-SCAPIN",
+      "reference": "Bastien, J. M. C., & Scapin, D. L. (1993). Critères ergonomiques pour l'évaluation d'interfaces utilisateurs (version 2.1) (Rapport technique n° 156). INRIA",
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/Bastien Scapin .pdf",
+      "nature": "Primaire",
+      "remarque": "Le résumé annonce 9 critères principaux, le sommaire en liste 8.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-237"
+      ]
+    },
+    {
+      "code": "TEST-UTIL",
+      "reference": "Test Utilisateurs, module Ergonomie et UX design, M2 IPM",
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/Test Utilisateurs.pdf",
+      "nature": "Support",
+      "remarque": "Auteur et date NON TROUVÉS. Sections citées par leur numéro (§).",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-238"
+      ]
+    },
+    {
+      "code": "SUS",
+      "reference": "System Usability Scale, traduction de Gronier & Baudet (2021), avec références Brooke (1996) et Bangor et al. (2009)",
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/SUS_GRONIER_BAUDET_2021.pdf",
+      "nature": "Support",
+      "remarque": "Annonce 7 qualificatifs, en liste 6.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-182"
+      ]
+    },
+    {
+      "code": "SKETCH",
+      "reference": "Du sketch au prototype : les niveaux de fidélité en design d'interface",
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/Du sketch au prototype les niveaux de fidélité en design d’interface.pdf",
+      "nature": "Support",
+      "remarque": "S'appuie sur des pages web (blogs).",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-239"
+      ]
+    },
+    {
+      "code": "ETAPES-UI",
+      "reference": "Tableau des étapes de conception UI",
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/Tableau étape de conception UI.pdf",
+      "nature": "Support",
+      "remarque": null,
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-240"
+      ]
+    },
+    {
+      "code": "MOODBOARD",
+      "reference": "Le Moodboard, module Design UX-UI, IPM session 2025-2027",
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/3.Cours_Moodboard.pdf",
+      "nature": "Support",
+      "remarque": null,
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-241"
+      ]
+    },
+    {
+      "code": "UX-UI",
+      "reference": "Interface utilisateur, module Ergonomie et UX design",
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/1.Interface Utilisateur.pdf",
+      "nature": "Support",
+      "remarque": null,
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-242"
+      ]
+    },
+    {
+      "code": "FORMATS-TICE",
+      "reference": "Tableau des formats TICE",
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/Tableau des formats TICE.pdf",
+      "nature": "Support",
+      "remarque": "Références des auteurs cités incomplètes.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-198"
+      ]
+    },
+    {
+      "code": "RABARDEL",
+      "reference": "Rabardel, P. (1995). Qu'est-ce qu'un instrument ? Appropriation, conceptualisation, mises en situation",
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/9.rabardel_1995_quest-ce_quun_instrument 2025_10_15 06_49_01 UTC.pdf",
+      "nature": "Primaire",
+      "remarque": "Référence de revue à compléter.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-243"
+      ]
+    },
+    {
+      "code": "FLANDIN-MODELE",
+      "reference": "Modèle de synopsis (d'après Flandin et al.)",
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Modele synopsis_Flandin.pdf",
+      "nature": "Support",
+      "remarque": "Référence complète de l'article (2009) dans « Flandin et al, 2009, analyse du travail pour la formation synopsis dactivité.pdf ».",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-244"
+      ]
+    },
+    {
+      "code": "NOTES-DP",
+      "reference": "Conception de formation et simulation (page Moodle de M. Hoarau et synthèses d'articles)",
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/cours Conception de formation et simulation.docx",
+      "nature": "Synthèse",
+      "remarque": "Synthèses d'articles non signées : chaque point est à vérifier dans l'article original.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-245"
+      ]
+    },
+    {
+      "code": "BECERRIL",
+      "reference": "Becerril-Ortega, R. (2016). Pratiques de simulation dans la formation technologique. Recherche et formation, 82, 31-46. https://doi.org/10.4000/rechercheformation.2661",
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Becerril Ortega, 2016, Pratiques de simulation dans la formation technologique.pdf",
+      "nature": "Primaire",
+      "remarque": "Auteure absente de Base_auteurs.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-176",
+        "DOC-175"
+      ]
+    },
+    {
+      "code": "CHAUVIER",
+      "reference": "Chauvier, S. (2008). Simuler et faire simuler. Revue philosophique de la France et de l'étranger, 133(3), 279-286. https://doi.org/10.3917/rphi.083.0279",
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Chauvier, 2008, Simuler et faire simuler.pdf",
+      "nature": "Primaire",
+      "remarque": null,
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-246",
+        "DOC-162"
+      ]
+    },
+    {
+      "code": "DROIT-5",
+      "reference": "Supports de droit d'auteur 5 à 5.3 (voir DROIT-5.1 à DROIT-5.3)",
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/",
+      "nature": "Support",
+      "remarque": null,
+      "luLe": "15/12/2026",
+      "documents": []
+    },
+    {
+      "code": "DROIT-5.1",
+      "reference": "Infographie « Les prérogatives des auteurs »",
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/5.1. droits des auteurs.pdf",
+      "nature": "Support",
+      "remarque": "Image sans texte : lue visuellement. Auteur et date NON TROUVÉS.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-247"
+      ]
+    },
+    {
+      "code": "DROIT-5.2",
+      "reference": "Infographie « Utiliser une œuvre sous Creative Commons »",
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/5.2.Creative commons.pdf",
+      "nature": "Support",
+      "remarque": "Image sans texte : lue visuellement. Auteur et date NON TROUVÉS.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-248"
+      ]
+    },
+    {
+      "code": "DROIT-5.3",
+      "reference": "Infographie « Les exceptions au droit d'auteur »",
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/5.3.exceptions du droit dauteur.pdf",
+      "nature": "Support",
+      "remarque": "Image sans texte : lue visuellement. Auteur et date NON TROUVÉS.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-249"
+      ]
+    },
+    {
+      "code": "DROIT-7",
+      "reference": "Pokée, E. Responsabilité des acteurs des nouvelles technologies (support M2 IPM, Université de Lille)",
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/7.Responsabilité des acteurs des nouvelles technologies.pdf",
+      "nature": "Support",
+      "remarque": "Date NON TROUVÉE ; mention de la « déclaration préalable » à mettre à jour.",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-250"
+      ]
+    },
+    {
+      "code": "FLYE",
+      "reference": "Flye Sainte Marie, L. ([année NON TROUVÉE]). Le storytelling pour la formation. Clic Éditions. Idées présentées par l'autrice dans le podcast Tita Libris, épisode du 19/01/2026",
+      "fichier": "https://podcast.ausha.co/tita-libris/le-storytelling-en-formation-avec-laetitia-flye-sainte-marie ; portrait : https://em-lyon.com/fr/executive/portraits/laetitia-flye-sainte-marie",
+      "nature": "Synthèse",
+      "remarque": "Source orale (podcast), pas le livre : à vérifier dans l'ouvrage. Fondatrice de Laet's Mind (2013), formatrice (portrait emlyon).",
+      "luLe": "15/12/2026",
+      "documents": [
+        "DOC-251",
+        "DOC-252"
+      ]
+    },
+    {
+      "code": "TRAME-BRUN",
+      "reference": "Trame de storytelling transmise par Brun le 16/12/2026, reconstituée à partir du programme du bootcamp « Storytelling & formation » (Laet's Mind, L. Flye Sainte Marie), complétée par le schéma narratif classique",
+      "fichier": "Message de Brun dans le projet, 16/12/2026",
+      "nature": "Synthèse",
+      "remarque": "Programme du bootcamp non retrouvé en ligne le 16/12/2026 (recherche web et fil de vérification) ; le livre n'a pas été consulté.",
+      "luLe": "16/12/2026",
+      "documents": []
+    },
+    {
+      "code": "BACHY-2010",
+      "reference": "Bachy, S., Lebrun, M., & Smidts, D. (2010). Un modèle-outil pour fonder l'évaluation en pédagogie active : impact d'une formation sur le développement professionnel des enseignants. Revue internationale de pédagogie de l'enseignement supérieur, 26(1). https://doi.org/10.4000/ripes.307",
+      "fichier": "https://journals.openedition.org/ripes/307",
+      "nature": "Primaire",
+      "remarque": "Consulté le 16/12/2026 (copie scispace) ; paragraphes cités : §11, §13, §16, §26.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-253",
+        "DOC-200"
+      ]
+    },
+    {
+      "code": "MEMO-IPM-13",
+      "reference": "Les mémos de l'IPM n° 13. (2006). Se professionnaliser en tant qu'enseignant",
+      "fichier": "https://wikicap.ulb.be/images/0/04/M%C3%A9mos_IPM_13.pdf",
+      "nature": "Guide",
+      "remarque": "Cite les cinq clés de Lebrun (informer, motiver, activer, interagir, produire) et Lebrun (2002), sans les décrire. Institution non écrite (domaine ipm.ucl.ac.be).",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-254"
+      ]
+    },
+    {
+      "code": "LEBRUN-2002",
+      "reference": "Lebrun, M. (2002). Théories et méthodes pédagogiques pour enseigner et apprendre : quelle place pour les TIC dans l'éducation ? De Boeck (2e éd. 2005, 2007)",
+      "fichier": "Non consulté",
+      "nature": "Primaire",
+      "remarque": "Référence citée par MEMO-IPM-13 ; chapitre 3 (p. 123-168) signalé par Brun, non consulté.",
+      "luLe": "16/12/2026",
+      "documents": []
+    },
+    {
+      "code": "KOLB-2005",
+      "reference": "Kolb, A. Y., & Kolb, D. A. (2005). Learning styles and learning spaces: Enhancing experiential learning in higher education. Academy of Management Learning & Education, 4(2), 193-212. https://doi.org/10.5465/amle.2005.17268566",
+      "fichier": "https://learningfromexperience.com/downloads/research-library/learning-styles-and-learning-spaces.pdf",
+      "nature": "Primaire",
+      "remarque": "Consulté le 16/12/2026 ; DOI donné par Brun, non contrôlé sur le site de l'éditeur.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-255",
+        "DOC-202"
+      ]
+    },
+    {
+      "code": "KOLB-1984",
+      "reference": "Kolb, D. A. (1984). Experiential learning: Experience as the source of learning and development. Prentice-Hall",
+      "fichier": "Non consulté",
+      "nature": "Primaire",
+      "remarque": "Référence donnée par Brun, non consultée.",
+      "luLe": "16/12/2026",
+      "documents": []
+    },
+    {
+      "code": "ALLEN-2012",
+      "reference": "Allen, M. (avec Sites, R.). (2012). Leaving ADDIE for SAM: An agile model for developing the best learning experiences. ASTD Press / ATD. ISBN 978-1-56286-711-9",
+      "fichier": "https://www.oreilly.com/library/view/leaving-addie-for/9781562867119/",
+      "nature": "Primaire",
+      "remarque": "Page éditeur (sommaire) consultée le 16/12/2026 ; le livre n'a pas été lu.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-203"
+      ]
+    },
+    {
+      "code": "RGAA-SITE",
+      "reference": "Direction interministérielle du numérique. (2023). Référentiel général d'amélioration de l'accessibilité (RGAA), version 4.1.2",
+      "fichier": "https://accessibilite.numerique.gouv.fr/",
+      "nature": "Texte de référence",
+      "remarque": "Page d'accueil consultée le 16/12/2026 : RGAA 5 annoncé pour fin 2026.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-215"
+      ]
+    },
+    {
+      "code": "WCAG22",
+      "reference": "W3C. (2024, 12 décembre). Web Content Accessibility Guidelines (WCAG) 2.2. W3C Recommendation",
+      "fichier": "https://www.w3.org/TR/WCAG22/",
+      "nature": "Texte de référence",
+      "remarque": "Consulté le 16/12/2026.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-217"
+      ]
+    },
+    {
+      "code": "EURLEX-RGPD",
+      "reference": "Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 (RGPD)",
+      "fichier": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "nature": "Texte de référence",
+      "remarque": "Notice EUR-Lex consultée le 16/12/2026 (métadonnées seulement : publication le 04/05/2016).",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-219"
+      ]
+    },
+    {
+      "code": "CNIL-CPF",
+      "reference": "CNIL. Comptes personnels de formation : que faire ? (CNIL Direct)",
+      "fichier": "https://www.cnil.fr/fr/cnil-direct/question/comptes-personnels-de-formation-que-faire?visiteur=pro",
+      "nature": "Texte de référence",
+      "remarque": "Consulté le 16/12/2026 ; vise l'employeur, renvoie aux outils CNIL généraux.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-256"
+      ]
+    },
+    {
+      "code": "CNIL-CERTIF",
+      "reference": "CNIL. Référentiel de certification des prestataires de formation à la protection des données personnelles",
+      "fichier": "https://www.cnil.fr/sites/cnil/files/atoms/files/referentiel_de_certification_des_prestataires_de_formation_a_la_protection_des_donnees_personnelles.pdf",
+      "nature": "Texte de référence",
+      "remarque": "Repéré le 16/12/2026 par recherche ; non lu en détail.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-257"
+      ]
+    },
+    {
+      "code": "BRUN-1612",
+      "reference": "Message de Brun du 16/12/2026 (notes de recherche sur Lebrun, Kolb, ADDIE + SAM, RGAA, WCAG, RGPD)",
+      "fichier": "Message dans le projet",
+      "nature": "Synthèse",
+      "remarque": "Éléments non vérifiés sauf mention contraire ; marqués « À VÉRIFIER ».",
+      "luLe": "16/12/2026",
+      "documents": []
+    },
+    {
+      "code": "RECIT-FAD",
+      "reference": "Service national du RÉCIT de la formation à distance. (2021, juillet). Concevoir en ligne… Guide de conception d'une FAD (version 4.0, document de travail). CC BY-NC-SA 4.0",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/5.Guide-de-conception-FAD_2021-07-02_V2.pdf",
+      "nature": "Support de cours",
+      "remarque": "Document de travail « en attente d'une révision linguistique ». Page imprimée = page PDF.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-204"
+      ]
+    },
+    {
+      "code": "IPEDIS",
+      "reference": "Ipedis. ([s. d.], PDF créé en 2022). 6 bonnes pratiques pour être en conformité : les clés de l'accessibilité numérique",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/6 bonnes pratiques pour être en conformité.pdf",
+      "nature": "Support de cours",
+      "remarque": "Document d'un prestataire en accessibilité. Année de publication NON TROUVÉE (seule la date de création du PDF, avril 2022, est connue). Page imprimée = page PDF − 1.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-258"
+      ]
+    },
+    {
+      "code": "PROUST-SEQ1",
+      "reference": "Proust-Androwkha, S. (2025, novembre). Généralités et séquence 1 [message de cours, scénarisation et e-learning, M2 IPM]",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/1.Généralités et séquence 1.pdf",
+      "nature": "Support de cours",
+      "remarque": "Message d'enseignante (exemple de pratique, pas une règle). 3 pages, numérotation PDF.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-259"
+      ]
+    },
+    {
+      "code": "MINIGUIDE",
+      "reference": "FOAD-SPIRIT. ([s. d.]). Le mini guide pédagogique. http://www.foad-spirit.net",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/6.mini guide pédagogique.pdf",
+      "nature": "Support de cours",
+      "remarque": "Document de formation de formateurs, sans auteur nommé ni date : NON TROUVÉS. Pages numérotées « Page X/25 ».",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-260",
+        "DOC-261"
+      ]
+    },
+    {
+      "code": "SCENA-ETAPES",
+      "reference": "La scénarisation pédagogique : les étapes clés [livre Moodle, cours IPM ALIZE, Phase 1, Scénarisation et e-learning, Université de Lille ; export du 27/11/2025]",
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/3.0.La scénarisation pédagogique cours entier .pdf",
+      "nature": "Support de cours",
+      "remarque": "Auteur non nommé dans l'export : NON TROUVÉ. 16 pages, numérotation PDF.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-262"
+      ]
+    },
+    {
+      "code": "RNQ-ANNEXE",
+      "reference": "Code du travail, annexe au chapitre VI du titre Ier du livre III de la 6e partie : référentiel national qualité, 33 indicateurs, version mise à jour le 01/11/2026 (décret n° 2026-728 du 1er août 2026), consultée sur code.travail.gouv.fr",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/annexe",
+      "nature": "Texte de référence",
+      "remarque": "Libellés résumés à partir du texte officiel (lecture par outil web), non cités mot pour mot ; à relire sur la source avant usage. Le guide de lecture officiel V10 (novembre 2026, travail-emploi.gouv.fr) n'a pas pu être ouvert : NON CONSULTÉ.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-263"
+      ]
+    },
+    {
+      "code": "CT-R6316-1",
+      "reference": "Code du travail, art. R6316-1 (7 critères qualité), mis à jour le 01/01/2021",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/r6316-1",
+      "nature": "Texte de référence",
+      "remarque": "Libellés résumés à partir du texte officiel (lecture par outil web), non cités mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-264"
+      ]
+    },
+    {
+      "code": "CT-L6353-8",
+      "reference": "Code du travail, art. L6353-8 (informations remises avant l'inscription définitive), version en vigueur au 05/12/2026 (Légifrance)",
+      "fichier": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006178215/",
+      "nature": "Texte de référence",
+      "remarque": "Libellés résumés à partir du texte officiel (lecture par outil web), non cités mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-265"
+      ]
+    },
+    {
+      "code": "CT-L6353-1-2014",
+      "reference": "Code du travail, art. L6353-1, version du 07/03/2014 au 10/08/2016 (loi n° 2014-288 du 5 mars 2014) : programme préétabli et attestation de fin de formation",
+      "fichier": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006178215/2014-11-27/",
+      "nature": "Texte de référence",
+      "remarque": "Libellés résumés à partir du texte officiel (lecture par outil web), non cités mot pour mot ; à relire sur la source avant usage. Version abrogée ; l'article en vigueur ne mentionne plus l'attestation. Base actuelle de l'attestation : NON TROUVÉE.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-266"
+      ]
+    },
+    {
+      "code": "SAMURCAY-1998",
+      "reference": "Samurçay, R., & Rogalski, J. (1998). Exploitation didactique des situations de simulation. Le Travail Humain, 61(4), 333-359",
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/2.Samurçay et Rogalski, 1998.pdf",
+      "nature": "Article scientifique",
+      "remarque": "Copie JSTOR ; pages de la revue.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-267"
+      ]
+    },
+    {
+      "code": "PASTRE-2007",
+      "reference": "Pastré, P. (2007). Analyse du travail et formation. Recherches en éducation, 4, octobre 2007. https://journals.openedition.org/ree/3899",
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/1.Pastré, 2007.pdf",
+      "nature": "Article scientifique",
+      "remarque": "Pages de la revue.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-268",
+        "DOC-269"
+      ]
+    },
+    {
+      "code": "FAIRE-EMERGER",
+      "reference": "Becerril-Ortega, R., Flandin, S., & Vidal-Gomel, C. ([s. d.]). Faire émerger le réel du travail pour concevoir la formation [introduction de numéro]. TransFormations, Recherches en éducation et formation des adultes",
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Faire émerger le réel du travail .pdf",
+      "nature": "Article scientifique",
+      "remarque": "Année et numéro NON TROUVÉS dans le fichier. Pages du PDF.",
+      "luLe": "16/12/2026",
+      "documents": [
+        "DOC-270"
+      ]
+    },
+    {
+      "code": "CT-L6113-1",
+      "reference": "Code du travail, art. L6113-1 (RNCP : trois référentiels, niveaux, blocs de compétences), mis à jour le 23/08/2019",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l6113-1",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-271"
+      ]
+    },
+    {
+      "code": "CT-L6113-6",
+      "reference": "Code du travail, art. L6113-6 (répertoire spécifique), mis à jour le 23/08/2019",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l6113-6",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-272"
+      ]
+    },
+    {
+      "code": "CT-L4141-2",
+      "reference": "Code du travail, art. L4141-2 (formation pratique et appropriée à la sécurité), mis à jour le 01/05/2008",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l4141-2",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-273"
+      ]
+    },
+    {
+      "code": "CT-L6411-1",
+      "reference": "Code du travail, art. L6411-1 (service public de la VAE), mis à jour le 23/12/2022",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l6411-1",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-274"
+      ]
+    },
+    {
+      "code": "CT-L6323-6",
+      "reference": "Code du travail, art. L6323-6 (actions éligibles au CPF), mis à jour le 27/06/2026",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l6323-6",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-275"
+      ]
+    },
+    {
+      "code": "CT-L6323-17-1",
+      "reference": "Code du travail, art. L6323-17-1 (projet de transition professionnelle), mis à jour le 16/04/2023",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l6323-17-1",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-276"
+      ]
+    },
+    {
+      "code": "CT-L6324-1",
+      "reference": "Code du travail, art. L6324-1 (période de reconversion, loi n° 2025-989 du 24/10/2025), mis à jour le 01/01/2026",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l6324-1",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-277"
+      ]
+    },
+    {
+      "code": "CT-L6313-1",
+      "reference": "Code du travail, art. L6313-1 (quatre catégories d'actions), mis à jour le 01/01/2019",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l6313-1",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-278"
+      ]
+    },
+    {
+      "code": "CT-L6353-1",
+      "reference": "Code du travail, art. L6353-1, version en vigueur, mise à jour le 01/01/2019 (contrat écrit)",
+      "fichier": "https://code.travail.gouv.fr/code-du-travail/l6353-1",
+      "nature": "Texte de référence",
+      "remarque": "Contenu résumé à partir du texte officiel (lecture par outil web), non cité mot pour mot ; à relire sur la source avant usage.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-279"
+      ]
+    },
+    {
+      "code": "GUIDE-QUALIOPI-V9",
+      "reference": "Ministère du Travail, DGEFP. (2024, 8 janvier). Guide de lecture du référentiel national qualité, V.9 (PDF modifié le 09/07/2024)",
+      "fichier": "audragogie/sources/Guide_lecture_Qualiopi_V9_2024-01-08.pdf (déposé par Brun le 17/12/2026)",
+      "nature": "Texte de référence",
+      "remarque": "Document officiel mais remplacé par la V10 (novembre 2026) après le décret n° 2026-728 : 32 indicateurs, pas d'indicateur 33. Niveau attendu lu sur l'image des pages (texte non extractible). À revérifier dans la V10.",
+      "luLe": "17/12/2026",
+      "documents": [
+        "DOC-280"
+      ]
+    }
+  ]
+}

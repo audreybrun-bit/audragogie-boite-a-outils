@@ -1,0 +1,1800 @@
+{
+  "meta": {
+    "genereLe": "2026-12-19",
+    "source": "Base_auteurs.xlsx, colonne Concept(s) clé(s)",
+    "script": "convertir_excel.py v1.6",
+    "nombre": 174
+  },
+  "items": [
+    {
+      "libelle": "Accélération",
+      "apports": [
+        {
+          "apport": "AUT-034-a",
+          "auteur": "AUT-034",
+          "nom": "ROSA"
+        }
+      ]
+    },
+    {
+      "libelle": "Accompagnement",
+      "apports": [
+        {
+          "apport": "AUT-024-a",
+          "auteur": "AUT-024",
+          "nom": "PICHON"
+        },
+        {
+          "apport": "AUT-055-a",
+          "auteur": "AUT-055",
+          "nom": "PAUL"
+        }
+      ]
+    },
+    {
+      "libelle": "Activité",
+      "apports": [
+        {
+          "apport": "AUT-078-a",
+          "auteur": "AUT-078",
+          "nom": "LÉONTIEV"
+        }
+      ]
+    },
+    {
+      "libelle": "Affordances",
+      "apports": [
+        {
+          "apport": "AUT-045-a",
+          "auteur": "AUT-045",
+          "nom": "NORMAN"
+        }
+      ]
+    },
+    {
+      "libelle": "Âges de la vie",
+      "apports": [
+        {
+          "apport": "AUT-018-a",
+          "auteur": "AUT-018",
+          "nom": "TAVOILLOT"
+        }
+      ]
+    },
+    {
+      "libelle": "alignement constructif",
+      "apports": [
+        {
+          "apport": "AUT-087-a",
+          "auteur": "AUT-087",
+          "nom": "LANARÈS"
+        }
+      ]
+    },
+    {
+      "libelle": "Analyse du travail",
+      "apports": [
+        {
+          "apport": "AUT-095-a",
+          "auteur": "AUT-095",
+          "nom": "ASTIER"
+        },
+        {
+          "apport": "AUT-103-a",
+          "auteur": "AUT-103",
+          "nom": "OLRY"
+        }
+      ]
+    },
+    {
+      "libelle": "Analyse du travail (ergonomie / didactique professionnelle)",
+      "apports": [
+        {
+          "apport": "AUT-105-a",
+          "auteur": "AUT-105",
+          "nom": "BOCCARA"
+        }
+      ]
+    },
+    {
+      "libelle": "Analyse morphologique",
+      "apports": [
+        {
+          "apport": "AUT-084-a",
+          "auteur": "AUT-084",
+          "nom": "GODET"
+        }
+      ]
+    },
+    {
+      "libelle": "Andragogie",
+      "apports": [
+        {
+          "apport": "AUT-006-a",
+          "auteur": "AUT-006",
+          "nom": "KNOWLES"
+        },
+        {
+          "apport": "AUT-013-a",
+          "auteur": "AUT-013",
+          "nom": "LENOIR"
+        }
+      ]
+    },
+    {
+      "libelle": "Apprenance",
+      "apports": [
+        {
+          "apport": "AUT-017-a",
+          "auteur": "AUT-017",
+          "nom": "CARRÉ"
+        }
+      ]
+    },
+    {
+      "libelle": "apprendre à apprendre",
+      "apports": [
+        {
+          "apport": "AUT-096-a",
+          "auteur": "AUT-096",
+          "nom": "FLYE SAINTE MARIE"
+        }
+      ]
+    },
+    {
+      "libelle": "Apprentissage au travail",
+      "apports": [
+        {
+          "apport": "AUT-103-a",
+          "auteur": "AUT-103",
+          "nom": "OLRY"
+        }
+      ]
+    },
+    {
+      "libelle": "apprentissage en réseau",
+      "apports": [
+        {
+          "apport": "AUT-108-a",
+          "auteur": "AUT-108",
+          "nom": "SIEMENS"
+        }
+      ]
+    },
+    {
+      "libelle": "Apprentissage expansif",
+      "apports": [
+        {
+          "apport": "AUT-030-a",
+          "auteur": "AUT-030",
+          "nom": "ENGESTRÖM"
+        }
+      ]
+    },
+    {
+      "libelle": "Apprentissage expérientiel",
+      "apports": [
+        {
+          "apport": "AUT-114-a",
+          "auteur": "AUT-114",
+          "nom": "KOLB"
+        }
+      ]
+    },
+    {
+      "libelle": "Apprentissage narratif (narrative learning)",
+      "apports": [
+        {
+          "apport": "AUT-097-a",
+          "auteur": "AUT-097",
+          "nom": "ROSSITER"
+        }
+      ]
+    },
+    {
+      "libelle": "Approche par les situations",
+      "apports": [
+        {
+          "apport": "AUT-002-a",
+          "auteur": "AUT-002",
+          "nom": "LINDEMAN"
+        }
+      ]
+    },
+    {
+      "libelle": "attente légitime",
+      "apports": [
+        {
+          "apport": "AUT-117-a",
+          "auteur": "AUT-117",
+          "nom": "HADJI"
+        }
+      ]
+    },
+    {
+      "libelle": "Attention",
+      "apports": [
+        {
+          "apport": "AUT-053-a",
+          "auteur": "AUT-053",
+          "nom": "PATINO"
+        }
+      ]
+    },
+    {
+      "libelle": "Autoformation",
+      "apports": [
+        {
+          "apport": "AUT-036-a",
+          "auteur": "AUT-036",
+          "nom": "PINEAU"
+        }
+      ]
+    },
+    {
+      "libelle": "automatisation du jugement",
+      "apports": [
+        {
+          "apport": "AUT-120-a",
+          "auteur": "AUT-120",
+          "nom": "DUJARIER"
+        }
+      ]
+    },
+    {
+      "libelle": "autonomie",
+      "apports": [
+        {
+          "apport": "AUT-012-a",
+          "auteur": "AUT-012",
+          "nom": "BEAUVAIS AZZARO"
+        }
+      ]
+    },
+    {
+      "libelle": "À vérifier",
+      "apports": [
+        {
+          "apport": "AUT-019-a",
+          "auteur": "AUT-019",
+          "nom": "BOURGEOIS"
+        }
+      ]
+    },
+    {
+      "libelle": "besoin de savoir",
+      "apports": [
+        {
+          "apport": "AUT-006-a",
+          "auteur": "AUT-006",
+          "nom": "KNOWLES"
+        }
+      ]
+    },
+    {
+      "libelle": "besoins",
+      "apports": [
+        {
+          "apport": "AUT-021-a",
+          "auteur": "AUT-021",
+          "nom": "BALAS"
+        }
+      ]
+    },
+    {
+      "libelle": "Cadre narratif",
+      "apports": [
+        {
+          "apport": "AUT-100-a",
+          "auteur": "AUT-100",
+          "nom": "ENDRES"
+        }
+      ]
+    },
+    {
+      "libelle": "canevas de design pédagogique",
+      "apports": [
+        {
+          "apport": "AUT-087-a",
+          "auteur": "AUT-087",
+          "nom": "LANARÈS"
+        }
+      ]
+    },
+    {
+      "libelle": "Champs conceptuels",
+      "apports": [
+        {
+          "apport": "AUT-052-a",
+          "auteur": "AUT-052",
+          "nom": "VERGNAUD"
+        }
+      ]
+    },
+    {
+      "libelle": "Cohérence pédagogique",
+      "apports": [
+        {
+          "apport": "AUT-087-a",
+          "auteur": "AUT-087",
+          "nom": "LANARÈS"
+        }
+      ]
+    },
+    {
+      "libelle": "Communication éducative médiatisée",
+      "apports": [
+        {
+          "apport": "AUT-082-a",
+          "auteur": "AUT-082",
+          "nom": "JACQUINOT-DELAUNAY"
+        }
+      ]
+    },
+    {
+      "libelle": "Compétence, autonomie, relation",
+      "apports": [
+        {
+          "apport": "AUT-037-a",
+          "auteur": "AUT-037",
+          "nom": "DECI & RYAN"
+        }
+      ]
+    },
+    {
+      "libelle": "Compétence comme agir pertinent en situation",
+      "apports": [
+        {
+          "apport": "AUT-048-a",
+          "auteur": "AUT-048",
+          "nom": "LE BOTERF"
+        }
+      ]
+    },
+    {
+      "libelle": "Compétences",
+      "apports": [
+        {
+          "apport": "AUT-051-a",
+          "auteur": "AUT-051",
+          "nom": "PERRENOUD"
+        }
+      ]
+    },
+    {
+      "libelle": "compréhension",
+      "apports": [
+        {
+          "apport": "AUT-101-a",
+          "auteur": "AUT-101",
+          "nom": "DEBON"
+        }
+      ]
+    },
+    {
+      "libelle": "conception agile",
+      "apports": [
+        {
+          "apport": "AUT-115-a",
+          "auteur": "AUT-115",
+          "nom": "ALLEN"
+        }
+      ]
+    },
+    {
+      "libelle": "conception de formation",
+      "apports": [
+        {
+          "apport": "AUT-103-a",
+          "auteur": "AUT-103",
+          "nom": "OLRY"
+        }
+      ]
+    },
+    {
+      "libelle": "conduite de projet",
+      "apports": [
+        {
+          "apport": "AUT-089-a",
+          "auteur": "AUT-089",
+          "nom": "BEN HENDA"
+        },
+        {
+          "apport": "AUT-106-a",
+          "auteur": "AUT-106",
+          "nom": "DANIELLOU"
+        }
+      ]
+    },
+    {
+      "libelle": "Connectivisme",
+      "apports": [
+        {
+          "apport": "AUT-108-a",
+          "auteur": "AUT-108",
+          "nom": "SIEMENS"
+        },
+        {
+          "apport": "AUT-109-a",
+          "auteur": "AUT-109",
+          "nom": "DOWNES"
+        }
+      ]
+    },
+    {
+      "libelle": "conséquentialisme / déontologisme",
+      "apports": [
+        {
+          "apport": "AUT-012-b",
+          "auteur": "AUT-012",
+          "nom": "BEAUVAIS AZZARO"
+        }
+      ]
+    },
+    {
+      "libelle": "Construction de l'intelligence",
+      "apports": [
+        {
+          "apport": "AUT-003-a",
+          "auteur": "AUT-003",
+          "nom": "PIAGET"
+        }
+      ]
+    },
+    {
+      "libelle": "Constructionnisme",
+      "apports": [
+        {
+          "apport": "AUT-107-a",
+          "auteur": "AUT-107",
+          "nom": "PAPERT"
+        }
+      ]
+    },
+    {
+      "libelle": "Constructive alignment",
+      "apports": [
+        {
+          "apport": "AUT-041-a",
+          "auteur": "AUT-041",
+          "nom": "BIGGS"
+        }
+      ]
+    },
+    {
+      "libelle": "Contrat didactique",
+      "apports": [
+        {
+          "apport": "AUT-081-a",
+          "auteur": "AUT-081",
+          "nom": "BROUSSEAU"
+        }
+      ]
+    },
+    {
+      "libelle": "Contrôle / évaluation",
+      "apports": [
+        {
+          "apport": "AUT-050-b",
+          "auteur": "AUT-050",
+          "nom": "ARDOINO"
+        }
+      ]
+    },
+    {
+      "libelle": "critère / indicateur",
+      "apports": [
+        {
+          "apport": "AUT-117-a",
+          "auteur": "AUT-117",
+          "nom": "HADJI"
+        }
+      ]
+    },
+    {
+      "libelle": "critères et indicateurs",
+      "apports": [
+        {
+          "apport": "AUT-116-a",
+          "auteur": "AUT-116",
+          "nom": "FIGARI & REMAUD"
+        }
+      ]
+    },
+    {
+      "libelle": "8 critères principaux",
+      "apports": [
+        {
+          "apport": "AUT-063-a",
+          "auteur": "AUT-063",
+          "nom": "BASTIEN & SCAPIN"
+        }
+      ]
+    },
+    {
+      "libelle": "critiques du modèle de Kirkpatrick",
+      "apports": [
+        {
+          "apport": "AUT-118-a",
+          "auteur": "AUT-118",
+          "nom": "YENNEK"
+        }
+      ]
+    },
+    {
+      "libelle": "cycle de Kolb",
+      "apports": [
+        {
+          "apport": "AUT-114-a",
+          "auteur": "AUT-114",
+          "nom": "KOLB"
+        }
+      ]
+    },
+    {
+      "libelle": "3D (délassement, divertissement, développement) | entraînement mental (« une méthode de simplification sans réduction du travail intellectuel », définition rapportée par FranceArchives)",
+      "apports": [
+        {
+          "apport": "AUT-035-a",
+          "auteur": "AUT-035",
+          "nom": "DUMAZEDIER"
+        }
+      ]
+    },
+    {
+      "libelle": "démarche critique",
+      "apports": [
+        {
+          "apport": "AUT-050-b",
+          "auteur": "AUT-050",
+          "nom": "ARDOINO"
+        }
+      ]
+    },
+    {
+      "libelle": "design émotionnel",
+      "apports": [
+        {
+          "apport": "AUT-100-a",
+          "auteur": "AUT-100",
+          "nom": "ENDRES"
+        }
+      ]
+    },
+    {
+      "libelle": "Design fiction",
+      "apports": [
+        {
+          "apport": "AUT-074-a",
+          "auteur": "AUT-074",
+          "nom": "STERLING"
+        }
+      ]
+    },
+    {
+      "libelle": "didactique professionnelle",
+      "apports": [
+        {
+          "apport": "AUT-095-a",
+          "auteur": "AUT-095",
+          "nom": "ASTIER"
+        }
+      ]
+    },
+    {
+      "libelle": "difficulté perçue",
+      "apports": [
+        {
+          "apport": "AUT-099-a",
+          "auteur": "AUT-099",
+          "nom": "ETTL-HUBER"
+        }
+      ]
+    },
+    {
+      "libelle": "Digital learning",
+      "apports": [
+        {
+          "apport": "AUT-102-a",
+          "auteur": "AUT-102",
+          "nom": "COUPEAUX"
+        }
+      ]
+    },
+    {
+      "libelle": "dispositif",
+      "apports": [
+        {
+          "apport": "AUT-113-a",
+          "auteur": "AUT-113",
+          "nom": "LEBRUN"
+        }
+      ]
+    },
+    {
+      "libelle": "doute",
+      "apports": [
+        {
+          "apport": "AUT-012-a",
+          "auteur": "AUT-012",
+          "nom": "BEAUVAIS AZZARO"
+        }
+      ]
+    },
+    {
+      "libelle": "Dynamique des groupes",
+      "apports": [
+        {
+          "apport": "AUT-005-a",
+          "auteur": "AUT-005",
+          "nom": "MUCCHIELLI"
+        }
+      ]
+    },
+    {
+      "libelle": "Dynamiques identitaires",
+      "apports": [
+        {
+          "apport": "AUT-020-a",
+          "auteur": "AUT-020",
+          "nom": "KADDOURI"
+        }
+      ]
+    },
+    {
+      "libelle": "Éducation ouverte",
+      "apports": [
+        {
+          "apport": "AUT-023-a",
+          "auteur": "AUT-023",
+          "nom": "TADDEI"
+        }
+      ]
+    },
+    {
+      "libelle": "Efficacité pédagogique",
+      "apports": [
+        {
+          "apport": "AUT-017-b",
+          "auteur": "AUT-017",
+          "nom": "CARRÉ"
+        }
+      ]
+    },
+    {
+      "libelle": "E-learning 2.0",
+      "apports": [
+        {
+          "apport": "AUT-109-a",
+          "auteur": "AUT-109",
+          "nom": "DOWNES"
+        }
+      ]
+    },
+    {
+      "libelle": "e-learning fondé sur les preuves",
+      "apports": [
+        {
+          "apport": "AUT-098-b",
+          "auteur": "AUT-098",
+          "nom": "CLARK"
+        }
+      ]
+    },
+    {
+      "libelle": "E-modération",
+      "apports": [
+        {
+          "apport": "AUT-091-a",
+          "auteur": "AUT-091",
+          "nom": "SALMON"
+        }
+      ]
+    },
+    {
+      "libelle": "émotions positives",
+      "apports": [
+        {
+          "apport": "AUT-022-a",
+          "auteur": "AUT-022",
+          "nom": "FENOUILLET"
+        }
+      ]
+    },
+    {
+      "libelle": "Engagement",
+      "apports": [
+        {
+          "apport": "AUT-056-a",
+          "auteur": "AUT-056",
+          "nom": "JOSEPH & MAILHOT"
+        }
+      ]
+    },
+    {
+      "libelle": "enquête évaluative",
+      "apports": [
+        {
+          "apport": "AUT-116-a",
+          "auteur": "AUT-116",
+          "nom": "FIGARI & REMAUD"
+        }
+      ]
+    },
+    {
+      "libelle": "Ergonomie de l'activité",
+      "apports": [
+        {
+          "apport": "AUT-106-a",
+          "auteur": "AUT-106",
+          "nom": "DANIELLOU"
+        }
+      ]
+    },
+    {
+      "libelle": "éthique de l'évaluation",
+      "apports": [
+        {
+          "apport": "AUT-117-a",
+          "auteur": "AUT-117",
+          "nom": "HADJI"
+        }
+      ]
+    },
+    {
+      "libelle": "Éthiques de la responsabilité",
+      "apports": [
+        {
+          "apport": "AUT-012-b",
+          "auteur": "AUT-012",
+          "nom": "BEAUVAIS AZZARO"
+        }
+      ]
+    },
+    {
+      "libelle": "EVAH",
+      "apports": [
+        {
+          "apport": "AUT-105-a",
+          "auteur": "AUT-105",
+          "nom": "BOCCARA"
+        }
+      ]
+    },
+    {
+      "libelle": "évaluation « à chaud »",
+      "apports": [
+        {
+          "apport": "AUT-118-a",
+          "auteur": "AUT-118",
+          "nom": "YENNEK"
+        }
+      ]
+    },
+    {
+      "libelle": "Évaluation descriptive",
+      "apports": [
+        {
+          "apport": "AUT-121-a",
+          "auteur": "AUT-121",
+          "nom": "CARDINET"
+        }
+      ]
+    },
+    {
+      "libelle": "évaluation formative",
+      "apports": [
+        {
+          "apport": "AUT-121-a",
+          "auteur": "AUT-121",
+          "nom": "CARDINET"
+        }
+      ]
+    },
+    {
+      "libelle": "Évaluation valuative",
+      "apports": [
+        {
+          "apport": "AUT-117-a",
+          "auteur": "AUT-117",
+          "nom": "HADJI"
+        }
+      ]
+    },
+    {
+      "libelle": "Facilitation de l'apprentissage",
+      "apports": [
+        {
+          "apport": "AUT-004-a",
+          "auteur": "AUT-004",
+          "nom": "ROGERS"
+        }
+      ]
+    },
+    {
+      "libelle": "feedback",
+      "apports": [
+        {
+          "apport": "AUT-121-a",
+          "auteur": "AUT-121",
+          "nom": "CARDINET"
+        }
+      ]
+    },
+    {
+      "libelle": "formation à distance",
+      "apports": [
+        {
+          "apport": "AUT-089-a",
+          "auteur": "AUT-089",
+          "nom": "BEN HENDA"
+        }
+      ]
+    },
+    {
+      "libelle": "Formation capacitante",
+      "apports": [
+        {
+          "apport": "AUT-075-a",
+          "auteur": "AUT-075",
+          "nom": "VIDAL-GOMEL"
+        }
+      ]
+    },
+    {
+      "libelle": "Formation hybride",
+      "apports": [
+        {
+          "apport": "AUT-089-a",
+          "auteur": "AUT-089",
+          "nom": "BEN HENDA"
+        }
+      ]
+    },
+    {
+      "libelle": "formation tout au long de la vie",
+      "apports": [
+        {
+          "apport": "AUT-104-a",
+          "auteur": "AUT-104",
+          "nom": "DELGOULET"
+        }
+      ]
+    },
+    {
+      "libelle": "histoires de vie",
+      "apports": [
+        {
+          "apport": "AUT-036-a",
+          "auteur": "AUT-036",
+          "nom": "PINEAU"
+        }
+      ]
+    },
+    {
+      "libelle": "Hypermodernité",
+      "apports": [
+        {
+          "apport": "AUT-014-b",
+          "auteur": "AUT-014",
+          "nom": "AUBERT"
+        }
+      ]
+    },
+    {
+      "libelle": "Identité professionnelle",
+      "apports": [
+        {
+          "apport": "AUT-038-a",
+          "auteur": "AUT-038",
+          "nom": "DUBAR"
+        }
+      ]
+    },
+    {
+      "libelle": "Ingénierie de formation",
+      "apports": [
+        {
+          "apport": "AUT-058-a",
+          "auteur": "AUT-058",
+          "nom": "ARDOUIN"
+        }
+      ]
+    },
+    {
+      "libelle": "Ingénierie dirigée par les modèles, plateformes de formation",
+      "apports": [
+        {
+          "apport": "AUT-066-a",
+          "auteur": "AUT-066",
+          "nom": "CARON"
+        }
+      ]
+    },
+    {
+      "libelle": "Ingénierie pédagogique",
+      "apports": [
+        {
+          "apport": "AUT-049-b",
+          "auteur": "AUT-049",
+          "nom": "PERAYA"
+        }
+      ]
+    },
+    {
+      "libelle": "Instruction au sosie",
+      "apports": [
+        {
+          "apport": "AUT-011-a",
+          "auteur": "AUT-011",
+          "nom": "CLOT"
+        }
+      ]
+    },
+    {
+      "libelle": "Instrument, artefact, schème",
+      "apports": [
+        {
+          "apport": "AUT-046-a",
+          "auteur": "AUT-046",
+          "nom": "RABARDEL"
+        }
+      ]
+    },
+    {
+      "libelle": "Interaction design",
+      "apports": [
+        {
+          "apport": "AUT-042-a",
+          "auteur": "AUT-042",
+          "nom": "PREECE"
+        }
+      ]
+    },
+    {
+      "libelle": "Interprétation des scores SUS",
+      "apports": [
+        {
+          "apport": "AUT-112-a",
+          "auteur": "AUT-112",
+          "nom": "BANGOR"
+        }
+      ]
+    },
+    {
+      "libelle": "« la formation digitale n'existe pas »",
+      "apports": [
+        {
+          "apport": "AUT-033-a",
+          "auteur": "AUT-033",
+          "nom": "VACARESSE"
+        }
+      ]
+    },
+    {
+      "libelle": "Learning by doing",
+      "apports": [
+        {
+          "apport": "AUT-067-a",
+          "auteur": "AUT-067",
+          "nom": "DEWEY"
+        }
+      ]
+    },
+    {
+      "libelle": "Logo",
+      "apports": [
+        {
+          "apport": "AUT-107-a",
+          "auteur": "AUT-107",
+          "nom": "PAPERT"
+        }
+      ]
+    },
+    {
+      "libelle": "Maître ignorant",
+      "apports": [
+        {
+          "apport": "AUT-016-a",
+          "auteur": "AUT-016",
+          "nom": "RANCIÈRE"
+        }
+      ]
+    },
+    {
+      "libelle": "médiation",
+      "apports": [
+        {
+          "apport": "AUT-049-a",
+          "auteur": "AUT-049",
+          "nom": "PERAYA"
+        }
+      ]
+    },
+    {
+      "libelle": "Médiatisation",
+      "apports": [
+        {
+          "apport": "AUT-049-a",
+          "auteur": "AUT-049",
+          "nom": "PERAYA"
+        }
+      ]
+    },
+    {
+      "libelle": "Médiatisation, médiation pédagogique",
+      "apports": [
+        {
+          "apport": "AUT-044-a",
+          "auteur": "AUT-044",
+          "nom": "RÉZEAU"
+        }
+      ]
+    },
+    {
+      "libelle": "mémoire épisodique",
+      "apports": [
+        {
+          "apport": "AUT-099-a",
+          "auteur": "AUT-099",
+          "nom": "ETTL-HUBER"
+        }
+      ]
+    },
+    {
+      "libelle": "Mesurer n'est pas évaluer",
+      "apports": [
+        {
+          "apport": "AUT-120-a",
+          "auteur": "AUT-120",
+          "nom": "DUJARIER"
+        }
+      ]
+    },
+    {
+      "libelle": "méthode des cinq pourquoi",
+      "apports": [
+        {
+          "apport": "AUT-119-a",
+          "auteur": "AUT-119",
+          "nom": "POTTIEZ"
+        }
+      ]
+    },
+    {
+      "libelle": "Modèle des cinq facteurs",
+      "apports": [
+        {
+          "apport": "AUT-113-a",
+          "auteur": "AUT-113",
+          "nom": "LEBRUN"
+        }
+      ]
+    },
+    {
+      "libelle": "modèle en cinq étapes",
+      "apports": [
+        {
+          "apport": "AUT-091-a",
+          "auteur": "AUT-091",
+          "nom": "SALMON"
+        }
+      ]
+    },
+    {
+      "libelle": "Motivation",
+      "apports": [
+        {
+          "apport": "AUT-022-a",
+          "auteur": "AUT-022",
+          "nom": "FENOUILLET"
+        }
+      ]
+    },
+    {
+      "libelle": "Multiréférentialité",
+      "apports": [
+        {
+          "apport": "AUT-050-a",
+          "auteur": "AUT-050",
+          "nom": "ARDOINO"
+        }
+      ]
+    },
+    {
+      "libelle": "nouveau modèle de Kirkpatrick",
+      "apports": [
+        {
+          "apport": "AUT-119-a",
+          "auteur": "AUT-119",
+          "nom": "POTTIEZ"
+        }
+      ]
+    },
+    {
+      "libelle": "Objectifs d'apprentissage",
+      "apports": [
+        {
+          "apport": "AUT-064-a",
+          "auteur": "AUT-064",
+          "nom": "BERTHIAUME & DAELE"
+        }
+      ]
+    },
+    {
+      "libelle": "Objet intermédiaire",
+      "apports": [
+        {
+          "apport": "AUT-077-a",
+          "auteur": "AUT-077",
+          "nom": "VINCK"
+        }
+      ]
+    },
+    {
+      "libelle": "Obligations de donner, de recevoir et de rendre",
+      "apports": [
+        {
+          "apport": "AUT-001-a",
+          "auteur": "AUT-001",
+          "nom": "MAUSS"
+        }
+      ]
+    },
+    {
+      "libelle": "obstacle didactique",
+      "apports": [
+        {
+          "apport": "AUT-090-a",
+          "auteur": "AUT-090",
+          "nom": "BECERRIL-ORTEGA"
+        }
+      ]
+    },
+    {
+      "libelle": "Organisateur de l'activité",
+      "apports": [
+        {
+          "apport": "AUT-025-a",
+          "auteur": "AUT-025",
+          "nom": "PASTRÉ"
+        }
+      ]
+    },
+    {
+      "libelle": "outils de conception",
+      "apports": [
+        {
+          "apport": "AUT-102-a",
+          "auteur": "AUT-102",
+          "nom": "COUPEAUX"
+        }
+      ]
+    },
+    {
+      "libelle": "parcours professionnalisants",
+      "apports": [
+        {
+          "apport": "AUT-048-a",
+          "auteur": "AUT-048",
+          "nom": "LE BOTERF"
+        }
+      ]
+    },
+    {
+      "libelle": "pédagogie active",
+      "apports": [
+        {
+          "apport": "AUT-113-a",
+          "auteur": "AUT-113",
+          "nom": "LEBRUN"
+        }
+      ]
+    },
+    {
+      "libelle": "Posture éthique",
+      "apports": [
+        {
+          "apport": "AUT-012-a",
+          "auteur": "AUT-012",
+          "nom": "BEAUVAIS AZZARO"
+        }
+      ]
+    },
+    {
+      "libelle": "pouvoir-agir, vouloir-agir, savoir-agir",
+      "apports": [
+        {
+          "apport": "AUT-048-a",
+          "auteur": "AUT-048",
+          "nom": "LE BOTERF"
+        }
+      ]
+    },
+    {
+      "libelle": "Pouvoir d'agir",
+      "apports": [
+        {
+          "apport": "AUT-011-b",
+          "auteur": "AUT-011",
+          "nom": "CLOT"
+        }
+      ]
+    },
+    {
+      "libelle": "préparation du travail",
+      "apports": [
+        {
+          "apport": "AUT-086-a",
+          "auteur": "AUT-086",
+          "nom": "SIX"
+        }
+      ]
+    },
+    {
+      "libelle": "Prescription",
+      "apports": [
+        {
+          "apport": "AUT-086-a",
+          "auteur": "AUT-086",
+          "nom": "SIX"
+        }
+      ]
+    },
+    {
+      "libelle": "Présence à distance",
+      "apports": [
+        {
+          "apport": "AUT-060-a",
+          "auteur": "AUT-060",
+          "nom": "JÉZÉGOU"
+        }
+      ]
+    },
+    {
+      "libelle": "Présence des pairs",
+      "apports": [
+        {
+          "apport": "AUT-057-a",
+          "auteur": "AUT-057",
+          "nom": "PROUST-ANDROWKHA"
+        }
+      ]
+    },
+    {
+      "libelle": "Principe responsabilité",
+      "apports": [
+        {
+          "apport": "AUT-069-a",
+          "auteur": "AUT-069",
+          "nom": "JONAS"
+        }
+      ]
+    },
+    {
+      "libelle": "Principes multimédia",
+      "apports": [
+        {
+          "apport": "AUT-098-b",
+          "auteur": "AUT-098",
+          "nom": "CLARK"
+        }
+      ]
+    },
+    {
+      "libelle": "Professionnalisation",
+      "apports": [
+        {
+          "apport": "AUT-032-a",
+          "auteur": "AUT-032",
+          "nom": "WITTORSKI"
+        }
+      ]
+    },
+    {
+      "libelle": "Professionnalisation des formateurs",
+      "apports": [
+        {
+          "apport": "AUT-027-a",
+          "auteur": "AUT-027",
+          "nom": "DE LESCURE"
+        }
+      ]
+    },
+    {
+      "libelle": "Projet : anticipation opératoire d'un futur désiré",
+      "apports": [
+        {
+          "apport": "AUT-009-a",
+          "auteur": "AUT-009",
+          "nom": "BOUTINET"
+        }
+      ]
+    },
+    {
+      "libelle": "Prospective",
+      "apports": [
+        {
+          "apport": "AUT-072-a",
+          "auteur": "AUT-072",
+          "nom": "DE JOUVENEL"
+        },
+        {
+          "apport": "AUT-073-a",
+          "auteur": "AUT-073",
+          "nom": "BERGER"
+        }
+      ]
+    },
+    {
+      "libelle": "prototypage",
+      "apports": [
+        {
+          "apport": "AUT-115-a",
+          "auteur": "AUT-115",
+          "nom": "ALLEN"
+        }
+      ]
+    },
+    {
+      "libelle": "Quatre niveaux d'évaluation",
+      "apports": [
+        {
+          "apport": "AUT-092-a",
+          "auteur": "AUT-092",
+          "nom": "KIRKPATRICK"
+        }
+      ]
+    },
+    {
+      "libelle": "Rapport au savoir",
+      "apports": [
+        {
+          "apport": "AUT-010-a",
+          "auteur": "AUT-010",
+          "nom": "CHARLOT"
+        }
+      ]
+    },
+    {
+      "libelle": "Réciprocité éducative",
+      "apports": [
+        {
+          "apport": "AUT-008-a",
+          "auteur": "AUT-008",
+          "nom": "LABELLE"
+        }
+      ]
+    },
+    {
+      "libelle": "référent",
+      "apports": [
+        {
+          "apport": "AUT-050-b",
+          "auteur": "AUT-050",
+          "nom": "ARDOINO"
+        }
+      ]
+    },
+    {
+      "libelle": "Référentialisation",
+      "apports": [
+        {
+          "apport": "AUT-116-a",
+          "auteur": "AUT-116",
+          "nom": "FIGARI & REMAUD"
+        }
+      ]
+    },
+    {
+      "libelle": "Référentiels",
+      "apports": [
+        {
+          "apport": "AUT-021-a",
+          "auteur": "AUT-021",
+          "nom": "BALAS"
+        },
+        {
+          "apport": "AUT-028-a",
+          "auteur": "AUT-028",
+          "nom": "CHAUVIGNÉ"
+        }
+      ]
+    },
+    {
+      "libelle": "référé / référent",
+      "apports": [
+        {
+          "apport": "AUT-116-a",
+          "auteur": "AUT-116",
+          "nom": "FIGARI & REMAUD"
+        }
+      ]
+    },
+    {
+      "libelle": "relation d'aide",
+      "apports": [
+        {
+          "apport": "AUT-121-a",
+          "auteur": "AUT-121",
+          "nom": "CARDINET"
+        }
+      ]
+    },
+    {
+      "libelle": "Repères pour élaborer, réguler et évaluer l'action de l'enseignant",
+      "apports": [
+        {
+          "apport": "AUT-047-a",
+          "auteur": "AUT-047",
+          "nom": "MEIRIEU"
+        }
+      ]
+    },
+    {
+      "libelle": "résonance",
+      "apports": [
+        {
+          "apport": "AUT-034-a",
+          "auteur": "AUT-034",
+          "nom": "ROSA"
+        }
+      ]
+    },
+    {
+      "libelle": "responsabilité",
+      "apports": [
+        {
+          "apport": "AUT-012-a",
+          "auteur": "AUT-012",
+          "nom": "BEAUVAIS AZZARO"
+        }
+      ]
+    },
+    {
+      "libelle": "responsabilité de l'évaluateur",
+      "apports": [
+        {
+          "apport": "AUT-012-b",
+          "auteur": "AUT-012",
+          "nom": "BEAUVAIS AZZARO"
+        }
+      ]
+    },
+    {
+      "libelle": "rétention",
+      "apports": [
+        {
+          "apport": "AUT-101-a",
+          "auteur": "AUT-101",
+          "nom": "DEBON"
+        }
+      ]
+    },
+    {
+      "libelle": "Retour sur investissement (ROI) de la formation",
+      "apports": [
+        {
+          "apport": "AUT-093-a",
+          "auteur": "AUT-093",
+          "nom": "PHILLIPS"
+        }
+      ]
+    },
+    {
+      "libelle": "Retour sur les attentes (ROE)",
+      "apports": [
+        {
+          "apport": "AUT-119-a",
+          "auteur": "AUT-119",
+          "nom": "POTTIEZ"
+        }
+      ]
+    },
+    {
+      "libelle": "SAM",
+      "apports": [
+        {
+          "apport": "AUT-115-a",
+          "auteur": "AUT-115",
+          "nom": "ALLEN"
+        }
+      ]
+    },
+    {
+      "libelle": "Satisfaction en formation",
+      "apports": [
+        {
+          "apport": "AUT-118-a",
+          "auteur": "AUT-118",
+          "nom": "YENNEK"
+        }
+      ]
+    },
+    {
+      "libelle": "Scenario-based e-learning",
+      "apports": [
+        {
+          "apport": "AUT-098-a",
+          "auteur": "AUT-098",
+          "nom": "CLARK"
+        }
+      ]
+    },
+    {
+      "libelle": "scénario pédagogique",
+      "apports": [
+        {
+          "apport": "AUT-049-b",
+          "auteur": "AUT-049",
+          "nom": "PERAYA"
+        },
+        {
+          "apport": "AUT-088-a",
+          "auteur": "AUT-088",
+          "nom": "BASQUE"
+        }
+      ]
+    },
+    {
+      "libelle": "Scénarisation",
+      "apports": [
+        {
+          "apport": "AUT-062-a",
+          "auteur": "AUT-062",
+          "nom": "PERNIN"
+        }
+      ]
+    },
+    {
+      "libelle": "schèmes",
+      "apports": [
+        {
+          "apport": "AUT-052-a",
+          "auteur": "AUT-052",
+          "nom": "VERGNAUD"
+        }
+      ]
+    },
+    {
+      "libelle": "Sentiment d'efficacité personnelle",
+      "apports": [
+        {
+          "apport": "AUT-007-a",
+          "auteur": "AUT-007",
+          "nom": "BANDURA"
+        }
+      ]
+    },
+    {
+      "libelle": "Serious game",
+      "apports": [
+        {
+          "apport": "AUT-110-a",
+          "auteur": "AUT-110",
+          "nom": "ALVAREZ"
+        }
+      ]
+    },
+    {
+      "libelle": "Simulation",
+      "apports": [
+        {
+          "apport": "AUT-090-a",
+          "auteur": "AUT-090",
+          "nom": "BECERRIL-ORTEGA"
+        }
+      ]
+    },
+    {
+      "libelle": "simulation du travail",
+      "apports": [
+        {
+          "apport": "AUT-106-a",
+          "auteur": "AUT-106",
+          "nom": "DANIELLOU"
+        }
+      ]
+    },
+    {
+      "libelle": "Simuler / faire simuler",
+      "apports": [
+        {
+          "apport": "AUT-085-a",
+          "auteur": "AUT-085",
+          "nom": "CHAUVIER"
+        }
+      ]
+    },
+    {
+      "libelle": "Situation professionnelle",
+      "apports": [
+        {
+          "apport": "AUT-031-a",
+          "auteur": "AUT-031",
+          "nom": "MAYEN"
+        }
+      ]
+    },
+    {
+      "libelle": "Situations de travail / situations d'apprentissage",
+      "apports": [
+        {
+          "apport": "AUT-104-a",
+          "auteur": "AUT-104",
+          "nom": "DELGOULET"
+        }
+      ]
+    },
+    {
+      "libelle": "Storytelling",
+      "apports": [
+        {
+          "apport": "AUT-099-a",
+          "auteur": "AUT-099",
+          "nom": "ETTL-HUBER"
+        },
+        {
+          "apport": "AUT-101-a",
+          "auteur": "AUT-101",
+          "nom": "DEBON"
+        }
+      ]
+    },
+    {
+      "libelle": "Storytelling en formation",
+      "apports": [
+        {
+          "apport": "AUT-096-a",
+          "auteur": "AUT-096",
+          "nom": "FLYE SAINTE MARIE"
+        }
+      ]
+    },
+    {
+      "libelle": "styles d'apprentissage",
+      "apports": [
+        {
+          "apport": "AUT-114-a",
+          "auteur": "AUT-114",
+          "nom": "KOLB"
+        }
+      ]
+    },
+    {
+      "libelle": "SUS",
+      "apports": [
+        {
+          "apport": "AUT-111-a",
+          "auteur": "AUT-111",
+          "nom": "BROOKE"
+        }
+      ]
+    },
+    {
+      "libelle": "System Usability Scale",
+      "apports": [
+        {
+          "apport": "AUT-094-a",
+          "auteur": "AUT-094",
+          "nom": "GRONIER"
+        }
+      ]
+    },
+    {
+      "libelle": "Tâche prescrite, activité réelle",
+      "apports": [
+        {
+          "apport": "AUT-079-a",
+          "auteur": "AUT-079",
+          "nom": "LEPLAT"
+        }
+      ]
+    },
+    {
+      "libelle": "Taxonomie révisée",
+      "apports": [
+        {
+          "apport": "AUT-040-a",
+          "auteur": "AUT-040",
+          "nom": "ANDERSON & KRATHWOHL"
+        }
+      ]
+    },
+    {
+      "libelle": "Théorie cognitive de l'apprentissage multimédia",
+      "apports": [
+        {
+          "apport": "AUT-083-a",
+          "auteur": "AUT-083",
+          "nom": "MAYER"
+        }
+      ]
+    },
+    {
+      "libelle": "Transposition didactique",
+      "apports": [
+        {
+          "apport": "AUT-080-a",
+          "auteur": "AUT-080",
+          "nom": "CHEVALLARD"
+        }
+      ]
+    },
+    {
+      "libelle": "travail réel",
+      "apports": [
+        {
+          "apport": "AUT-120-a",
+          "auteur": "AUT-120",
+          "nom": "DUJARIER"
+        }
+      ]
+    },
+    {
+      "libelle": "Usages des TICE",
+      "apports": [
+        {
+          "apport": "AUT-043-a",
+          "auteur": "AUT-043",
+          "nom": "BRUILLARD"
+        }
+      ]
+    },
+    {
+      "libelle": "Utilisabilité",
+      "apports": [
+        {
+          "apport": "AUT-094-a",
+          "auteur": "AUT-094",
+          "nom": "GRONIER"
+        },
+        {
+          "apport": "AUT-111-a",
+          "auteur": "AUT-111",
+          "nom": "BROOKE"
+        }
+      ]
+    },
+    {
+      "libelle": "Valeurs",
+      "apports": [
+        {
+          "apport": "AUT-061-a",
+          "auteur": "AUT-061",
+          "nom": "SCHWARTZ"
+        }
+      ]
+    },
+    {
+      "libelle": "Vidéoformation",
+      "apports": [
+        {
+          "apport": "AUT-076-a",
+          "auteur": "AUT-076",
+          "nom": "FLANDIN"
+        }
+      ]
+    },
+    {
+      "libelle": "vidéo pédagogique",
+      "apports": [
+        {
+          "apport": "AUT-100-a",
+          "auteur": "AUT-100",
+          "nom": "ENDRES"
+        }
+      ]
+    },
+    {
+      "libelle": "Zone proximale de développement",
+      "apports": [
+        {
+          "apport": "AUT-026-a",
+          "auteur": "AUT-026",
+          "nom": "VYGOTSKI"
+        }
+      ]
+    }
+  ]
+}

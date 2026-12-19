@@ -1,0 +1,1970 @@
+{
+  "meta": {
+    "genereLe": "2026-12-19",
+    "source": "Base_auteurs.xlsx, onglets Documents_sources et Liens_sources",
+    "script": "convertir_excel.py v1.6",
+    "nombre": 280
+  },
+  "items": [
+    {
+      "id": "DOC-001",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "http://classiques.uqac.ca/classiques/mauss_marcel/socio_et_anthropo/2_essai_sur_le_don/essai_sur_le_don.pdf",
+      "url": "http://classiques.uqac.ca/classiques/mauss_marcel/socio_et_anthropo/2_essai_sur_le_don/essai_sur_le_don.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-002",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://dn790009.ca.archive.org/0/items/meaningofadulted00lind/meaningofadulted00lind.pdf",
+      "url": "https://dn790009.ca.archive.org/0/items/meaningofadulted00lind/meaningofadulted00lind.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-003",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.unige.ch/piaget/piaget1937CRE_06",
+      "url": "https://www.unige.ch/piaget/piaget1937CRE_06",
+      "fichier": null
+    },
+    {
+      "id": "DOC-004",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://hal.science/hal-03851182/document",
+      "url": "https://hal.science/hal-03851182/document",
+      "fichier": null
+    },
+    {
+      "id": "DOC-005",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.idref.fr/027041832",
+      "url": "https://www.idref.fr/027041832",
+      "fichier": null
+    },
+    {
+      "id": "DOC-006",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://research.ku.edu.tr/wp-content/uploads/2026/01/1973-Knowles-AdultLearnerBOOK.pdf",
+      "url": "https://research.ku.edu.tr/wp-content/uploads/2026/01/1973-Knowles-AdultLearnerBOOK.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-007",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://kamer.ku.edu.tr/wp-content/uploads/2022/03/1973-Knowles-AdultLearnerBOOK.pdf",
+      "url": "https://kamer.ku.edu.tr/wp-content/uploads/2022/03/1973-Knowles-AdultLearnerBOOK.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-008",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1037/0033-295X.84.2.191",
+      "url": "https://doi.org/10.1037/0033-295X.84.2.191",
+      "fichier": null
+    },
+    {
+      "id": "DOC-009",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/rsr/269",
+      "url": "https://journals.openedition.org/rsr/269",
+      "fichier": null
+    },
+    {
+      "id": "DOC-010",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/254402",
+      "url": "https://www.persee.fr/authority/254402",
+      "fichier": null
+    },
+    {
+      "id": "DOC-011",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://theses.fr/1994STR10009",
+      "url": "https://theses.fr/1994STR10009",
+      "fichier": null
+    },
+    {
+      "id": "DOC-012",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://core.ac.uk/download/224140711.pdf",
+      "url": "https://core.ac.uk/download/224140711.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-013",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://catalog.crl.edu/Record/31c57a46-069d-5923-bd02-3f7b7e0dc1f5",
+      "url": "https://catalog.crl.edu/Record/31c57a46-069d-5923-bd02-3f7b7e0dc1f5",
+      "fichier": null
+    },
+    {
+      "id": "DOC-014",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/159782",
+      "url": "https://www.persee.fr/authority/159782",
+      "fichier": null
+    },
+    {
+      "id": "DOC-015",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.persee.fr/doc/binop_0249-6739_1992_num_21_1_1390_t1_0127_0000_1",
+      "url": "https://www.persee.fr/doc/binop_0249-6739_1992_num_21_1_1390_t1_0127_0000_1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-016",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.persee.fr/doc/agora_1268-5666_1997_num_9_1_1137_t1_0139_0000_1",
+      "url": "https://www.persee.fr/doc/agora_1268-5666_1997_num_9_1_1137_t1_0139_0000_1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-017",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.unige.ch/fapse/life/archives/livres/alpha/C/Charlot_1997_A.html",
+      "url": "https://www.unige.ch/fapse/life/archives/livres/alpha/C/Charlot_1997_A.html",
+      "fichier": null
+    },
+    {
+      "id": "DOC-018",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/rechercheformation/791?lang=fr",
+      "url": "https://journals.openedition.org/rechercheformation/791?lang=fr",
+      "fichier": null
+    },
+    {
+      "id": "DOC-019",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://amsacta.unibo.it/3481/",
+      "url": "https://amsacta.unibo.it/3481/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-020",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://crtd.cnam.fr/laboratoire/membres/yves-clot--838048.kjsp",
+      "url": "https://crtd.cnam.fr/laboratoire/membres/yves-clot--838048.kjsp",
+      "fichier": null
+    },
+    {
+      "id": "DOC-021",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://ife.ens-lyon.fr/lea/manifestations/rencontres-internationales/rencontre-internationale-de-lea-mai-2023/images-et-documents-mai-2023/ri23-conference-bernard-prot",
+      "url": "https://ife.ens-lyon.fr/lea/manifestations/rencontres-internationales/rencontre-internationale-de-lea-mai-2023/images-et-documents-mai-2023/ri23-conference-bernard-prot",
+      "fichier": null
+    },
+    {
+      "id": "DOC-022",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://amsacta.unibo.it/3481/1/MaggiProt-PouvoirdApprendre.pdf",
+      "url": "https://amsacta.unibo.it/3481/1/MaggiProt-PouvoirdApprendre.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-023",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://ife.ens-lyon.fr/editions/communiques/sommaire-rr063",
+      "url": "https://ife.ens-lyon.fr/editions/communiques/sommaire-rr063",
+      "fichier": null
+    },
+    {
+      "id": "DOC-024",
+      "nature": "Texte en ligne",
+      "libelle": "https://hal.science/hal-04008278",
+      "url": "https://hal.science/hal-04008278",
+      "fichier": null
+    },
+    {
+      "id": "DOC-025",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://pepite-depot.univ-lille.fr/LIBRE/Th_Num/2001/50377-2001-11-1.pdf",
+      "url": "https://pepite-depot.univ-lille.fr/LIBRE/Th_Num/2001/50377-2001-11-1.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-026",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "6.eauvais, M., Des-ethiques-de-la-responsabilite-pour-penser-levaluation-en-education-et-en-formation-1-2.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/6.eauvais, M., Des-ethiques-de-la-responsabilite-pour-penser-levaluation-en-education-et-en-formation-1-2.pdf"
+    },
+    {
+      "id": "DOC-027",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://ife.ens-lyon.fr/publications/edition-electronique/perspectives-documentaires/RP039-2.pdf",
+      "url": "https://ife.ens-lyon.fr/publications/edition-electronique/perspectives-documentaires/RP039-2.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-028",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://hugueslenoir.fr/presentation-hugues-lenoir/",
+      "url": "https://hugueslenoir.fr/presentation-hugues-lenoir/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-029",
+      "nature": "Page d'orientation (Wikipédia, non probante)",
+      "libelle": "https://fr.wikipedia.org/wiki/Nicole_Aubert",
+      "url": "https://fr.wikipedia.org/wiki/Nicole_Aubert",
+      "fichier": null
+    },
+    {
+      "id": "DOC-030",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.laprocure.com/product/993004/la-societe-hypermoderne-ruptures-et-contradictions",
+      "url": "https://www.laprocure.com/product/993004/la-societe-hypermoderne-ruptures-et-contradictions",
+      "fichier": null
+    },
+    {
+      "id": "DOC-031",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://cdn.reseau-canope.fr/archivage/valid/N-3884-12248.pdf",
+      "url": "https://cdn.reseau-canope.fr/archivage/valid/N-3884-12248.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-032",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.fayard.fr/livre/le-maitre-ignorant-9782213019253/",
+      "url": "https://www.fayard.fr/livre/le-maitre-ignorant-9782213019253/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-033",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://www.iesf.fr/offres/doc_inline_src/752/4_CARRE+texte.pdf",
+      "url": "https://www.iesf.fr/offres/doc_inline_src/752/4_CARRE+texte.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-034",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.parisnanterre.fr/m-philippe-carre",
+      "url": "https://www.parisnanterre.fr/m-philippe-carre",
+      "fichier": null
+    },
+    {
+      "id": "DOC-035",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://cafoc.ac-nantes.fr/wp-content/uploads/Inforessources114.pdf",
+      "url": "https://cafoc.ac-nantes.fr/wp-content/uploads/Inforessources114.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-036",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://fc.sorbonne-universite.fr/corps_enseignant/pierre-henri-tavoillot/",
+      "url": "https://fc.sorbonne-universite.fr/corps_enseignant/pierre-henri-tavoillot/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-037",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.mollat.com/livres/433174/eric-deschavanne-philosophie-des-ages-de-la-vie-pourquoi-grandir-pourquoi-vieillir",
+      "url": "https://www.mollat.com/livres/433174/eric-deschavanne-philosophie-des-ages-de-la-vie-pourquoi-grandir-pourquoi-vieillir",
+      "fichier": null
+    },
+    {
+      "id": "DOC-038",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.unige.ch/fapse/life/archives/livres/alpha/B/Bourgeois_Nizet_1997A.html",
+      "url": "https://www.unige.ch/fapse/life/archives/livres/alpha/B/Bourgeois_Nizet_1997A.html",
+      "fichier": null
+    },
+    {
+      "id": "DOC-039",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Astier et Oudart, 2005, analyse du travail et formation.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Astier et Oudart, 2005, analyse du travail et formation.pdf"
+    },
+    {
+      "id": "DOC-040",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://bibliotheques.paris.fr/2017/doc/SYRACUSE/212027/apprentissage-et-formation-des-adultes",
+      "url": "https://bibliotheques.paris.fr/2017/doc/SYRACUSE/212027/apprentissage-et-formation-des-adultes",
+      "fichier": null
+    },
+    {
+      "id": "DOC-041",
+      "nature": "Texte en ligne",
+      "libelle": "https://hal.science/hal-04018045/",
+      "url": "https://hal.science/hal-04018045/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-042",
+      "nature": "Texte en ligne",
+      "libelle": "https://activites.revues.org/2889",
+      "url": "https://activites.revues.org/2889",
+      "fichier": null
+    },
+    {
+      "id": "DOC-043",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://formation-adultes.cnam.fr/equipe-pedagogique/fiche-presentation-individuelle-stephane-balas-1123539.kjsp",
+      "url": "https://formation-adultes.cnam.fr/equipe-pedagogique/fiche-presentation-individuelle-stephane-balas-1123539.kjsp",
+      "fichier": null
+    },
+    {
+      "id": "DOC-044",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.dunod.com/livres-fabien-fenouillet",
+      "url": "https://www.dunod.com/livres-fabien-fenouillet",
+      "fichier": null
+    },
+    {
+      "id": "DOC-045",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.learningplanetinstitute.org/fr/bio/francois-taddei/",
+      "url": "https://www.learningplanetinstitute.org/fr/bio/francois-taddei/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-046",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://qpes2021.sciencesconf.org/357813/Article_QPES_2022_Processus_de_professionnalisation_et_developpement_professionnel_Pichon_et_Tanguy.pdf",
+      "url": "https://qpes2021.sciencesconf.org/357813/Article_QPES_2022_Processus_de_professionnalisation_et_developpement_professionnel_Pichon_et_Tanguy.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-047",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.univ-nantes.fr/aude-pichon",
+      "url": "https://www.univ-nantes.fr/aude-pichon",
+      "fichier": null
+    },
+    {
+      "id": "DOC-048",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/ree.3899",
+      "url": "https://doi.org/10.4000/ree.3899",
+      "fichier": null
+    },
+    {
+      "id": "DOC-049",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/rechercheformation/907",
+      "url": "https://journals.openedition.org/rechercheformation/907",
+      "fichier": null
+    },
+    {
+      "id": "DOC-050",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://gpc-maths.org/data/documents/2.-l.-vygotski-la-zpd-3.pdf",
+      "url": "https://gpc-maths.org/data/documents/2.-l.-vygotski-la-zpd-3.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-051",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://theses.fr/2005AIX10054",
+      "url": "https://theses.fr/2005AIX10054",
+      "fichier": null
+    },
+    {
+      "id": "DOC-052",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Olry Vidal Gomel, 2011, ergonomie et didactique professionnelle.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Olry Vidal Gomel, 2011, ergonomie et didactique professionnelle.pdf"
+    },
+    {
+      "id": "DOC-053",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/rechercheformation.210",
+      "url": "https://doi.org/10.4000/rechercheformation.210",
+      "fichier": null
+    },
+    {
+      "id": "DOC-054",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/rechercheformation/327",
+      "url": "https://journals.openedition.org/rechercheformation/327",
+      "fichier": null
+    },
+    {
+      "id": "DOC-055",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "daniellou.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/daniellou.pdf"
+    },
+    {
+      "id": "DOC-056",
+      "nature": "Texte en ligne",
+      "libelle": "https://lchc.ucsd.edu/mca/Paper/Engestrom/expanding/intro.htm",
+      "url": "https://lchc.ucsd.edu/mca/Paper/Engestrom/expanding/intro.htm",
+      "fichier": null
+    },
+    {
+      "id": "DOC-057",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/rfp.157",
+      "url": "https://doi.org/10.4000/rfp.157",
+      "fichier": null
+    },
+    {
+      "id": "DOC-058",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/237077",
+      "url": "https://www.persee.fr/authority/237077",
+      "fichier": null
+    },
+    {
+      "id": "DOC-059",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "PASTRE_La didactique professionnelle 1.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/PASTRE_La didactique professionnelle 1.pdf"
+    },
+    {
+      "id": "DOC-060",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.univ-rouen.fr/temoignages/richard-wittorski-professeur-des-universites-en-sciences-de-leducation/",
+      "url": "https://www.univ-rouen.fr/temoignages/richard-wittorski-professeur-des-universites-en-sciences-de-leducation/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-061",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://lepodcastdelaformation.fr/sylvain-vacaresse-la-formation-digitale-nexiste-pas/",
+      "url": "https://lepodcastdelaformation.fr/sylvain-vacaresse-la-formation-digitale-nexiste-pas/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-062",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2.3 Interview vacaresse sylvain IA.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/2.3 Interview vacaresse sylvain IA.pdf"
+    },
+    {
+      "id": "DOC-063",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.editionsladecouverte.fr/acceleration-9782707154828",
+      "url": "https://www.editionsladecouverte.fr/acceleration-9782707154828",
+      "fichier": null
+    },
+    {
+      "id": "DOC-064",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://francearchives.gouv.fr/fr/findingaid/654e73caa4eb7901001e2714f458100a15cc5c3b",
+      "url": "https://francearchives.gouv.fr/fr/findingaid/654e73caa4eb7901001e2714f458100a15cc5c3b",
+      "fichier": null
+    },
+    {
+      "id": "DOC-065",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://maitron.fr/dumazedier-joffre-roger/",
+      "url": "https://maitron.fr/dumazedier-joffre-roger/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-066",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://www.meirieu.com/PATRIMOINE/JOFFRE_DUMAZEDIER.pdf",
+      "url": "https://www.meirieu.com/PATRIMOINE/JOFFRE_DUMAZEDIER.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-067",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/159000",
+      "url": "https://www.persee.fr/authority/159000",
+      "fichier": null
+    },
+    {
+      "id": "DOC-068",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://patrimoine.univ-tours.fr/parcours-de-chercheur-e-s/gaston-pineau",
+      "url": "https://patrimoine.univ-tours.fr/parcours-de-chercheur-e-s/gaston-pineau",
+      "fichier": null
+    },
+    {
+      "id": "DOC-069",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1037//0003-066x.55.1.68",
+      "url": "https://doi.org/10.1037//0003-066x.55.1.68",
+      "fichier": null
+    },
+    {
+      "id": "DOC-070",
+      "nature": "Texte en ligne",
+      "libelle": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-071",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.dunod.com/sciences-humaines-et-sociales/socialisation-construction-identites-sociales-et-professionnelles-0",
+      "url": "https://www.dunod.com/sciences-humaines-et-sociales/socialisation-construction-identites-sociales-et-professionnelles-0",
+      "fichier": null
+    },
+    {
+      "id": "DOC-072",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.persee.fr/doc/rfp_0556-7807_1992_num_100_1_2509_t1_0117_0000_2",
+      "url": "https://www.persee.fr/doc/rfp_0556-7807_1992_num_100_1_2509_t1_0117_0000_2",
+      "fichier": null
+    },
+    {
+      "id": "DOC-073",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.hachette.fr/auteur/philippe-carre/",
+      "url": "https://www.hachette.fr/auteur/philippe-carre/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-074",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://books.google.com/books?id=JPkXAQAAMAAJ",
+      "url": "https://books.google.com/books?id=JPkXAQAAMAAJ",
+      "fichier": null
+    },
+    {
+      "id": "DOC-075",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "3.3.tableau comparaison des taxonomie de bloom.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/3.3.tableau comparaison des taxonomie de bloom.pdf"
+    },
+    {
+      "id": "DOC-076",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1007/BF00138871",
+      "url": "https://doi.org/10.1007/BF00138871",
+      "fichier": null
+    },
+    {
+      "id": "DOC-077",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://dblp.org/pid/p/JPreece.html",
+      "url": "https://dblp.org/pid/p/JPreece.html",
+      "fichier": null
+    },
+    {
+      "id": "DOC-078",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.idref.fr/028314530",
+      "url": "https://www.idref.fr/028314530",
+      "fichier": null
+    },
+    {
+      "id": "DOC-079",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "3 e-learning et conflit instru.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/3 e-learning et conflit instru.pdf"
+    },
+    {
+      "id": "DOC-080",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "4.1these rézeau -000073051.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/4.1these rézeau -000073051.pdf"
+    },
+    {
+      "id": "DOC-081",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465072996/",
+      "url": "https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465072996/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-082",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "6.Norman-Affordance_Conventions 2025_10_15 06_49_01 UTC.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/6.Norman-Affordance_Conventions 2025_10_15 06_49_01 UTC.pdf"
+    },
+    {
+      "id": "DOC-083",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "6.1 Donald A.Norman - Affordances.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/6.1 Donald A.Norman - Affordances.pdf"
+    },
+    {
+      "id": "DOC-084",
+      "nature": "Texte en ligne",
+      "libelle": "https://hal.science/hal-01017462",
+      "url": "https://hal.science/hal-01017462",
+      "fichier": null
+    },
+    {
+      "id": "DOC-085",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.meirieu.com/LIVRES/li_aomc.htm",
+      "url": "https://www.meirieu.com/LIVRES/li_aomc.htm",
+      "fichier": null
+    },
+    {
+      "id": "DOC-086",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://www.usherbrooke.ca/ssf/fileadmin/sites/ssf/Perspectives_SSF/article_entretien_Guy_Le_Boterf_sur_professionnalisation.pdf",
+      "url": "https://www.usherbrooke.ca/ssf/fileadmin/sites/ssf/Perspectives_SSF/article_entretien_Guy_Le_Boterf_sur_professionnalisation.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-087",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://tecfa.unige.ch/tecfa/maltt/cofor-1/textes/peraya03.pdf",
+      "url": "https://tecfa.unige.ch/tecfa/maltt/cofor-1/textes/peraya03.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-088",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/dms.4817",
+      "url": "https://doi.org/10.4000/dms.4817",
+      "fichier": null
+    },
+    {
+      "id": "DOC-089",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Pernin Ingénierie pédagogique.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Pernin Ingénierie pédagogique.pdf"
+    },
+    {
+      "id": "DOC-090",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.persee.fr/doc/pfa_0292-2215_1999_num_36_1_2452",
+      "url": "https://www.persee.fr/doc/pfa_0292-2215_1999_num_36_1_2452",
+      "fichier": null
+    },
+    {
+      "id": "DOC-091",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2.Ardoino et Berger, Fondements de lévaluation et démarche critique.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/2.Ardoino et Berger, Fondements de lévaluation et démarche critique.pdf"
+    },
+    {
+      "id": "DOC-092",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.unige.ch/fapse/SSE/teachers/perrenoud/php_main/OUVRAGES/Perrenoud_1997_B.html",
+      "url": "https://www.unige.ch/fapse/SSE/teachers/perrenoud/php_main/OUVRAGES/Perrenoud_1997_B.html",
+      "fichier": null
+    },
+    {
+      "id": "DOC-093",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://www.gerard-vergnaud.org/texts/gvergnaud_1990_theorie-champs-conceptuels_recherche-didactique-mathematiques-10-2-3.pdf",
+      "url": "https://www.gerard-vergnaud.org/texts/gvergnaud_1990_theorie-champs-conceptuels_recherche-didactique-mathematiques-10-2-3.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-094",
+      "nature": "Texte en ligne",
+      "libelle": "https://publimath.fr/aar90001/",
+      "url": "https://publimath.fr/aar90001/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-095",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.grasset.fr/livre/la-civilisation-du-poisson-rouge-9782246819295/",
+      "url": "https://www.grasset.fr/livre/la-civilisation-du-poisson-rouge-9782246819295/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-096",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.fnac.com/a1603261/Alain-Labruffe-La-formation-des-adultes",
+      "url": "https://www.fnac.com/a1603261/Alain-Labruffe-La-formation-des-adultes",
+      "fichier": null
+    },
+    {
+      "id": "DOC-097",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://education-permanente.com/catalogue/n226/",
+      "url": "https://education-permanente.com/catalogue/n226/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-098",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://ife.ens-lyon.fr/publications/edition-electronique/recherche-et-formation/RR062-08.pdf",
+      "url": "https://ife.ens-lyon.fr/publications/edition-electronique/recherche-et-formation/RR062-08.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-099",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://lire-et-ecrire.be/Les-motifs-d-engagement-en-formation-d-alphabetisation",
+      "url": "https://lire-et-ecrire.be/Les-motifs-d-engagement-en-formation-d-alphabetisation",
+      "fichier": null
+    },
+    {
+      "id": "DOC-100",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.52358/mm.vi3.116",
+      "url": "https://doi.org/10.52358/mm.vi3.116",
+      "fichier": null
+    },
+    {
+      "id": "DOC-101",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://theses.hal.science/tel-04861144",
+      "url": "https://theses.hal.science/tel-04861144",
+      "fichier": null
+    },
+    {
+      "id": "DOC-102",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://theses.fr/2020LILUH048",
+      "url": "https://theses.fr/2020LILUH048",
+      "fichier": null
+    },
+    {
+      "id": "DOC-103",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.dunod.com/livres-thierry-ardouin",
+      "url": "https://www.dunod.com/livres-thierry-ardouin",
+      "fichier": null
+    },
+    {
+      "id": "DOC-104",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://pro.univ-lille.fr/annie-jezegou",
+      "url": "https://pro.univ-lille.fr/annie-jezegou",
+      "fichier": null
+    },
+    {
+      "id": "DOC-105",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1016/S0065-2601(08)60281-6",
+      "url": "https://doi.org/10.1016/S0065-2601(08)60281-6",
+      "fichier": null
+    },
+    {
+      "id": "DOC-106",
+      "nature": "Texte en ligne",
+      "libelle": "https://psycnet.apa.org/record/2003-00370-001",
+      "url": "https://psycnet.apa.org/record/2003-00370-001",
+      "fichier": null
+    },
+    {
+      "id": "DOC-107",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://halshs.archives-ouvertes.fr/edutice-00000730/document",
+      "url": "https://halshs.archives-ouvertes.fr/edutice-00000730/document",
+      "fichier": null
+    },
+    {
+      "id": "DOC-108",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "http://eductice.ens-lyon.fr/EducTice/equipe/membres/chercheurs-associes/jean-philippe-pernin",
+      "url": "http://eductice.ens-lyon.fr/EducTice/equipe/membres/chercheurs-associes/jean-philippe-pernin",
+      "fichier": null
+    },
+    {
+      "id": "DOC-109",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://inria.hal.science/inria-00070012",
+      "url": "https://inria.hal.science/inria-00070012",
+      "fichier": null
+    },
+    {
+      "id": "DOC-110",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://inria.hal.science/inria-00070012/file/RT-0156.pdf",
+      "url": "https://inria.hal.science/inria-00070012/file/RT-0156.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-111",
+      "nature": "Texte en ligne",
+      "libelle": "https://edutice.hal.science/edutice-00000159v1",
+      "url": "https://edutice.hal.science/edutice-00000159v1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-112",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://orcid.org/0000-0003-4989-5450",
+      "url": "https://orcid.org/0000-0003-4989-5450",
+      "fichier": null
+    },
+    {
+      "id": "DOC-113",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2.4concevoir un scenario peda brassard et dael.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/2.4concevoir un scenario peda brassard et dael.pdf"
+    },
+    {
+      "id": "DOC-114",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/615045",
+      "url": "https://www.persee.fr/authority/615045",
+      "fichier": null
+    },
+    {
+      "id": "DOC-115",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2.these_version_soutenance 2025_10_15 06_49_01 UTC.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/2.these_version_soutenance 2025_10_15 06_49_01 UTC.pdf"
+    },
+    {
+      "id": "DOC-116",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+      "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm",
+      "fichier": null
+    },
+    {
+      "id": "DOC-117",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.caute.lautre.net/Le-principe-responsabilite",
+      "url": "https://www.caute.lautre.net/Le-principe-responsabilite",
+      "fichier": null
+    },
+    {
+      "id": "DOC-118",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.editionsladecouverte.fr/la_barbarie_douce-9782707140616",
+      "url": "https://www.editionsladecouverte.fr/la_barbarie_douce-9782707140616",
+      "fichier": null
+    },
+    {
+      "id": "DOC-119",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://fonda.asso.fr/auteurs/hugues-de-jouvenel",
+      "url": "https://fonda.asso.fr/auteurs/hugues-de-jouvenel",
+      "fichier": null
+    },
+    {
+      "id": "DOC-120",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://annales-des-mines.org/bio-de-jouvenel-hugues/",
+      "url": "https://annales-des-mines.org/bio-de-jouvenel-hugues/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-121",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/843345",
+      "url": "https://www.persee.fr/authority/843345",
+      "fichier": null
+    },
+    {
+      "id": "DOC-122",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/218967",
+      "url": "https://www.persee.fr/authority/218967",
+      "fichier": null
+    },
+    {
+      "id": "DOC-123",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://catalogue.bnf.fr/ark:/12148/cb121980023",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb121980023",
+      "fichier": null
+    },
+    {
+      "id": "DOC-124",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.universalis.fr/encyclopedie/gaston-berger/",
+      "url": "https://www.universalis.fr/encyclopedie/gaston-berger/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-125",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://mitpress.mit.edu/9780262693264/shaping-things/",
+      "url": "https://mitpress.mit.edu/9780262693264/shaping-things/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-126",
+      "nature": "Page d'orientation (Wikipédia, non probante)",
+      "libelle": "https://en.wikipedia.org/wiki/Design_fiction",
+      "url": "https://en.wikipedia.org/wiki/Design_fiction",
+      "fichier": null
+    },
+    {
+      "id": "DOC-127",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/activites.2604",
+      "url": "https://doi.org/10.4000/activites.2604",
+      "fichier": null
+    },
+    {
+      "id": "DOC-128",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.univ-nantes.fr/christine-vidal-gomel",
+      "url": "https://www.univ-nantes.fr/christine-vidal-gomel",
+      "fichier": null
+    },
+    {
+      "id": "DOC-129",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://cv.hal.science/christine-vidal-gomel/?langChosen=fr",
+      "url": "https://cv.hal.science/christine-vidal-gomel/?langChosen=fr",
+      "fichier": null
+    },
+    {
+      "id": "DOC-130",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://orcid.org/0000-0003-0811-0477",
+      "url": "https://orcid.org/0000-0003-0811-0477",
+      "fichier": null
+    },
+    {
+      "id": "DOC-131",
+      "nature": "Texte en ligne",
+      "libelle": "https://hal.science/hal-01147345v1",
+      "url": "https://hal.science/hal-01147345v1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-132",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://cv.hal.science/sflandin",
+      "url": "https://cv.hal.science/sflandin",
+      "fichier": null
+    },
+    {
+      "id": "DOC-133",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://arxiv.org/pdf/2007.04380.pdf",
+      "url": "https://arxiv.org/pdf/2007.04380.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-134",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.3917/rac.006.0051",
+      "url": "https://doi.org/10.3917/rac.006.0051",
+      "fichier": null
+    },
+    {
+      "id": "DOC-135",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://orcid.org/0000-0001-7835-7008",
+      "url": "https://orcid.org/0000-0001-7835-7008",
+      "fichier": null
+    },
+    {
+      "id": "DOC-136",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Gomel et al, 2018, how holistic approaches of activity analysis in ergonomics renew training design.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Gomel et al, 2018, how holistic approaches of activity analysis in ergonomics renew training design.pdf"
+    },
+    {
+      "id": "DOC-137",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/pistes/8946",
+      "url": "https://journals.openedition.org/pistes/8946",
+      "fichier": null
+    },
+    {
+      "id": "DOC-138",
+      "nature": "Page d'orientation (Wikipédia, non probante)",
+      "libelle": "https://fr.wikipedia.org/wiki/Alexis_Leontiev",
+      "url": "https://fr.wikipedia.org/wiki/Alexis_Leontiev",
+      "fichier": null
+    },
+    {
+      "id": "DOC-139",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.eyrolles.com/Loisirs/Livre/activite-conscience-personnalite-9782376072249/",
+      "url": "https://www.eyrolles.com/Loisirs/Livre/activite-conscience-personnalite-9782376072249/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-140",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/pistes/8898?lang=fr",
+      "url": "https://journals.openedition.org/pistes/8898?lang=fr",
+      "fichier": null
+    },
+    {
+      "id": "DOC-141",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.erudit.org/fr/revues/pistes/2024-v26-n3-pistes010344/1120718ar/",
+      "url": "https://www.erudit.org/fr/revues/pistes/2024-v26-n3-pistes010344/1120718ar/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-142",
+      "nature": "Texte en ligne",
+      "libelle": "https://books.openedition.org/purh/1854?lang=fr",
+      "url": "https://books.openedition.org/purh/1854?lang=fr",
+      "fichier": null
+    },
+    {
+      "id": "DOC-143",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "http://yves.chevallard.free.fr/spip/spip/IMG/pdf/Pourquoi_la_transposition_didactique.pdf",
+      "url": "http://yves.chevallard.free.fr/spip/spip/IMG/pdf/Pourquoi_la_transposition_didactique.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-144",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/350265",
+      "url": "https://www.persee.fr/authority/350265",
+      "fichier": null
+    },
+    {
+      "id": "DOC-145",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://books.google.com/books/about/La_transposition_didactique.html?id=294PAQAAMAAJ",
+      "url": "https://books.google.com/books/about/La_transposition_didactique.html?id=294PAQAAMAAJ",
+      "fichier": null
+    },
+    {
+      "id": "DOC-146",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://catalogue.bnf.fr/rechercher.do?index=AUT3&numNotice=11896616",
+      "url": "https://catalogue.bnf.fr/rechercher.do?index=AUT3&numNotice=11896616",
+      "fichier": null
+    },
+    {
+      "id": "DOC-147",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://hal.science/DIDACTIQUE/hal-00516595",
+      "url": "https://hal.science/DIDACTIQUE/hal-00516595",
+      "fichier": null
+    },
+    {
+      "id": "DOC-148",
+      "nature": "Texte en ligne",
+      "libelle": "https://publimath.fr/aar98003/",
+      "url": "https://publimath.fr/aar98003/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-149",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.persee.fr/authority/234382",
+      "url": "https://www.persee.fr/authority/234382",
+      "fichier": null
+    },
+    {
+      "id": "DOC-150",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.erudit.org/fr/revues/rse/2000-v26-n2-rse367/000137ar/",
+      "url": "https://www.erudit.org/fr/revues/rse/2000-v26-n2-rse367/000137ar/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-151",
+      "nature": "Page d'orientation (Wikipédia, non probante)",
+      "libelle": "https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_Jacquinot-Delaunay",
+      "url": "https://fr.wikipedia.org/wiki/Genevi%C3%A8ve_Jacquinot-Delaunay",
+      "fichier": null
+    },
+    {
+      "id": "DOC-152",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "http://www.surlimage.info/ecrits/pdf/chapelain-2015-genevieve-jacquinot-delaunay-1937-2014.pdf",
+      "url": "http://www.surlimage.info/ecrits/pdf/chapelain-2015-genevieve-jacquinot-delaunay-1937-2014.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-153",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1017/CBO9781139164603",
+      "url": "https://doi.org/10.1017/CBO9781139164603",
+      "fichier": null
+    },
+    {
+      "id": "DOC-154",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1017/9781108235631.019",
+      "url": "https://doi.org/10.1017/9781108235631.019",
+      "fichier": null
+    },
+    {
+      "id": "DOC-155",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.cambridge.org/core/books/abs/multimedia-learning/multimedia-principle/C5CE697EE4411F0D8DC0D7B6D6F94EE3",
+      "url": "https://www.cambridge.org/core/books/abs/multimedia-learning/multimedia-principle/C5CE697EE4411F0D8DC0D7B6D6F94EE3",
+      "fichier": null
+    },
+    {
+      "id": "DOC-156",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/cognitive-theory-of-multimedia-learning/24E5AEDEC8F4137E37E15BD2BCA91326",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/cognitive-theory-of-multimedia-learning/24E5AEDEC8F4137E37E15BD2BCA91326",
+      "fichier": null
+    },
+    {
+      "id": "DOC-157",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.cambridge.org/universitypress/subjects/psychology/educational-psychology/multimedia-learning-3rd-edition",
+      "url": "https://www.cambridge.org/universitypress/subjects/psychology/educational-psychology/multimedia-learning-3rd-edition",
+      "fichier": null
+    },
+    {
+      "id": "DOC-158",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.dunod.com/entreprise-et-economie/manuel-prospective-strategique",
+      "url": "https://www.dunod.com/entreprise-et-economie/manuel-prospective-strategique",
+      "fichier": null
+    },
+    {
+      "id": "DOC-159",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.eyrolles.com/Entreprise/Livre/prospective-strategique-9782100082599/",
+      "url": "https://www.eyrolles.com/Entreprise/Livre/prospective-strategique-9782100082599/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-160",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.futuribles.com/wp-content/uploads/related-documents/analyse-morphologique-2.pdf?postId=27976",
+      "url": "https://www.futuribles.com/wp-content/uploads/related-documents/analyse-morphologique-2.pdf?postId=27976",
+      "fichier": null
+    },
+    {
+      "id": "DOC-161",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/MenP_scenarios_aout2012.pdf",
+      "url": "https://www.pays-de-la-loire.developpement-durable.gouv.fr/IMG/pdf/MenP_scenarios_aout2012.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-162",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.3917/rphi.083.0279",
+      "url": "https://doi.org/10.3917/rphi.083.0279",
+      "fichier": null
+    },
+    {
+      "id": "DOC-163",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.cairn.info/revue-philosophique-2008-3-page-279.htm",
+      "url": "https://www.cairn.info/revue-philosophique-2008-3-page-279.htm",
+      "fichier": null
+    },
+    {
+      "id": "DOC-164",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://dialnet.unirioja.es/servlet/articulo?codigo=2692886",
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=2692886",
+      "fichier": null
+    },
+    {
+      "id": "DOC-165",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://philpapers.org/rec/CHASEF",
+      "url": "https://philpapers.org/rec/CHASEF",
+      "fichier": null
+    },
+    {
+      "id": "DOC-166",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://www.ergonomie-self.org/wp-content/uploads/2016/01/congres-self-2002-aix-six-prescription-preparation-travail-batiment.pdf",
+      "url": "https://www.ergonomie-self.org/wp-content/uploads/2016/01/congres-self-2002-aix-six-prescription-preparation-travail-batiment.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-167",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://www.ergonomie-self.org/wp-content/uploads/2016/01/congres-self-2002-aix-daniellou-travail-prescriptions.pdf",
+      "url": "https://www.ergonomie-self.org/wp-content/uploads/2016/01/congres-self-2002-aix-daniellou-travail-prescriptions.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-168",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/pistes/3266?lang=fr",
+      "url": "https://journals.openedition.org/pistes/3266?lang=fr",
+      "fichier": null
+    },
+    {
+      "id": "DOC-169",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.55430/8015VA01",
+      "url": "https://doi.org/10.55430/8015VA01",
+      "fichier": null
+    },
+    {
+      "id": "DOC-170",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.55430/8024VA01",
+      "url": "https://doi.org/10.55430/8024VA01",
+      "fichier": null
+    },
+    {
+      "id": "DOC-171",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://infoscience.epfl.ch/record/309967",
+      "url": "https://infoscience.epfl.ch/record/309967",
+      "fichier": null
+    },
+    {
+      "id": "DOC-172",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Design_pedagogique__ed1_v1 1.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Design_pedagogique__ed1_v1 1.pdf"
+    },
+    {
+      "id": "DOC-173",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2.5.Basque J.Elaboration du scenario.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/2.5.Basque J.Elaboration du scenario.pdf"
+    },
+    {
+      "id": "DOC-174",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "z..Guide-HYBRIDE_22012021.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/z..Guide-HYBRIDE_22012021.pdf"
+    },
+    {
+      "id": "DOC-175",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/rechercheformation.2661",
+      "url": "https://doi.org/10.4000/rechercheformation.2661",
+      "fichier": null
+    },
+    {
+      "id": "DOC-176",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Becerril Ortega, 2016, Pratiques de simulation dans la formation technologique.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Becerril Ortega, 2016, Pratiques de simulation dans la formation technologique.pdf"
+    },
+    {
+      "id": "DOC-177",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://libcat.library.tamu.edu/Record/in00001558410",
+      "url": "https://libcat.library.tamu.edu/Record/in00001558410",
+      "fichier": null
+    },
+    {
+      "id": "DOC-178",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "03Guide de la scénarisation pédagogique e-learning UTT .pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/03Guide de la scénarisation pédagogique e-learning UTT .pdf"
+    },
+    {
+      "id": "DOC-179",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "z.Methodo_elearning_FAO.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/z.Methodo_elearning_FAO.pdf"
+    },
+    {
+      "id": "DOC-180",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Les modèles dévaluation.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/Les modèles dévaluation.pdf"
+    },
+    {
+      "id": "DOC-181",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1080/10447318.2021.1898828",
+      "url": "https://doi.org/10.1080/10447318.2021.1898828",
+      "fichier": null
+    },
+    {
+      "id": "DOC-182",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "SUS_GRONIER_BAUDET_2021.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/SUS_GRONIER_BAUDET_2021.pdf"
+    },
+    {
+      "id": "DOC-183",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/rechercheformation.2763",
+      "url": "https://doi.org/10.4000/rechercheformation.2763",
+      "fichier": null
+    },
+    {
+      "id": "DOC-184",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1002/ace.306",
+      "url": "https://doi.org/10.1002/ace.306",
+      "fichier": null
+    },
+    {
+      "id": "DOC-185",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.oreilly.com/library/view/scenario-based-e-learning-evidence-based/9781118416457/",
+      "url": "https://www.oreilly.com/library/view/scenario-based-e-learning-evidence-based/9781118416457/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-186",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.oreilly.com/library/view/e-learning-and-the/9781119158660/",
+      "url": "https://www.oreilly.com/library/view/e-learning-and-the/9781119158660/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-187",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.26529/cepsj.2229",
+      "url": "https://doi.org/10.26529/cepsj.2229",
+      "fichier": null
+    },
+    {
+      "id": "DOC-188",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Ettl-Huber_Aberham_Ameseder_2026_CEPS.pdf",
+      "url": null,
+      "fichier": "audragogie/sources/storytelling/Ettl-Huber_Aberham_Ameseder_2026_CEPS.pdf"
+    },
+    {
+      "id": "DOC-189",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.1016/j.learninstruc.2024.101962",
+      "url": "https://doi.org/10.1016/j.learninstruc.2024.101962",
+      "fichier": null
+    },
+    {
+      "id": "DOC-190",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://works.swarthmore.edu/fac-education/190",
+      "url": "https://works.swarthmore.edu/fac-education/190",
+      "fichier": null
+    },
+    {
+      "id": "DOC-191",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Debon_Guiouillier_Roseway_2024.pdf",
+      "url": null,
+      "fichier": "audragogie/sources/storytelling/Debon_Guiouillier_Roseway_2024.pdf"
+    },
+    {
+      "id": "DOC-192",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/activites.1109",
+      "url": "https://doi.org/10.4000/activites.1109",
+      "fichier": null
+    },
+    {
+      "id": "DOC-193",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "L’analyse des travails pour la conception en F -Delgoulet boccara.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/L’analyse des travails pour la conception en F -Delgoulet boccara.pdf"
+    },
+    {
+      "id": "DOC-194",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/activites.1696",
+      "url": "https://doi.org/10.4000/activites.1696",
+      "fichier": null
+    },
+    {
+      "id": "DOC-195",
+      "nature": "Notice de catalogue ou d'auteur",
+      "libelle": "https://www.idref.fr/027057488",
+      "url": "https://www.idref.fr/027057488",
+      "fichier": null
+    },
+    {
+      "id": "DOC-196",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://p90.pasadena.edu/wp-content/uploads/2010/11/Connectivism.pdf",
+      "url": "https://p90.pasadena.edu/wp-content/uploads/2010/11/Connectivism.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-197",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://core.ac.uk/download/46811906.pdf",
+      "url": "https://core.ac.uk/download/46811906.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-198",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Tableau des formats TICE.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/Tableau des formats TICE.pdf"
+    },
+    {
+      "id": "DOC-199",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://uxpajournal.org/wp-content/uploads/sites/7/pdf/JUS_Bangor_May2009.pdf",
+      "url": "https://uxpajournal.org/wp-content/uploads/sites/7/pdf/JUS_Bangor_May2009.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-200",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.4000/ripes.307",
+      "url": "https://doi.org/10.4000/ripes.307",
+      "fichier": null
+    },
+    {
+      "id": "DOC-201",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://uclouvain.be/fr/repertoires/marcel.lebrun",
+      "url": "https://uclouvain.be/fr/repertoires/marcel.lebrun",
+      "fichier": null
+    },
+    {
+      "id": "DOC-202",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.5465/amle.2005.17268566",
+      "url": "https://doi.org/10.5465/amle.2005.17268566",
+      "fichier": null
+    },
+    {
+      "id": "DOC-203",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.oreilly.com/library/view/leaving-addie-for/9781562867119/",
+      "url": "https://www.oreilly.com/library/view/leaving-addie-for/9781562867119/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-204",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "5.Guide-de-conception-FAD_2021-07-02_V2.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/5.Guide-de-conception-FAD_2021-07-02_V2.pdf"
+    },
+    {
+      "id": "DOC-205",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.persee.fr/doc/spira_0994-3722_2014_num_54_1_1043_t11_0203_0000_2",
+      "url": "https://www.persee.fr/doc/spira_0994-3722_2014_num_54_1_1043_t11_0203_0000_2",
+      "fichier": null
+    },
+    {
+      "id": "DOC-206",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "1.vue dens.CR de lecture. Figari et Remaud.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/1.vue dens.CR de lecture. Figari et Remaud.pdf"
+    },
+    {
+      "id": "DOC-207",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "1.1Lenquête par référentialisation.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/1.1Lenquête par référentialisation.pdf"
+    },
+    {
+      "id": "DOC-208",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "1.Hadji, C. 1997. Evaluation et éthique. Pour une évaluation dite valuative.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/1.Hadji, C. 1997. Evaluation et éthique. Pour une évaluation dite valuative.pdf"
+    },
+    {
+      "id": "DOC-209",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Yennek, N. La satisfaction en formation dadultes.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/Yennek, N. La satisfaction en formation dadultes.pdf"
+    },
+    {
+      "id": "DOC-210",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.3917/cis.128.0135",
+      "url": "https://doi.org/10.3917/cis.128.0135",
+      "fichier": null
+    },
+    {
+      "id": "DOC-211",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "4.Dujarier, A.M. Lautomatisation du jugement sur le travail. Mesurer nest pas évaluer..pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/4.Dujarier, A.M. Lautomatisation du jugement sur le travail. Mesurer nest pas évaluer..pdf"
+    },
+    {
+      "id": "DOC-212",
+      "nature": "DOI (article ou ouvrage)",
+      "libelle": "DOI 10.3406/rfp.1989.1412",
+      "url": "https://doi.org/10.3406/rfp.1989.1412",
+      "fichier": null
+    },
+    {
+      "id": "DOC-213",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "3.Cardinet, J. Evaluer sans juger.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/3.Cardinet, J. Evaluer sans juger.pdf"
+    },
+    {
+      "id": "DOC-214",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://revue-mediations.teluq.ca/index.php/Distances/article/view/116",
+      "url": "https://revue-mediations.teluq.ca/index.php/Distances/article/view/116",
+      "fichier": null
+    },
+    {
+      "id": "DOC-215",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://accessibilite.numerique.gouv.fr",
+      "url": "https://accessibilite.numerique.gouv.fr",
+      "fichier": null
+    },
+    {
+      "id": "DOC-216",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://accessibilite.numerique.gouv.fr/doc/RGAA-v4.1.2.odt",
+      "url": "https://accessibilite.numerique.gouv.fr/doc/RGAA-v4.1.2.odt",
+      "fichier": null
+    },
+    {
+      "id": "DOC-217",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.w3.org/TR/WCAG22/",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-218",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://w3.org/standards/history/WCAG22",
+      "url": "https://w3.org/standards/history/WCAG22",
+      "fichier": null
+    },
+    {
+      "id": "DOC-219",
+      "nature": "Texte en ligne",
+      "libelle": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "fichier": null
+    },
+    {
+      "id": "DOC-220",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "http://data.europa.eu/eli/reg/2016/679/oj",
+      "url": "http://data.europa.eu/eli/reg/2016/679/oj",
+      "fichier": null
+    },
+    {
+      "id": "DOC-221",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.legifrance.gouv.fr",
+      "url": "https://www.legifrance.gouv.fr",
+      "fichier": null
+    },
+    {
+      "id": "DOC-222",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.cnil.fr",
+      "url": "https://www.cnil.fr",
+      "fichier": null
+    },
+    {
+      "id": "DOC-223",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000809647",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000809647",
+      "fichier": null
+    },
+    {
+      "id": "DOC-224",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2026-Interbranches-IAG-formation-rapport-v2.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/2026-Interbranches-IAG-formation-rapport-v2.pdf"
+    },
+    {
+      "id": "DOC-225",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2026-Interbranches-IAG-formation-competences-Synthese.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/2026-Interbranches-IAG-formation-competences-Synthese.pdf"
+    },
+    {
+      "id": "DOC-226",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2026-Interbranches-IAG-formation-fiches-pratiques-v2.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/2026-Interbranches-IAG-formation-fiches-pratiques-v2.pdf"
+    },
+    {
+      "id": "DOC-227",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "TACO-Days-2026-Livre-Blanc-sm.pdf",
+      "url": null,
+      "fichier": "Moved chats/Sélection de documents M2 IPM-d6b9f38b/TACO-Days-2026-Livre-Blanc-sm.pdf"
+    },
+    {
+      "id": "DOC-228",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "3.1.Taxonomies_repartition par domaine.CPU.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/3.1.Taxonomies_repartition par domaine.CPU.pdf"
+    },
+    {
+      "id": "DOC-229",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "3.2.activites_en_fonction_du_niveau_taxonomique 1.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/3.2.activites_en_fonction_du_niveau_taxonomique 1.pdf"
+    },
+    {
+      "id": "DOC-230",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Modele scenario classique perso.xlsx",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Modele scenario classique perso.xlsx"
+    },
+    {
+      "id": "DOC-231",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Modele scenario à distance perso.xlsx",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Modele scenario à distance perso.xlsx"
+    },
+    {
+      "id": "DOC-232",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Modele_trame_scenario-pedagogique Sonia Proust.A.xlsx",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Modele_trame_scenario-pedagogique Sonia Proust.A.xlsx"
+    },
+    {
+      "id": "DOC-233",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2.2.Interview_Pernin.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/2.2.Interview_Pernin.pdf"
+    },
+    {
+      "id": "DOC-234",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Checklist Accessibilité numérique.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Checklist Accessibilité numérique.pdf"
+    },
+    {
+      "id": "DOC-235",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "les 13 règles WCAG 2.2.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/les 13 règles WCAG 2.2.pdf"
+    },
+    {
+      "id": "DOC-236",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Grille Mémo - Images  Alternatives rgaa.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/Grille Mémo - Images  Alternatives rgaa.pdf"
+    },
+    {
+      "id": "DOC-237",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Bastien Scapin .pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/Bastien Scapin .pdf"
+    },
+    {
+      "id": "DOC-238",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Test Utilisateurs.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/Test Utilisateurs.pdf"
+    },
+    {
+      "id": "DOC-239",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Du sketch au prototype les niveaux de fidélité en design d’interface.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/Du sketch au prototype les niveaux de fidélité en design d’interface.pdf"
+    },
+    {
+      "id": "DOC-240",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Tableau étape de conception UI.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/Tableau étape de conception UI.pdf"
+    },
+    {
+      "id": "DOC-241",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "3.Cours_Moodboard.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/3.Cours_Moodboard.pdf"
+    },
+    {
+      "id": "DOC-242",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "1.Interface Utilisateur.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports UX design et ergonomie-037c01d5/1.Interface Utilisateur.pdf"
+    },
+    {
+      "id": "DOC-243",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "9.rabardel_1995_quest-ce_quun_instrument 2025_10_15 06_49_01 UTC.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours TICE pour audragogie-256c1e7e/9.rabardel_1995_quest-ce_quun_instrument 2025_10_15 06_49_01 UTC.pdf"
+    },
+    {
+      "id": "DOC-244",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Modele synopsis_Flandin.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Modele synopsis_Flandin.pdf"
+    },
+    {
+      "id": "DOC-245",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "cours Conception de formation et simulation.docx",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/cours Conception de formation et simulation.docx"
+    },
+    {
+      "id": "DOC-246",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Chauvier, 2008, Simuler et faire simuler.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Chauvier, 2008, Simuler et faire simuler.pdf"
+    },
+    {
+      "id": "DOC-247",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "5.1. droits des auteurs.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/5.1. droits des auteurs.pdf"
+    },
+    {
+      "id": "DOC-248",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "5.2.Creative commons.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/5.2.Creative commons.pdf"
+    },
+    {
+      "id": "DOC-249",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "5.3.exceptions du droit dauteur.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/5.3.exceptions du droit dauteur.pdf"
+    },
+    {
+      "id": "DOC-250",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "7.Responsabilité des acteurs des nouvelles technologies.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours pour pratique pro-ff716623/7.Responsabilité des acteurs des nouvelles technologies.pdf"
+    },
+    {
+      "id": "DOC-251",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://podcast.ausha.co/tita-libris/le-storytelling-en-formation-avec-laetitia-flye-sainte-marie",
+      "url": "https://podcast.ausha.co/tita-libris/le-storytelling-en-formation-avec-laetitia-flye-sainte-marie",
+      "fichier": null
+    },
+    {
+      "id": "DOC-252",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://em-lyon.com/fr/executive/portraits/laetitia-flye-sainte-marie",
+      "url": "https://em-lyon.com/fr/executive/portraits/laetitia-flye-sainte-marie",
+      "fichier": null
+    },
+    {
+      "id": "DOC-253",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/ripes/307",
+      "url": "https://journals.openedition.org/ripes/307",
+      "fichier": null
+    },
+    {
+      "id": "DOC-254",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://wikicap.ulb.be/images/0/04/M%C3%A9mos_IPM_13.pdf",
+      "url": "https://wikicap.ulb.be/images/0/04/M%C3%A9mos_IPM_13.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-255",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://learningfromexperience.com/downloads/research-library/learning-styles-and-learning-spaces.pdf",
+      "url": "https://learningfromexperience.com/downloads/research-library/learning-styles-and-learning-spaces.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-256",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "https://www.cnil.fr/fr/cnil-direct/question/comptes-personnels-de-formation-que-faire?visiteur=pro",
+      "url": "https://www.cnil.fr/fr/cnil-direct/question/comptes-personnels-de-formation-que-faire?visiteur=pro",
+      "fichier": null
+    },
+    {
+      "id": "DOC-257",
+      "nature": "Texte en ligne (PDF)",
+      "libelle": "https://www.cnil.fr/sites/cnil/files/atoms/files/referentiel_de_certification_des_prestataires_de_formation_a_la_protection_des_donnees_personnelles.pdf",
+      "url": "https://www.cnil.fr/sites/cnil/files/atoms/files/referentiel_de_certification_des_prestataires_de_formation_a_la_protection_des_donnees_personnelles.pdf",
+      "fichier": null
+    },
+    {
+      "id": "DOC-258",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "6 bonnes pratiques pour être en conformité.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/6 bonnes pratiques pour être en conformité.pdf"
+    },
+    {
+      "id": "DOC-259",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "1.Généralités et séquence 1.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/1.Généralités et séquence 1.pdf"
+    },
+    {
+      "id": "DOC-260",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "6.mini guide pédagogique.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/6.mini guide pédagogique.pdf"
+    },
+    {
+      "id": "DOC-261",
+      "nature": "Page web (éditeur, institution, présentation)",
+      "libelle": "http://www.foad-spirit.net",
+      "url": "http://www.foad-spirit.net",
+      "fichier": null
+    },
+    {
+      "id": "DOC-262",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "3.0.La scénarisation pédagogique cours entier .pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours scénarisation-90a1efb7/3.0.La scénarisation pédagogique cours entier .pdf"
+    },
+    {
+      "id": "DOC-263",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/annexe",
+      "url": "https://code.travail.gouv.fr/code-du-travail/annexe",
+      "fichier": null
+    },
+    {
+      "id": "DOC-264",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/r6316-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/r6316-1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-265",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006178215/",
+      "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006178215/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-266",
+      "nature": "Texte en ligne",
+      "libelle": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006178215/2014-11-27/",
+      "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006178215/2014-11-27/",
+      "fichier": null
+    },
+    {
+      "id": "DOC-267",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "2.Samurçay et Rogalski, 1998.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/2.Samurçay et Rogalski, 1998.pdf"
+    },
+    {
+      "id": "DOC-268",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "1.Pastré, 2007.pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/1.Pastré, 2007.pdf"
+    },
+    {
+      "id": "DOC-269",
+      "nature": "Texte en ligne",
+      "libelle": "https://journals.openedition.org/ree/3899",
+      "url": "https://journals.openedition.org/ree/3899",
+      "fichier": null
+    },
+    {
+      "id": "DOC-270",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Faire émerger le réel du travail .pdf",
+      "url": null,
+      "fichier": "Moved chats/Supports de cours didactique professionnelle-dc194498/Faire émerger le réel du travail .pdf"
+    },
+    {
+      "id": "DOC-271",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l6113-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l6113-1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-272",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l6113-6",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l6113-6",
+      "fichier": null
+    },
+    {
+      "id": "DOC-273",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l4141-2",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l4141-2",
+      "fichier": null
+    },
+    {
+      "id": "DOC-274",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l6411-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l6411-1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-275",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l6323-6",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l6323-6",
+      "fichier": null
+    },
+    {
+      "id": "DOC-276",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l6323-17-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l6323-17-1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-277",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l6324-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l6324-1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-278",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l6313-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l6313-1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-279",
+      "nature": "Texte en ligne",
+      "libelle": "https://code.travail.gouv.fr/code-du-travail/l6353-1",
+      "url": "https://code.travail.gouv.fr/code-du-travail/l6353-1",
+      "fichier": null
+    },
+    {
+      "id": "DOC-280",
+      "nature": "Document du projet (support de cours ou fichier transmis)",
+      "libelle": "Guide_lecture_Qualiopi_V9_2024-01-08.pdf",
+      "url": null,
+      "fichier": "audragogie/sources/Guide_lecture_Qualiopi_V9_2024-01-08.pdf"
+    }
+  ]
+}

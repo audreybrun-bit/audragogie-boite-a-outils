@@ -1,0 +1,468 @@
+{
+  "meta": {
+    "genereLe": "2026-12-19",
+    "source": "Base_auteurs.xlsx, onglet Étiquettes",
+    "script": "convertir_excel.py v1.6",
+    "nombre": 20
+  },
+  "items": [
+    {
+      "code": "T01",
+      "libelle": "Analyse de l'activité réelle",
+      "definition": "Comprendre le travail réel (tâche, activité, prescrit) avant de concevoir.",
+      "phases": [
+        "P1",
+        "P2"
+      ],
+      "questionControle": "Ai-je observé ou fait verbaliser l'activité réelle, et pas seulement le prescrit ?",
+      "apports": [
+        "AUT-011-a",
+        "AUT-011-b",
+        "AUT-025-a",
+        "AUT-030-a",
+        "AUT-031-a",
+        "AUT-046-a",
+        "AUT-075-a",
+        "AUT-078-a",
+        "AUT-079-a",
+        "AUT-084-a",
+        "AUT-086-a",
+        "AUT-090-a",
+        "AUT-095-a",
+        "AUT-103-a",
+        "AUT-104-a",
+        "AUT-105-a",
+        "AUT-106-a",
+        "AUT-120-a"
+      ]
+    },
+    {
+      "code": "T02",
+      "libelle": "Demande, besoins et référentiels",
+      "definition": "Analyser la demande, le besoin et les référentiels (titres pro, compétences).",
+      "phases": [
+        "P1",
+        "P3"
+      ],
+      "questionControle": "Chaque objectif renvoie-t-il à une compétence du référentiel et à un besoin identifié ?",
+      "apports": [
+        "AUT-009-a",
+        "AUT-021-a",
+        "AUT-028-a",
+        "AUT-048-a",
+        "AUT-051-a",
+        "AUT-058-a",
+        "AUT-075-a",
+        "AUT-086-a",
+        "AUT-106-a",
+        "AUT-119-a"
+      ]
+    },
+    {
+      "code": "T03",
+      "libelle": "Andragogie et spécificités de l'adulte",
+      "definition": "Expérience, autonomie, besoin de savoir, apprentissage tout au long de la vie.",
+      "phases": [
+        "P2",
+        "P4"
+      ],
+      "questionControle": "Le dispositif part-il de l'expérience des adultes et explicite-t-il l'utilité de chaque étape ?",
+      "apports": [
+        "AUT-002-a",
+        "AUT-006-a",
+        "AUT-008-a",
+        "AUT-013-a",
+        "AUT-016-a",
+        "AUT-017-a",
+        "AUT-017-b",
+        "AUT-018-a",
+        "AUT-019-a",
+        "AUT-019-b",
+        "AUT-023-a",
+        "AUT-035-a",
+        "AUT-036-a",
+        "AUT-054-a",
+        "AUT-097-a",
+        "AUT-104-a",
+        "AUT-114-a",
+        "AUT-118-a"
+      ]
+    },
+    {
+      "code": "T04",
+      "libelle": "Identité, parcours et projet",
+      "definition": "Projet, transitions, reconversions, identité professionnelle.",
+      "phases": [
+        "P1",
+        "P2",
+        "P8"
+      ],
+      "questionControle": "Le projet personnel de l'apprenant est-il exprimé et pris en compte dans le parcours ?",
+      "apports": [
+        "AUT-009-a",
+        "AUT-020-a",
+        "AUT-027-a",
+        "AUT-032-a",
+        "AUT-036-a",
+        "AUT-038-a"
+      ]
+    },
+    {
+      "code": "T05",
+      "libelle": "Objectifs et alignement pédagogique",
+      "definition": "Formuler des objectifs évaluables et aligner activités et évaluation.",
+      "phases": [
+        "P3",
+        "P4",
+        "P10"
+      ],
+      "questionControle": "Objectifs, activités et évaluations sont-ils cohérents entre eux ?",
+      "apports": [
+        "AUT-040-a",
+        "AUT-041-a",
+        "AUT-058-a",
+        "AUT-064-a",
+        "AUT-087-a"
+      ]
+    },
+    {
+      "code": "T06",
+      "libelle": "Scénarisation et conception pédagogique",
+      "definition": "Concevoir séquences, situations et activités d'apprentissage.",
+      "phases": [
+        "P4",
+        "P5"
+      ],
+      "questionControle": "Les activités mobilisent-elles des situations réelles et un niveau de réflexion suffisant ?",
+      "apports": [
+        "AUT-002-a",
+        "AUT-003-a",
+        "AUT-006-a",
+        "AUT-025-a",
+        "AUT-031-a",
+        "AUT-041-a",
+        "AUT-047-a",
+        "AUT-049-b",
+        "AUT-052-a",
+        "AUT-062-a",
+        "AUT-067-a",
+        "AUT-075-a",
+        "AUT-080-a",
+        "AUT-081-a",
+        "AUT-083-a",
+        "AUT-087-a",
+        "AUT-088-a",
+        "AUT-096-a",
+        "AUT-097-a",
+        "AUT-098-a",
+        "AUT-099-a",
+        "AUT-101-a",
+        "AUT-103-a",
+        "AUT-107-a",
+        "AUT-113-a",
+        "AUT-114-a",
+        "AUT-115-a"
+      ]
+    },
+    {
+      "code": "T07",
+      "libelle": "Constructivisme et apprentissage social",
+      "definition": "Construction des connaissances, interaction, médiation, étayage.",
+      "phases": [
+        "P4",
+        "P8"
+      ],
+      "questionControle": "Y a-t-il des interactions et un étayage prévus pour chaque palier ?",
+      "apports": [
+        "AUT-003-a",
+        "AUT-007-a",
+        "AUT-026-a",
+        "AUT-030-a",
+        "AUT-052-a",
+        "AUT-067-a",
+        "AUT-078-a",
+        "AUT-107-a",
+        "AUT-113-a"
+      ]
+    },
+    {
+      "code": "T08",
+      "libelle": "Multimédia, ergonomie et interface",
+      "definition": "Conception des contenus, de l'interface et de l'utilisabilité.",
+      "phases": [
+        "P6",
+        "P7"
+      ],
+      "questionControle": "Les contenus et l'interface ont-ils été testés selon des critères ergonomiques ?",
+      "apports": [
+        "AUT-042-a",
+        "AUT-045-a",
+        "AUT-046-a",
+        "AUT-053-a",
+        "AUT-063-a",
+        "AUT-082-a",
+        "AUT-083-a",
+        "AUT-094-a",
+        "AUT-098-b",
+        "AUT-100-a",
+        "AUT-111-a",
+        "AUT-112-a"
+      ]
+    },
+    {
+      "code": "T09",
+      "libelle": "Dispositif, médiatisation et e-formation",
+      "definition": "Choix des modalités, médiatisation, présence à distance.",
+      "phases": [
+        "P5",
+        "P8"
+      ],
+      "questionControle": "La modalité retenue (présentiel, hybride, Moodle) est-elle justifiée ?",
+      "apports": [
+        "AUT-043-a",
+        "AUT-046-a",
+        "AUT-049-a",
+        "AUT-049-b",
+        "AUT-057-a",
+        "AUT-060-a",
+        "AUT-062-a",
+        "AUT-082-a",
+        "AUT-089-a",
+        "AUT-098-a",
+        "AUT-102-a",
+        "AUT-108-a",
+        "AUT-109-a",
+        "AUT-113-a"
+      ]
+    },
+    {
+      "code": "T10",
+      "libelle": "Tutorat et accompagnement",
+      "definition": "Posture et formes d'accompagnement du tuteur ou formateur.",
+      "phases": [
+        "P8"
+      ],
+      "questionControle": "Les rôles et la fréquence du tutorat sont-ils définis dans un plan ?",
+      "apports": [
+        "AUT-004-a",
+        "AUT-005-a",
+        "AUT-007-a",
+        "AUT-008-a",
+        "AUT-011-a",
+        "AUT-011-b",
+        "AUT-026-a",
+        "AUT-055-a",
+        "AUT-057-a",
+        "AUT-060-a",
+        "AUT-091-a",
+        "AUT-121-a"
+      ]
+    },
+    {
+      "code": "T11",
+      "libelle": "Motivation et engagement",
+      "definition": "Besoins psychologiques, efficacité personnelle, persévérance, sens.",
+      "phases": [
+        "P9"
+      ],
+      "questionControle": "Le dispositif soutient-il l'autonomie, la compétence et le lien social ?",
+      "apports": [
+        "AUT-001-a",
+        "AUT-006-a",
+        "AUT-007-a",
+        "AUT-010-a",
+        "AUT-017-a",
+        "AUT-019-a",
+        "AUT-019-b",
+        "AUT-022-a",
+        "AUT-034-a",
+        "AUT-035-a",
+        "AUT-037-a",
+        "AUT-056-a",
+        "AUT-061-a",
+        "AUT-096-a",
+        "AUT-099-a",
+        "AUT-100-a"
+      ]
+    },
+    {
+      "code": "T12",
+      "libelle": "Évaluation et compétence",
+      "definition": "Évaluer les acquis, les compétences et le dispositif.",
+      "phases": [
+        "P3",
+        "P10"
+      ],
+      "questionControle": "Les évaluations se font-elles en situation, avec des critères connus ?",
+      "apports": [
+        "AUT-012-b",
+        "AUT-021-a",
+        "AUT-028-a",
+        "AUT-040-a",
+        "AUT-041-a",
+        "AUT-048-a",
+        "AUT-050-b",
+        "AUT-051-a",
+        "AUT-058-a",
+        "AUT-063-a",
+        "AUT-064-a",
+        "AUT-092-a",
+        "AUT-093-a",
+        "AUT-094-a",
+        "AUT-101-a",
+        "AUT-111-a",
+        "AUT-112-a",
+        "AUT-116-a",
+        "AUT-117-a",
+        "AUT-118-a",
+        "AUT-119-a",
+        "AUT-120-a",
+        "AUT-121-a"
+      ]
+    },
+    {
+      "code": "T13",
+      "libelle": "Posture, éthique et professionnalisation",
+      "definition": "Posture du formateur, éthique, professionnalisation, responsabilité.",
+      "phases": [
+        "P12"
+      ],
+      "questionControle": "Les choix du dispositif sont-ils justifiés éthiquement et pédagogiquement ?",
+      "apports": [
+        "AUT-001-a",
+        "AUT-004-a",
+        "AUT-012-a",
+        "AUT-012-b",
+        "AUT-016-a",
+        "AUT-027-a",
+        "AUT-032-a",
+        "AUT-047-a",
+        "AUT-069-a",
+        "AUT-070-a",
+        "AUT-117-a"
+      ]
+    },
+    {
+      "code": "T14",
+      "libelle": "Prospective et futurs",
+      "definition": "Anticiper, construire des scénarios d'avenir, design fiction.",
+      "phases": [
+        "P1",
+        "P3"
+      ],
+      "questionControle": "Ai-je envisagé plusieurs scénarios d'évolution du métier ou du dispositif ?",
+      "apports": [
+        "AUT-072-a",
+        "AUT-073-a",
+        "AUT-074-a",
+        "AUT-084-a"
+      ]
+    },
+    {
+      "code": "T15",
+      "libelle": "Simulation et situations fictives",
+      "definition": "Simulation, jeu, situations fictives pour apprendre.",
+      "phases": [
+        "P4"
+      ],
+      "questionControle": "La simulation proposée a-t-elle un but d'apprentissage explicite ?",
+      "apports": [
+        "AUT-005-a",
+        "AUT-074-a",
+        "AUT-085-a",
+        "AUT-090-a",
+        "AUT-105-a",
+        "AUT-110-a"
+      ]
+    },
+    {
+      "code": "T16",
+      "libelle": "Groupe et collectif",
+      "definition": "Dynamique de groupe, travail collectif, présence des pairs.",
+      "phases": [
+        "P8",
+        "P9"
+      ],
+      "questionControle": "Les activités collectives sont-elles structurées et animées ?",
+      "apports": [
+        "AUT-005-a",
+        "AUT-008-a",
+        "AUT-023-a",
+        "AUT-030-a",
+        "AUT-057-a",
+        "AUT-091-a",
+        "AUT-108-a",
+        "AUT-109-a"
+      ]
+    },
+    {
+      "code": "T17",
+      "libelle": "Temps, attention et numérique",
+      "definition": "Accélération, attention, surcharge, rapport au temps.",
+      "phases": [
+        "P4",
+        "P6"
+      ],
+      "questionControle": "La charge et la durée tiennent-elles compte de l'attention disponible ?",
+      "apports": [
+        "AUT-034-a",
+        "AUT-053-a",
+        "AUT-070-a"
+      ]
+    },
+    {
+      "code": "T18",
+      "libelle": "Qualité et amélioration continue",
+      "definition": "Démarche qualité, certification, amélioration continue.",
+      "phases": [
+        "P11"
+      ],
+      "questionControle": "Le dispositif a-t-il des indicateurs, un recueil et une boucle d'amélioration ?",
+      "apports": [
+        "AUT-021-a",
+        "AUT-050-b",
+        "AUT-054-a",
+        "AUT-058-a",
+        "AUT-116-a"
+      ]
+    },
+    {
+      "code": "T19",
+      "libelle": "Savoirs, didactique et rapport au savoir",
+      "definition": "Transposition, situations didactiques, concepts, rapport au savoir.",
+      "phases": [
+        "P3",
+        "P4",
+        "P7"
+      ],
+      "questionControle": "Les savoirs sont-ils transposés pour être enseignables et gardent-ils du sens ?",
+      "apports": [
+        "AUT-010-a",
+        "AUT-025-a",
+        "AUT-047-a",
+        "AUT-051-a",
+        "AUT-052-a",
+        "AUT-080-a",
+        "AUT-081-a"
+      ]
+    },
+    {
+      "code": "T20",
+      "libelle": "Lecture du public et du contexte",
+      "definition": "Multiréférentialité, identités, contexte social.",
+      "phases": [
+        "P2"
+      ],
+      "questionControle": "Public, contexte et contraintes ont-ils été analysés sous plusieurs angles ?",
+      "apports": [
+        "AUT-010-a",
+        "AUT-018-a",
+        "AUT-019-a",
+        "AUT-020-a",
+        "AUT-038-a",
+        "AUT-050-a",
+        "AUT-061-a"
+      ]
+    }
+  ]
+}

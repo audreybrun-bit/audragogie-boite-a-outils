@@ -1,0 +1,441 @@
+{
+  "meta": {
+    "genereLe": "2026-12-19",
+    "source": "Base_auteurs.xlsx, onglets Synthèse_phases et Par_phase",
+    "script": "convertir_excel.py v1.6",
+    "nombre": 12
+  },
+  "items": [
+    {
+      "id": "P1",
+      "intitule": "Analyse de la demande et des besoins",
+      "auteursSynthese": "Lindeman (Approche par les situations); Knowles (Andragogie); Pastré (Organisateur de l'activité); Engeström (Apprentissage expansif); Berger (Prospective); Boutinet (Projet : anticipation opérat); Léontiev (Activité); Pottiez (Retour sur les attentes)",
+      "apports": [
+        "AUT-002-a",
+        "AUT-006-a",
+        "AUT-009-a",
+        "AUT-011-a",
+        "AUT-021-a",
+        "AUT-025-a",
+        "AUT-030-a",
+        "AUT-031-a",
+        "AUT-058-a",
+        "AUT-072-a",
+        "AUT-073-a",
+        "AUT-075-a",
+        "AUT-078-a",
+        "AUT-079-a",
+        "AUT-084-a",
+        "AUT-086-a",
+        "AUT-089-a",
+        "AUT-095-a",
+        "AUT-103-a",
+        "AUT-104-a",
+        "AUT-105-a",
+        "AUT-106-a",
+        "AUT-119-a"
+      ],
+      "etiquettes": [
+        "T01",
+        "T02",
+        "T04",
+        "T14"
+      ],
+      "outils": [
+        "OUT-P1-01",
+        "OUT-P1-02",
+        "OUT-P1-03",
+        "OUT-P1-04",
+        "OUT-P1-05",
+        "OUT-P1-06"
+      ]
+    },
+    {
+      "id": "P2",
+      "intitule": "Analyse du public et du contexte",
+      "auteursSynthese": "Lindeman (Approche par les situations); Knowles (Andragogie); Carré (Apprenance); Kaddouri (Dynamiques identitaires); Charlot (Rapport au savoir); Leplat (Tâche prescrite, activité ré); Clot (Instruction au sosie)",
+      "apports": [
+        "AUT-002-a",
+        "AUT-006-a",
+        "AUT-010-a",
+        "AUT-011-a",
+        "AUT-011-b",
+        "AUT-013-a",
+        "AUT-017-a",
+        "AUT-020-a",
+        "AUT-038-a",
+        "AUT-050-a",
+        "AUT-079-a",
+        "AUT-104-a"
+      ],
+      "etiquettes": [
+        "T01",
+        "T03",
+        "T04",
+        "T20"
+      ],
+      "outils": [
+        "OUT-P2-01",
+        "OUT-P2-02",
+        "OUT-P2-03",
+        "OUT-P2-04"
+      ]
+    },
+    {
+      "id": "P3",
+      "intitule": "Objectifs et référentiels",
+      "auteursSynthese": "Pastré (Organisateur de l'activité); Biggs (Constructive alignment); Le Boterf (Compétence comme agir pertin); Boutinet (Projet : anticipation opérat); Wittorski (Professionnalisation); Perrenoud (Compétences); Berthiaume & Daele (Objectifs d'apprentissage)",
+      "apports": [
+        "AUT-009-a",
+        "AUT-021-a",
+        "AUT-025-a",
+        "AUT-028-a",
+        "AUT-032-a",
+        "AUT-040-a",
+        "AUT-041-a",
+        "AUT-048-a",
+        "AUT-051-a",
+        "AUT-058-a",
+        "AUT-064-a",
+        "AUT-087-a"
+      ],
+      "etiquettes": [
+        "T02",
+        "T05",
+        "T12",
+        "T14",
+        "T19"
+      ],
+      "outils": [
+        "OUT-P3-01",
+        "OUT-P3-02",
+        "OUT-P3-03",
+        "OUT-P3-04"
+      ]
+    },
+    {
+      "id": "P4",
+      "intitule": "Conception pédagogique et scénarisation",
+      "auteursSynthese": "Lindeman (Approche par les situations); Piaget (Construction de l'intelligen); Knowles (Andragogie); Pastré (Organisateur de l'activité); Vygotski (Zone proximale de développem); Engeström (Apprentissage expansif); Biggs (Constructive alignment)",
+      "apports": [
+        "AUT-002-a",
+        "AUT-003-a",
+        "AUT-006-a",
+        "AUT-013-a",
+        "AUT-017-b",
+        "AUT-025-a",
+        "AUT-026-a",
+        "AUT-030-a",
+        "AUT-031-a",
+        "AUT-041-a",
+        "AUT-047-a",
+        "AUT-049-b",
+        "AUT-052-a",
+        "AUT-053-a",
+        "AUT-058-a",
+        "AUT-062-a",
+        "AUT-067-a",
+        "AUT-074-a",
+        "AUT-075-a",
+        "AUT-076-a",
+        "AUT-080-a",
+        "AUT-081-a",
+        "AUT-085-a",
+        "AUT-087-a",
+        "AUT-088-a",
+        "AUT-090-a",
+        "AUT-095-a",
+        "AUT-096-a",
+        "AUT-097-a",
+        "AUT-098-a",
+        "AUT-099-a",
+        "AUT-101-a",
+        "AUT-103-a",
+        "AUT-105-a",
+        "AUT-107-a",
+        "AUT-113-a",
+        "AUT-114-a",
+        "AUT-115-a"
+      ],
+      "etiquettes": [
+        "T03",
+        "T05",
+        "T06",
+        "T07",
+        "T15",
+        "T17",
+        "T19"
+      ],
+      "outils": [
+        "OUT-P4-01",
+        "OUT-P4-02",
+        "OUT-P4-03",
+        "OUT-P4-04",
+        "OUT-P4-05",
+        "OUT-P4-06",
+        "OUT-P4-07",
+        "OUT-P4-08",
+        "OUT-P4-09",
+        "OUT-P4-10",
+        "OUT-P4-11",
+        "OUT-P4-12",
+        "OUT-P4-13"
+      ]
+    },
+    {
+      "id": "P5",
+      "intitule": "Modalités et outils",
+      "auteursSynthese": "Rabardel (Instrument, artefact, schème); Peraya (Médiatisation); Bruillard (Usages des TICE); Jacquinot-Delaunay (Communication éducative médi)",
+      "apports": [
+        "AUT-033-a",
+        "AUT-043-a",
+        "AUT-046-a",
+        "AUT-049-a",
+        "AUT-049-b",
+        "AUT-082-a",
+        "AUT-089-a",
+        "AUT-102-a",
+        "AUT-105-a",
+        "AUT-107-a",
+        "AUT-108-a",
+        "AUT-109-a",
+        "AUT-110-a",
+        "AUT-113-a"
+      ],
+      "etiquettes": [
+        "T06",
+        "T09"
+      ],
+      "outils": [
+        "OUT-P5-01",
+        "OUT-P5-02",
+        "OUT-P5-03"
+      ]
+    },
+    {
+      "id": "P6",
+      "intitule": "Interface et ergonomie",
+      "auteursSynthese": "Rabardel (Instrument, artefact, schème); Peraya (Médiatisation); Patino (Attention); Mayer (Théorie cognitive de l'appre); Bastien & Scapin (8 critères principaux); Preece (Interaction design); Norman (Affordances)",
+      "apports": [
+        "AUT-042-a",
+        "AUT-045-a",
+        "AUT-046-a",
+        "AUT-049-a",
+        "AUT-053-a",
+        "AUT-063-a",
+        "AUT-083-a",
+        "AUT-094-a",
+        "AUT-098-b",
+        "AUT-111-a",
+        "AUT-112-a"
+      ],
+      "etiquettes": [
+        "T08",
+        "T17"
+      ],
+      "outils": [
+        "OUT-P6-01",
+        "OUT-P6-02",
+        "OUT-P6-03",
+        "OUT-P6-04"
+      ]
+    },
+    {
+      "id": "P7",
+      "intitule": "Production des contenus",
+      "auteursSynthese": "Chevallard (Transposition didactique); Mayer (Théorie cognitive de l'appre); Jacquinot-Delaunay (Communication éducative médi)",
+      "apports": [
+        "AUT-080-a",
+        "AUT-082-a",
+        "AUT-083-a",
+        "AUT-090-a",
+        "AUT-096-a",
+        "AUT-098-a",
+        "AUT-098-b",
+        "AUT-099-a",
+        "AUT-100-a",
+        "AUT-102-a",
+        "AUT-110-a",
+        "AUT-115-a"
+      ],
+      "etiquettes": [
+        "T08",
+        "T19"
+      ],
+      "outils": [
+        "OUT-P7-01",
+        "OUT-P7-02",
+        "OUT-P7-03",
+        "OUT-P7-04",
+        "OUT-P7-05"
+      ]
+    },
+    {
+      "id": "P8",
+      "intitule": "Animation, tutorat, accompagnement",
+      "auteursSynthese": "Bandura (Sentiment d'efficacité perso); Labelle (Réciprocité éducative); Kaddouri (Dynamiques identitaires); Vygotski (Zone proximale de développem); Jézégou (Présence à distance); Proust-Androwkha (Présence des pairs); Boutinet (Projet : anticipation opérat)",
+      "apports": [
+        "AUT-004-a",
+        "AUT-005-a",
+        "AUT-007-a",
+        "AUT-008-a",
+        "AUT-009-a",
+        "AUT-011-b",
+        "AUT-020-a",
+        "AUT-026-a",
+        "AUT-036-a",
+        "AUT-055-a",
+        "AUT-057-a",
+        "AUT-060-a",
+        "AUT-091-a",
+        "AUT-108-a",
+        "AUT-114-a",
+        "AUT-121-a"
+      ],
+      "etiquettes": [
+        "T04",
+        "T07",
+        "T09",
+        "T10",
+        "T16"
+      ],
+      "outils": [
+        "OUT-P8-01",
+        "OUT-P8-02",
+        "OUT-P8-03",
+        "OUT-P8-04",
+        "OUT-P8-05",
+        "OUT-P8-06",
+        "OUT-P8-07"
+      ]
+    },
+    {
+      "id": "P9",
+      "intitule": "Motivation et engagement",
+      "auteursSynthese": "Piaget (Construction de l'intelligen); Knowles (Andragogie); Bandura (Sentiment d'efficacité perso); Labelle (Réciprocité éducative); Carré (Apprenance); Deci & Ryan (Compétence, autonomie, relat); Dewey (Learning by doing)",
+      "apports": [
+        "AUT-001-a",
+        "AUT-003-a",
+        "AUT-006-a",
+        "AUT-007-a",
+        "AUT-008-a",
+        "AUT-010-a",
+        "AUT-017-a",
+        "AUT-019-a",
+        "AUT-019-b",
+        "AUT-022-a",
+        "AUT-034-a",
+        "AUT-035-a",
+        "AUT-037-a",
+        "AUT-056-a",
+        "AUT-057-a",
+        "AUT-061-a",
+        "AUT-067-a",
+        "AUT-096-a",
+        "AUT-097-a"
+      ],
+      "etiquettes": [
+        "T11",
+        "T16"
+      ],
+      "outils": [
+        "OUT-P9-01",
+        "OUT-P9-02",
+        "OUT-P9-03"
+      ]
+    },
+    {
+      "id": "P10",
+      "intitule": "Évaluation",
+      "auteursSynthese": "Biggs (Constructive alignment); Le Boterf (Compétence comme agir pertin); Berthiaume & Daele (Objectifs d'apprentissage); Anderson & Krathwohl (Taxonomie révisée); Ardouin (Ingénierie de formation); Figari & Remaud (Référentialisation); Hadji (Évaluation valuative); Ardoino & Berger (Contrôle / évaluation); Yennek (Satisfaction en formation); Cardinet (Évaluation descriptive); Dujarier (Mesurer n'est pas évaluer)",
+      "apports": [
+        "AUT-012-b",
+        "AUT-017-b",
+        "AUT-040-a",
+        "AUT-041-a",
+        "AUT-048-a",
+        "AUT-050-b",
+        "AUT-058-a",
+        "AUT-064-a",
+        "AUT-089-a",
+        "AUT-092-a",
+        "AUT-093-a",
+        "AUT-094-a",
+        "AUT-099-a",
+        "AUT-101-a",
+        "AUT-111-a",
+        "AUT-112-a",
+        "AUT-113-a",
+        "AUT-116-a",
+        "AUT-117-a",
+        "AUT-118-a",
+        "AUT-119-a",
+        "AUT-120-a",
+        "AUT-121-a"
+      ],
+      "etiquettes": [
+        "T05",
+        "T12"
+      ],
+      "outils": [
+        "OUT-P10-01",
+        "OUT-P10-02",
+        "OUT-P10-03",
+        "OUT-P10-04",
+        "OUT-P10-05"
+      ]
+    },
+    {
+      "id": "P11",
+      "intitule": "Qualité et amélioration continue",
+      "auteursSynthese": "Six (Prescription); Labruffe; Figari & Remaud (Référentialisation); Ardoino & Berger (Contrôle / évaluation); Yennek (Satisfaction en formation)",
+      "apports": [
+        "AUT-050-b",
+        "AUT-054-a",
+        "AUT-086-a",
+        "AUT-092-a",
+        "AUT-093-a",
+        "AUT-106-a",
+        "AUT-116-a",
+        "AUT-118-a",
+        "AUT-120-a"
+      ],
+      "etiquettes": [
+        "T18"
+      ],
+      "outils": [
+        "OUT-P11-01",
+        "OUT-P11-02",
+        "OUT-P11-03",
+        "OUT-P11-04",
+        "OUT-P11-05"
+      ]
+    },
+    {
+      "id": "P12",
+      "intitule": "Posture, éthique, professionnalisation",
+      "auteursSynthese": "Beauvais Azzaro (Posture éthique); De Lescure (Professionnalisation des for); Mauss (Obligations de donner, de re); Rancière (Maître ignorant); Wittorski (Professionnalisation); Jonas (Principe responsabilité); Le Goff; Hadji (Évaluation valuative); Beauvais (Éthiques de la responsabilité)",
+      "apports": [
+        "AUT-001-a",
+        "AUT-004-a",
+        "AUT-012-a",
+        "AUT-012-b",
+        "AUT-016-a",
+        "AUT-027-a",
+        "AUT-032-a",
+        "AUT-069-a",
+        "AUT-070-a",
+        "AUT-117-a"
+      ],
+      "etiquettes": [
+        "T13"
+      ],
+      "outils": [
+        "OUT-P12-01",
+        "OUT-P12-02",
+        "OUT-P12-03",
+        "OUT-P12-04"
+      ]
+    }
+  ]
+}

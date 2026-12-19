@@ -1,0 +1,1180 @@
+{
+  "meta": {
+    "genereLe": "2026-12-19",
+    "source": "Base_auteurs.xlsx, onglet Biblio_APA7",
+    "script": "convertir_excel.py v1.6",
+    "nombre": 136
+  },
+  "items": [
+    {
+      "cellule": "Biblio_APA7!A2",
+      "texteAPA": "Anderson, L. W., & Krathwohl, D. R. (Éds.). (2001). A taxonomy for learning, teaching, and assessing: A revision of Bloom's taxonomy of educational objectives. Longman.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B2",
+      "texteAPA": "Brousseau, G. [année à confirmer]. Les obstacles épistémologiques, problèmes et ingénierie didactique. https://hal.science/DIDACTIQUE/hal-00516595",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-081",
+      "documents": [
+        "DOC-147"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A3",
+      "texteAPA": "Ardoino, J. (1999). La multiréférentialité et l'éducation à la fin du XXe siècle. Pratiques de formation / Analyses, 36, 147–157.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-050",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B3",
+      "texteAPA": "Carré, P. [année à confirmer]. L'apprenance : une autre culture de la formation. In E. Bourgeois & S. Enlart (Dir.), Apprendre dans l'entreprise. PUF. https://www.iesf.fr/offres/doc_inline_src/752/4_CARRE+texte.pdf",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-017",
+      "documents": [
+        "DOC-033"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A4",
+      "texteAPA": "Ardouin, T. (2023). Ingénierie de formation (6e éd.). Dunod.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-058",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B4",
+      "texteAPA": "Chevallard, Y. [année à confirmer]. Pourquoi la transposition didactique ? http://yves.chevallard.free.fr/spip/spip/IMG/pdf/Pourquoi_la_transposition_didactique.pdf",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-080",
+      "documents": [
+        "DOC-143"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A5",
+      "texteAPA": "Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review, 84(2), 191–215. https://doi.org/10.1037/0033-295X.84.2.191",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-007",
+      "documents": [
+        "DOC-008"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B5",
+      "texteAPA": "Clot, Y., & Prot, B. (2013). [titre et support à vérifier].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-011",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A6",
+      "texteAPA": "Bastien, J. M. C., & Scapin, D. L. (1993). Ergonomic criteria for the evaluation of human-computer interfaces (RT-0156). INRIA. https://inria.hal.science/inria-00070012",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": [
+        "DOC-109"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B6",
+      "texteAPA": "Dewey, J. (1916). Democracy and education. [éditeur à confirmer]. https://www.gutenberg.org/files/852/852-h/852-h.htm",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-067",
+      "documents": [
+        "DOC-116"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A7",
+      "texteAPA": "Beauvais Azzaro, M. (2014). La posture éthique en formation des adultes. L'Harmattan. https://hal.science/hal-04008278",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-012",
+      "documents": [
+        "DOC-024"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B7",
+      "texteAPA": "Dubar, C. La socialisation. Construction des identités sociales et professionnelles. Armand Colin (1re éd. 1991 ; édition à préciser).",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-038",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A8",
+      "texteAPA": "Berger, G. (1964). Phénoménologie du temps et prospective. Presses universitaires de France.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-073",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B8",
+      "texteAPA": "Knowles, M. S., Holton, E. F., III, & Swanson, R. A. The adult learner. Routledge. (édition à préciser)",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-006",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A9",
+      "texteAPA": "Berthiaume, D., & Daele, A. (2013). Comment clarifier les apprentissages visés par un enseignement ? In D. Berthiaume & N. Rege Colet (Éds.), La pédagogie de l'enseignement supérieur. Peter Lang.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B9",
+      "texteAPA": "Le Boterf, G. [année à confirmer]. Apprendre à agir et à interagir en professionnel compétent et responsable [entretien]. Perspectives, Université de Sherbrooke. https://www.usherbrooke.ca/ssf/fileadmin/sites/ssf/Perspectives_SSF/article_entretien_Guy_Le_Boterf_sur_professionnalisation.pdf",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-048",
+      "documents": [
+        "DOC-086"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A10",
+      "texteAPA": "Biggs, J. (1996). Enhancing teaching through constructive alignment. Higher Education, 32(3), 347–364. https://doi.org/10.1007/BF00138871",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-041",
+      "documents": [
+        "DOC-076"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B10",
+      "texteAPA": "Leplat, J., & Cuny, X. (1977)",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-079",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A11",
+      "texteAPA": "Bourgeois, É., & Nizet, J. (1997). Apprentissage et formation des adultes. PUF.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-019",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B11",
+      "texteAPA": "Leplat, J., & Hoc, J.-M. (1983).",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-079",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A12",
+      "texteAPA": "Boutinet, J.-P. (1990). Anthropologie du projet. Presses universitaires de France.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-009",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B12",
+      "texteAPA": "Léontiev, A. N. (2022). Activité, conscience, personnalité. [éditeur à confirmer].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-078",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A13",
+      "texteAPA": "Brousseau, G. (1998). Théorie des situations didactiques. La Pensée sauvage.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-081",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B13",
+      "texteAPA": "Léontiev, A. N. (1976). [œuvre à confirmer].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-078",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A14",
+      "texteAPA": "Charlot, B. (1997). Du rapport au savoir. Éléments pour une théorie. Anthropos.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-010",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B14",
+      "texteAPA": "Mauss, M. Essai sur le don. Les classiques des sciences sociales (UQAC). Année et éditeur d'origine à vérifier.",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-001",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A15",
+      "texteAPA": "Chauvier, S. (2008). Simuler et faire simuler. Revue philosophique de la France et de l'étranger, 133(3), 279–286.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-085",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B15",
+      "texteAPA": "Pernin, J.-P., & Lejeune, A. [année à vérifier]. Dispositifs d'apprentissage instrumentés par les technologies.",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-062",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A16",
+      "texteAPA": "Chauvigné, C. (2010). Les référentiels en formation. Des normes en confrontation. Recherche et formation, 64, 77–89. https://doi.org/10.4000/rechercheformation.210",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-028",
+      "documents": [
+        "DOC-053"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B16",
+      "texteAPA": "Piaget, J. (1937). La construction du réel chez l'enfant. [éditeur à vérifier].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-003",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A17",
+      "texteAPA": "Chevallard, Y. (1985). La transposition didactique : du savoir savant au savoir enseigné. La Pensée sauvage (2e éd. 1991).",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-080",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B17",
+      "texteAPA": "Pineau, G. [Produire sa vie : autoformation et autobiographie, 1983 ou 1984 selon sources].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-036",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A18",
+      "texteAPA": "Clot, Y. (2008). Travail et pouvoir d'agir. PUF.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-011",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B18",
+      "texteAPA": "Rogers, C. R. (1969). Freedom to learn. [éditeur à vérifier].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-004",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A19",
+      "texteAPA": "de Lescure, E. (2005). Les formateurs d'adultes, un groupe professionnel incertain : marché du travail et professionnalisation [Thèse de doctorat, Aix-Marseille 1]. https://theses.fr/2005AIX10054",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-027",
+      "documents": [
+        "DOC-051"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B19",
+      "texteAPA": "Clark, R. C., & Mayer, R. E. (2005 selon le support). E-learning and the science of instruction (2e éd.). Pfeiffer. [source secondaire]",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-098",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A20",
+      "texteAPA": "Deschavanne, E., & Tavoillot, P.-H. (2007). Philosophie des âges de la vie. Grasset.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B20",
+      "texteAPA": "Ettl-Huber, S., Aberham, T., & Ameseder, C. (2026). The effect of storytelling on emotionalisation and memorisation of e-learning content in adult education. Center for Educational Policy Studies Journal. https://doi.org/10.26529/cepsj.2229 [article accepté, version en ligne de juillet 2026 ; volume et pages NON TROUVÉS]",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-099",
+      "documents": [
+        "DOC-187"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A21",
+      "texteAPA": "Engeström, Y. (1987). Learning by expanding. Orienta-Konsultit.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-030",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B21",
+      "texteAPA": "Debon, C., Guiouillier, L., & Roseway, V. (2024). The impact of storytelling in e-learning modules on participants' retention of information [Travail de master 2, Université Paris Cité].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-101",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A22",
+      "texteAPA": "Engeström, Y. (1999). Learning by expanding: Ten years after [Introduction à l'édition allemande]. https://lchc.ucsd.edu/mca/Paper/Engestrom/expanding/intro.htm",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-030",
+      "documents": [
+        "DOC-056"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B22",
+      "texteAPA": "Astier, P. (2005). Analyser le travail en vue de la formation. In P. Astier & A.-C. Oudart (Coord.), Analyses du travail et formation : contributions de la didactique professionnelle (Les Cahiers d'études du CUEEP, 56, p. 7-[page de fin NON TROUVÉ]). USTL-CUEEP.",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-095",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A23",
+      "texteAPA": "Godet, M. (2007). Manuel de prospective stratégique (3e éd.). Dunod.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-084",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B23",
+      "texteAPA": "Guérin, F., Laville, A., Daniellou, F., Duraffourg, J., & Kerguelen, A. ([1991] 2007). Comprendre le travail pour le transformer. La pratique de l'ergonomie. ANACT.",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A24",
+      "texteAPA": "Jacquinot, G. (1977). Image et pédagogie. PUF.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B24",
+      "texteAPA": "Ardoino, J., & Berger, G. (1989). Fondements de l'évaluation et démarche critique. AECSE, 6, 3-11. [revue et numérotation selon l'en-tête du support, à vérifier]",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-050",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A25",
+      "texteAPA": "Jonas, H. (1990). Le principe responsabilité (J. Greisch, trad.). Cerf.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-069",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B25",
+      "texteAPA": "Yennek, N. (2015). La satisfaction en formation d'adultes. Savoirs, 38, 11-55. [dernière page à vérifier]",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-118",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A26",
+      "texteAPA": "Joseph, M., & Mailhot, J. (2018). Les motifs d'engagement en formation d'alphabétisation. Lire et Écrire.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B26",
+      "texteAPA": "Pottiez, J. (2019, 29 avril). Qu'est-ce que le retour sur les attentes (ROE) ? [Billet de blog ; site NON TROUVÉ].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-119",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A27",
+      "texteAPA": "Jézégou, A. (2020). La présence à distance en e-formation. Entretien avec Annie Jézégou. Distances et médiations des savoirs. https://revue-mediations.teluq.ca/index.php/Distances/article/view/116",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-060",
+      "documents": [
+        "DOC-214"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B27",
+      "texteAPA": "Pottiez, J. (2019, 25 février). Nouveau modèle de Kirkpatrick : quels apports pour la fonction formation ? [Billet de blog ; site NON TROUVÉ].",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": "AUT-119",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A28",
+      "texteAPA": "Kaddouri, M. (2019). Reconversions professionnelles, dynamiques identitaires et rapport à la formation. Entretien avec Mokhtar Kaddouri. Recherche et formation, 90, 103–115. https://hal.science/hal-04018045/",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-020",
+      "documents": [
+        "DOC-041"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B28",
+      "texteAPA": "Beauvais, M. (2012). Des éthiques de la responsabilité pour penser l'évaluation en éducation et en formation. Empan, 87, 132-139. [année déduite de l'en-tête d'impression, à vérifier]",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A29",
+      "texteAPA": "Labelle, J.-M. (1996). La réciprocité éducative. Presses universitaires de France.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-008",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!B29",
+      "texteAPA": "OPCO Atlas. (2026). IA générative, formation et évaluation des compétences : rapport d'étude, synthèse et fiches pratiques opérationnelles (AO DBP 43). [URL NON TROUVÉE]",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A30",
+      "texteAPA": "Labelle, J.-M. (2005). L'éducation, une mutuelle transhumance. Revue des sciences religieuses. https://journals.openedition.org/rsr/269",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-008",
+      "documents": [
+        "DOC-009"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!B30",
+      "texteAPA": "Traindy. (2026). TACO Days 2026. L'évaluation comme levier d'innovation [Livre blanc]. [URL NON TROUVÉE]",
+      "statut": "a_completer",
+      "aVerifier": true,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A31",
+      "texteAPA": "Labruffe, A. (2005). La formation des adultes : 100 questions pour comprendre et agir. AFNOR.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-054",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A32",
+      "texteAPA": "Le Goff, J.-P. (1999). La barbarie douce. La Découverte.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-070",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A33",
+      "texteAPA": "Leplat, J. (2000). L'analyse psychologique de l'activité en ergonomie. Octarès.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-079",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A34",
+      "texteAPA": "Lindeman, E. C. (1926). The meaning of adult education. New Republic.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-002",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A35",
+      "texteAPA": "Mayer, R. E. (2001). Multimedia learning. Cambridge University Press. https://doi.org/10.1017/CBO9781139164603",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-083",
+      "documents": [
+        "DOC-153"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A36",
+      "texteAPA": "Meirieu, P. (1987). Apprendre… oui, mais comment. ESF.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-047",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A37",
+      "texteAPA": "Mucchielli, R. (2004). La dynamique des groupes (17e éd.). ESF éditeur.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-005",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A38",
+      "texteAPA": "Norman, D. The design of everyday things. Basic Books (éd. révisée).",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-045",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A39",
+      "texteAPA": "Olry, P., & Vidal-Gomel, C. (2011). Conception de formation professionnelle continue. Activités, 8(2), 115–149. https://doi.org/10.4000/activites.2604",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-103",
+      "documents": [
+        "DOC-127"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A40",
+      "texteAPA": "Pastré, P. (2007). Quelques réflexions sur l'organisation de l'activité enseignante. Recherche et formation.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-025",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A41",
+      "texteAPA": "Patino, B. (2019). La civilisation du poisson rouge. Petit traité sur le marché de l'attention. Grasset (184 p.). https://www.grasset.fr/livre/la-civilisation-du-poisson-rouge-9782246819295/",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-053",
+      "documents": [
+        "DOC-095"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A42",
+      "texteAPA": "Paul, M. (2002). L'accompagnement : une nébuleuse. Éducation permanente, 153.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-055",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A43",
+      "texteAPA": "Peraya, D. (2003). De la correspondance au campus virtuel. Formation à distance et dispositifs médiatiques. TECFA, Université de Genève. https://tecfa.unige.ch/tecfa/maltt/cofor-1/textes/peraya03.pdf",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-049",
+      "documents": [
+        "DOC-087"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A44",
+      "texteAPA": "Perrenoud, P. (1997). Construire des compétences dès l'école. ESF éditeur. https://www.unige.ch/fapse/SSE/teachers/perrenoud/php_main/OUVRAGES/Perrenoud_1997_B.html",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-051",
+      "documents": [
+        "DOC-092"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A45",
+      "texteAPA": "Preece, J., Rogers, Y., & Sharp, H. (2002). Interaction design. Wiley.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-042",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A46",
+      "texteAPA": "Proust-Androwkha, S. (2020). Perceptions de présence des pairs dans le cadre de la réalisation d'activités collectives en groupe restreint et à distance [Thèse de doctorat, Université de Lille]. https://theses.hal.science/tel-04861144",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-057",
+      "documents": [
+        "DOC-101"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A47",
+      "texteAPA": "Rabardel, P. (1995). Les hommes et les technologies. Approche cognitive des instruments contemporains. Armand Colin. https://hal.science/hal-01017462",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-046",
+      "documents": [
+        "DOC-084"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A48",
+      "texteAPA": "Rancière, J. (1987). Le maître ignorant. Cinq leçons sur l'émancipation intellectuelle. Fayard.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-016",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A49",
+      "texteAPA": "Rosa, H. (2010). Accélération. Une critique sociale du temps (D. Renault, trad.). La Découverte.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-034",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A50",
+      "texteAPA": "Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68–78. https://doi.org/10.1037//0003-066x.55.1.68",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": [
+        "DOC-069"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A51",
+      "texteAPA": "Schwartz, S. H. (1992). Universals in the content and structure of values. In M. P. Zanna (Éd.), Advances in experimental social psychology (Vol. 25, p. 1–65). Academic Press. https://doi.org/10.1016/S0065-2601(08)60281-6",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-061",
+      "documents": [
+        "DOC-105"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A52",
+      "texteAPA": "Six, F. (2002). De la prescription à la préparation du travail. Communication au congrès de la SELF, Aix-en-Provence. https://www.ergonomie-self.org/wp-content/uploads/2016/01/congres-self-2002-aix-six-prescription-preparation-travail-batiment.pdf",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-086",
+      "documents": [
+        "DOC-166"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A53",
+      "texteAPA": "Six, F. (1999). De la prescription à la préparation du travail [Habilitation à diriger des recherches, Université Lille 3].",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-086",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A54",
+      "texteAPA": "Sterling, B. (2005). Shaping things. MIT Press.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-074",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A55",
+      "texteAPA": "Ulmann, A.-L., & Balas, S. (dir.) (2023). Formation emploi, 164.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A56",
+      "texteAPA": "Vergnaud, G. (1990). La théorie des champs conceptuels. Recherches en didactique des mathématiques, 10(2-3), 133–170. https://www.gerard-vergnaud.org/texts/gvergnaud_1990_theorie-champs-conceptuels_recherche-didactique-mathematiques-10-2-3.pdf",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-052",
+      "documents": [
+        "DOC-093"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A57",
+      "texteAPA": "Vygotski, L. (1997). Pensée et langage (F. Sève, trad.). La Dispute. (original 1934)",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-026",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A58",
+      "texteAPA": "Flye Sainte Marie, L. (2024). Le storytelling pour la formation. CLIC Éditions (coll. « Je maîtrise »), 117 p.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-096",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A59",
+      "texteAPA": "Rossiter, M., & Clark, M. C. (2007). Narrative and the practice of adult education. Krieger.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-097",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A60",
+      "texteAPA": "Clark, M. C., & Rossiter, M. (2008). Narrative learning in adulthood. New Directions for Adult and Continuing Education, 119, 61-70. https://doi.org/10.1002/ace.306",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-098",
+      "documents": [
+        "DOC-184"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A61",
+      "texteAPA": "Clark, R. C. (2013). Scenario-based e-learning: Evidence-based guidelines for online workforce learning. Pfeiffer.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-098",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A62",
+      "texteAPA": "Clark, R. C., & Mayer, R. E. (2016). E-learning and the science of instruction: Proven guidelines for consumers and designers of multimedia learning (4e éd.). Wiley.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-098",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A63",
+      "texteAPA": "Endres, T., Eitel, A., Renninger, K. A., Vössing, C., & Renkl, A. (2024). Why narrative frames matter for instructional videos: A value-evoking narrative frame is essential to foster sustained learning with emotional design videos. Learning and Instruction, 94, Article 101962. https://doi.org/10.1016/j.learninstruc.2024.101962",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-100",
+      "documents": [
+        "DOC-189"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A64",
+      "texteAPA": "Coupeaux, C. (2025). La boîte à outils du digital learning : 62 outils clés en main + 11 vidéos d'approfondissement. Dunod.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-102",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A65",
+      "texteAPA": "Carré, P. (2025). L'efficacité pédagogique en formation d'adultes. Dunod.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-017",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A66",
+      "texteAPA": "Lanarès, J., Laperrouza, M., & Sylvestre, E. (2023). Design pédagogique. Presses polytechniques et universitaires romandes (Épistémé). https://doi.org/10.55430/8015VA01",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-087",
+      "documents": [
+        "DOC-169"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A67",
+      "texteAPA": "Basque, J. (2007). L'élaboration du scénario pédagogique (Texte 441, cours EDU 1030 Design pédagogique en formation d'adultes). Télé-université.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-088",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A68",
+      "texteAPA": "Ben Henda, M. (2021). Guide d'un projet de formation hybride ou entièrement à distance. Agence universitaire de la Francophonie. Licence CC BY 4.0.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-089",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A69",
+      "texteAPA": "Becerril-Ortega, R. (2016). Pratiques de simulation dans la formation technologique. Étude didactique en génie mécanique. Recherche et formation, 82, 31-46. https://doi.org/10.4000/rechercheformation.2661",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-090",
+      "documents": [
+        "DOC-175"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A70",
+      "texteAPA": "Salmon, G. (2000). E-moderating: The key to teaching and learning online. Kogan Page.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-091",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A71",
+      "texteAPA": "Kirkpatrick, D. L., & Kirkpatrick, J. D. (2006). Evaluating training programs: The four levels. Berrett-Koehler.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-092",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A72",
+      "texteAPA": "Phillips, J. J. (1997). Return on investment in training and performance improvement programs. Gulf Publishing.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-093",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A73",
+      "texteAPA": "Gronier, G., & Baudet, A. (2021). Psychometric evaluation of the F-SUS: Creation and validation of the French version of the System Usability Scale. International Journal of Human–Computer Interaction, 37(16), 1571-1582. https://doi.org/10.1080/10447318.2021.1898828",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-094",
+      "documents": [
+        "DOC-181"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A74",
+      "texteAPA": "Peraya, D., & Peltier, C. (2020). Ingénierie pédagogique : vingt fois sur le métier remettons notre ouvrage… Distances et médiations des savoirs, 29. https://doi.org/10.4000/dms.4817",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-049",
+      "documents": [
+        "DOC-088"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A75",
+      "texteAPA": "Astier, P., & Olry, P. (Éds.). (2005). Analyse du travail et formation [numéro spécial]. Éducation permanente, 165.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-095",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A76",
+      "texteAPA": "Olry, P., & Parage, P. (Éds.). (2008). Analyse du travail et formation. Quelques pratiques en émergence. Éducation permanente, 174.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-103",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A77",
+      "texteAPA": "Olry, P. (1995). La formation à l'épreuve du travail réel. Éducation permanente, 122 (supplément EN), 1-8.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-103",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A78",
+      "texteAPA": "Delgoulet, C. (2001). La construction des liens entre situations de travail et situations d'apprentissage dans la formation professionnelle. PISTES, 3(2).",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-104",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A79",
+      "texteAPA": "Boccara, V., & Delgoulet, C. (2015). L'analyse des travails pour la conception en formation. Contribution de l'ergonomie à l'orientation de la conception amont d'un environnement virtuel pour la formation. Activités, 12(2), 73-97. https://doi.org/10.4000/activites.1109",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-105",
+      "documents": [
+        "DOC-192"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A80",
+      "texteAPA": "Boccara, V., & Delgoulet, C. (2013). Articuler les démarches d'analyse du travail en ergonomie et en didactique professionnelle pour la conception d'un EVAH. Journées scientifiques de Nantes, 5-7 juin 2013.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-105",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A81",
+      "texteAPA": "Boccara, V., & Delgoulet, C. (2015). Works analysis in training design. Activités, 12(2). https://doi.org/10.4000/activites.1109",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-105",
+      "documents": [
+        "DOC-192"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A82",
+      "texteAPA": "Daniellou, F. (1996). L'ergonomie en quête de ses principes. Octarès.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-106",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A83",
+      "texteAPA": "Daniellou, F. (2004). L'ergonomie dans la conduite de projets de conception de systèmes de travail. In P. Falzon (Éd.), Ergonomie (p. 359-373). PUF.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-106",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A84",
+      "texteAPA": "Daniellou, F. (2007). Des fonctions de la simulation des situations de travail en ergonomie. Activités, 4(2).",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-106",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A85",
+      "texteAPA": "Astier, P. (2001). La communication de l'expérience professionnelle : éléments d'analyse de l'activité du sujet [Thèse de doctorat, Cnam].",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-095",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A86",
+      "texteAPA": "Lanarès, J., Laperrouza, M., & Sylvestre, E. (2024). Course design: A visual and modular approach. EPFL Press. https://doi.org/10.55430/8024VA01",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-087",
+      "documents": [
+        "DOC-170"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A87",
+      "texteAPA": "Biggs, J., & Tang, C. (2011). Teaching for quality learning at university. Society for Research into Higher Education & Open University Press.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-041",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A88",
+      "texteAPA": "Papert, S. (1980). Mindstorms: Children, computers, and powerful ideas. Basic Books.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-107",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A89",
+      "texteAPA": "Papert, S. (1993). The children's machine: Rethinking school in the age of the computer. Harvester Wheatsheaf.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-107",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A90",
+      "texteAPA": "Papert, S. (1991). Situating constructionism. Ablex. [source secondaire]",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-107",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A91",
+      "texteAPA": "Siemens, G. (2005). Connectivism: A learning theory for the digital age. International Journal of Instructional Technology and Distance Learning, 2(1).",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-108",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A92",
+      "texteAPA": "Downes, S. (2005). E-learning 2.0. eLearn Magazine. [source secondaire]",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-109",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A93",
+      "texteAPA": "Downes, S. (2004). Educational blogging. EDUCAUSE Review, 39(5), 14-26. [source secondaire]",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-109",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A94",
+      "texteAPA": "Alvarez, J. (2007). Du jeu vidéo au serious game : approches culturelle, pragmatique et formelle [Thèse de doctorat, Université Toulouse II et Université Toulouse III].",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-110",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A95",
+      "texteAPA": "Brooke, J. (1996). SUS: A « quick and dirty » usability scale. In P. W. Jordan, B. Thomas, B. A. Weerdmeester, & I. L. McClelland (Eds.), Usability evaluation in industry (p. 189-194). Taylor & Francis.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-111",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A96",
+      "texteAPA": "Bangor, A., Kortum, P., & Miller, J. (2009). Determining what individual SUS scores mean: Adding an adjective rating scale. Journal of Usability Studies, 4(3), 114-123.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-112",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A97",
+      "texteAPA": "Lebrun, M. (2005). Théories et méthodes pédagogiques pour enseigner et apprendre : quelle place pour les TIC dans l'éducation ? (2e éd. revue). De Boeck.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-113",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A98",
+      "texteAPA": "Lebrun, M. (2005). eLearning pour enseigner et apprendre : allier pédagogie et technologie. Academia-Bruylant.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-113",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A99",
+      "texteAPA": "Bachy, S., Lebrun, M., & Smidts, D. (2010). Un modèle-outil pour fonder l'évaluation en pédagogie active. Revue internationale de pédagogie de l'enseignement supérieur, 26(1). https://doi.org/10.4000/ripes.307",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": [
+        "DOC-200"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A100",
+      "texteAPA": "Kolb, D. A. (1984). Experiential learning: Experience as the source of learning and development. Prentice-Hall.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-114",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A101",
+      "texteAPA": "Kolb, A. Y., & Kolb, D. A. (2005). Learning styles and learning spaces: Enhancing experiential learning in higher education. Academy of Management Learning & Education, 4(2), 193-212. https://doi.org/10.5465/amle.2005.17268566",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-114",
+      "documents": [
+        "DOC-202"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A102",
+      "texteAPA": "Allen, M., & Sites, R. (2012). Leaving ADDIE for SAM: An agile model for developing the best learning experiences. ASTD Press.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-115",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A103",
+      "texteAPA": "Figari, G., & Remaud, D. (2014). Méthodologie d'évaluation en éducation et formation ou l'enquête évaluative (avec la collaboration de C. Tourmen ; préface de P. Mayen). De Boeck.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A104",
+      "texteAPA": "Compte rendu : Bart, D. (2014). [Compte rendu de Figari & Remaud, 2014]. Spirale. Revue de recherches en éducation, 54, 203-206. https://www.persee.fr/doc/spira_0994-3722_2014_num_54_1_1043_t11_0203_0000_2",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": null,
+      "documents": [
+        "DOC-205"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A105",
+      "texteAPA": "Hadji, C. (1997). Évaluation et éthique : pour une évaluation « valuative ». Pédagogie collégiale, 11(1), 14-17.",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-117",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A106",
+      "texteAPA": "Pottiez, J. (2017). L'évaluation de la formation (2e éd.). Dunod. [cité par l'auteur, non lu]",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-119",
+      "documents": []
+    },
+    {
+      "cellule": "Biblio_APA7!A107",
+      "texteAPA": "Dujarier, M.-A. (2010). L'automatisation du jugement sur le travail. Mesurer n'est pas évaluer. Cahiers internationaux de sociologie, 128(1), 135-159. https://doi.org/10.3917/cis.128.0135",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-120",
+      "documents": [
+        "DOC-210"
+      ]
+    },
+    {
+      "cellule": "Biblio_APA7!A108",
+      "texteAPA": "Cardinet, J. (1989). Évaluer sans juger. Revue française de pédagogie, 88, 41-52. https://doi.org/10.3406/rfp.1989.1412",
+      "statut": "complete",
+      "aVerifier": false,
+      "auteur": "AUT-121",
+      "documents": [
+        "DOC-212"
+      ]
+    }
+  ]
+}
