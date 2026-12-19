@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 670" width="380" height="670" role="img" aria-labelledby="t d">
+<title id="t">Place de la note de cadrage dans l'amont du projet</title><desc id="d">Étapes dans l'ordre : 1. Demande du commanditaire ; 2. Analyse des besoins ; 3. Note de cadrage d'une page, validée par le commanditaire ; 4. Cahier des charges, appuyé sur les études préalables ; 5. Synopsis, validé très tôt par le client</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="13.2">Place de la note de cadrage dans l'amont du</tspan><tspan x="0.0" y="32.8">projet</tspan></text>
+<rect x="0" y="48" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 64.0)">
+<rect x="0.0" y="20.0" width="340.0" height="47.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="43.8" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="43.8">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="43.8">◇ Demande du commanditaire</tspan></text>
+<line x1="170.0" y1="71.5" x2="170.0" y2="103.5" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="107.5" width="340.0" height="85.3" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="150.2" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="150.2">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="131.2">Analyse des besoins</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="153.5">la formation est-elle nécessaire ? la modalité</tspan><tspan x="185.0" y="170.4">est-elle adaptée ?</tspan></text>
+<line x1="170.0" y1="196.8" x2="170.0" y2="228.8" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="232.8" width="340.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="266.3" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="266.3">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="256.6">◇ Note de cadrage d'une page,</tspan><tspan x="185.0" y="276.1">validée par le commanditaire</tspan></text>
+<line x1="170.0" y1="303.8" x2="170.0" y2="335.8" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="339.8" width="340.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="373.3" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="373.3">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="363.6">Cahier des charges, appuyé sur les</tspan><tspan x="185.0" y="383.1">études préalables</tspan></text>
+<line x1="170.0" y1="410.8" x2="170.0" y2="442.8" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="446.8" width="340.0" height="47.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="470.6" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="470.6">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="470.6">Synopsis, validé très tôt par le client</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="586.7">Enchaînement proposé à partir de RÉCIT p. 25 (livrable de</tspan><tspan x="0.0" y="602.3">la phase Analyse) et UTT p. 40-41. (PROPOSITION — à</tspan><tspan x="0.0" y="617.9">valider)</tspan></text>
+</g></svg>

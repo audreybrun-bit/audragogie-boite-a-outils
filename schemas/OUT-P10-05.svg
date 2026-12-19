@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 278" width="960" height="278" role="img" aria-labelledby="t d">
+<title id="t">L'auto-évaluation au fil du parcours</title><desc id="d">Étapes dans l'ordre : 1. Positionnement à l'entrée ; 2. Auto-évaluations en cours de route, avec feedback ; 3. Régulation ; 4. Auto-évaluation finale et prise de recul ; 5. Comparaison avec l'évaluation du formateur</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="14.0">L'auto-évaluation au fil du parcours</tspan></text>
+<rect x="0" y="30" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 66.0)">
+<rect x="0.0" y="0.0" width="147.2" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="73.6" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="73.6" y="0.0">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="73.6" y="56.5">◇</tspan><tspan x="73.6" y="76.0">Positionnement</tspan><tspan x="73.6" y="95.5">à l'entrée</tspan></text>
+<line x1="153.2" y1="66.0" x2="187.2" y2="66.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="193.2" y="0.0" width="147.2" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="266.8" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="266.8" y="0.0">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="266.8" y="46.8">Auto-évaluations</tspan><tspan x="266.8" y="66.2">en cours de</tspan><tspan x="266.8" y="85.8">route, avec</tspan><tspan x="266.8" y="105.2">feedback</tspan></text>
+<line x1="346.4" y1="66.0" x2="380.4" y2="66.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="386.4" y="0.0" width="147.2" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="460.0" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="0.0">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="48.6">Régulation</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="70.8">difficultés</tspan><tspan x="460.0" y="87.8">repérées, aide ou</tspan><tspan x="460.0" y="104.7">remédiation</tspan></text>
+<line x1="539.6" y1="66.0" x2="573.6" y2="66.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="579.6" y="0.0" width="147.2" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="653.2" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="653.2" y="0.0">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="653.2" y="56.5">Auto-évaluation</tspan><tspan x="653.2" y="76.0">finale et prise</tspan><tspan x="653.2" y="95.5">de recul</tspan></text>
+<line x1="732.8" y1="66.0" x2="766.8" y2="66.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="772.8" y="0.0" width="147.2" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="846.4" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="846.4" y="0.0">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="846.4" y="46.8">◇ Comparaison</tspan><tspan x="846.4" y="66.2">avec</tspan><tspan x="846.4" y="85.8">l'évaluation du</tspan><tspan x="846.4" y="105.2">formateur</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="226.0">Parcours assemblé à partir de Ben Henda (p. 38, 86, 117) et du mini guide FOAD-SPIRIT (p. 5). (PROPOSITION — à valider)</tspan></text>
+</g></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 715" width="380" height="715" role="img" aria-labelledby="t d">
+<title id="t">De la consigne au feedback</title><desc id="d">Étapes dans l'ordre : 1. Consigne ; 2. Réalisation de la tâche par l'apprenant ; 3. Réponse ou production ; 4. Feedback ; 5. Nouvel essai ou suite du parcours</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="13.0">De la consigne au feedback</tspan></text>
+<rect x="0" y="28" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 44.0)">
+<g transform="translate(0 0)">
+<rect x="0.0" y="20.0" width="300.0" height="85.3" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="62.7" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="62.7">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="43.8">Consigne</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="66.0">temps, tâche, supports, méthode,</tspan><tspan x="165.0" y="82.9">synthèse</tspan></text>
+<line x1="150.0" y1="109.3" x2="150.0" y2="141.3" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="145.3" width="300.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="178.8" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="178.8">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="169.1">Réalisation de la tâche par</tspan><tspan x="165.0" y="188.6">l'apprenant</tspan></text>
+<line x1="150.0" y1="216.3" x2="150.0" y2="248.3" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="252.3" width="300.0" height="47.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="276.1" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="276.1">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="276.1">Réponse ou production</tspan></text>
+<line x1="150.0" y1="303.8" x2="150.0" y2="335.8" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="339.8" width="300.0" height="68.4" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="374.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="374.0">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="363.6">Feedback</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="385.8">correct ou non, et pourquoi</tspan></text>
+<line x1="150.0" y1="412.2" x2="150.0" y2="444.2" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="448.2" width="300.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="481.7" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="481.7">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="472.0">Nouvel essai ou suite du</tspan><tspan x="165.0" y="491.5">parcours</tspan></text>
+</g>
+<path d="M302.0 485.2 H328.0 V44 H306.0" fill="none" stroke="#C8792B" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#fl)"/>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#256D74" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="536.8">↺ en cas d'erreur, la consigne ou l'indice</tspan><tspan x="170.0" y="553.6">guident un nouvel essai</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="647.4">Boucle assemblée à partir du mini guide FOAD-SPIRIT, de</tspan><tspan x="0.0" y="663.0">la FAO et de Ben Henda. (PROPOSITION — à valider)</tspan></text>
+</g></svg>

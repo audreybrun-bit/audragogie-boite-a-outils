@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 728" width="960" height="728" role="img" aria-labelledby="t d">
+<title id="t">Briefing, simulation, débriefing</title><desc id="d">Étapes dans l'ordre : 1. Briefing ; 2. Simulation ; 3. Débriefing ; 4. Analyse et généralisation ; 5. Projection vers la prochaine situation</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="14.0">Briefing, simulation, débriefing</tspan></text>
+<rect x="0" y="30" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 46.0)">
+<path d="M567.8 83.5 A312.8 220.0 0 0 1 706.0 154.1" fill="none" stroke="#256D74" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M772.6 298.3 A312.8 220.0 0 0 1 719.8 412.5" fill="none" stroke="#256D74" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M545.4 501.6 A312.8 220.0 0 0 1 374.6 501.6" fill="none" stroke="#256D74" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M200.2 412.5 A312.8 220.0 0 0 1 147.4 298.3" fill="none" stroke="#256D74" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M214.0 154.1 A312.8 220.0 0 0 1 352.2 83.5" fill="none" stroke="#C8792B" stroke-width="3" marker-end="url(#fl)"/>
+<rect x="345.0" y="21.3" width="230.0" height="97.3" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="349.0" cy="25.3" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="349.0" y="25.3">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="57.1">Briefing</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="79.3">problème confié, activité</tspan><tspan x="460.0" y="96.2">attendue</tspan></text>
+<rect x="642.5" y="173.4" width="230.0" height="97.3" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="646.5" cy="177.4" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="646.5" y="177.4">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="757.5" y="209.1">Simulation</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="757.5" y="231.3">apprendre en transformant la</tspan><tspan x="757.5" y="248.2">situation</tspan></text>
+<rect x="528.9" y="419.3" width="230.0" height="97.3" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="532.9" cy="423.3" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="532.9" y="423.3">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="643.9" y="455.1">Débriefing</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="643.9" y="477.3">se remettre dans le contexte,</tspan><tspan x="643.9" y="494.2">reconstituer</tspan></text>
+<rect x="161.1" y="438.2" width="230.0" height="59.5" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="165.1" cy="442.2" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="165.1" y="442.2">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="276.1" y="474.0">Analyse et généralisation</tspan></text>
+<rect x="47.5" y="182.5" width="230.0" height="79.0" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="51.5" cy="186.5" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="51.5" y="186.5">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="162.5" y="218.3">Projection vers la</tspan><tspan x="162.5" y="237.8">prochaine situation</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#256D74" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="280.9">↺ la situation suivante est mieux maîtrisée, comme</tspan><tspan x="460.0" y="299.1">l'a observé Pastré sur simulateur</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="660.2">Les trois moments (briefing, séance, débriefing) sont ceux de Pastré (1997) repris par Samurçay et Rogalski (1998, p. 350) ; le découpage du débriefing est une</tspan><tspan x="0.0" y="675.8">PROPOSITION. (PROPOSITION — à valider)</tspan></text>
+</g></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 791" width="380" height="791" role="img" aria-labelledby="t d">
+<title id="t">Circuit de validation d'un livrable</title><desc id="d">Étapes dans l'ordre : 1. Livrable envoyé avant la réunion, dans une version datée ; 2. Relecture par l'expert du contenu et le concepteur pédagogique ; 3. Réunion ; 4. Décision, réserves et actions consignées dans le compte rendu ; 5. Version validée archivée, passage à la phase suivante</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="13.0">Circuit de validation d'un livrable</tspan></text>
+<rect x="0" y="28" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 44.0)">
+<g transform="translate(0 0)">
+<rect x="0.0" y="20.0" width="300.0" height="86.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="63.2" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="63.2">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="43.8">◇ Livrable envoyé avant la</tspan><tspan x="165.0" y="63.2">réunion, dans une version</tspan><tspan x="165.0" y="82.8">datée</tspan></text>
+<line x1="150.0" y1="110.5" x2="150.0" y2="142.5" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="146.5" width="300.0" height="86.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="189.8" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="189.8">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="170.2">Relecture par l'expert du</tspan><tspan x="165.0" y="189.8">contenu et le concepteur</tspan><tspan x="165.0" y="209.2">pédagogique</tspan></text>
+<line x1="150.0" y1="237.0" x2="150.0" y2="269.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="273.0" width="300.0" height="68.4" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="307.2" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="307.2">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="296.8">Réunion</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="318.9">examiner, amender, valider</tspan></text>
+<line x1="150.0" y1="345.4" x2="150.0" y2="377.4" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="381.4" width="300.0" height="86.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="424.6" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="424.6">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="405.1">◇ Décision, réserves et actions</tspan><tspan x="165.0" y="424.6">consignées dans le compte</tspan><tspan x="165.0" y="444.1">rendu</tspan></text>
+<line x1="150.0" y1="471.9" x2="150.0" y2="503.9" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="507.9" width="300.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="541.4" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="541.4">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="531.6">Version validée archivée,</tspan><tspan x="165.0" y="551.1">passage à la phase suivante</tspan></text>
+</g>
+<path d="M302.0 544.9 H328.0 V44 H306.0" fill="none" stroke="#C8792B" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#fl)"/>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#256D74" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="596.4">↺ si le livrable est à reprendre, il est révisé puis</tspan><tspan x="170.0" y="613.3">renvoyé à l'étape 1</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="707.3">Circuit assemblé à partir du processus IMARK de la FAO (p.</tspan><tspan x="0.0" y="722.9">27) et des étapes de validation du guide UTT (p. 40).</tspan><tspan x="0.0" y="738.5">(PROPOSITION — à valider)</tspan></text>
+</g></svg>

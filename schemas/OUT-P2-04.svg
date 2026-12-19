@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 712" width="960" height="712" role="img" aria-labelledby="t d">
+<title id="t">Parcours type d'une reconversion</title><desc id="d">Étapes dans l'ordre : 1. Positionnement ; 2. Ce qui se transfère, ce qui reste à acquérir ; 3. Parcours individualisé à partir des situations ; 4. Immersion dans le nouveau métier ; 5. Bilan et suite du projet</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="14.0">Parcours type d'une reconversion</tspan></text>
+<rect x="0" y="30" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 46.0)">
+<path d="M567.8 83.5 A312.8 220.0 0 0 1 706.0 154.1" fill="none" stroke="#256D74" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M772.6 298.3 A312.8 220.0 0 0 1 719.8 412.5" fill="none" stroke="#256D74" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M545.4 501.6 A312.8 220.0 0 0 1 374.6 501.6" fill="none" stroke="#256D74" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M200.2 412.5 A312.8 220.0 0 0 1 147.4 298.3" fill="none" stroke="#256D74" stroke-width="3" marker-end="url(#fl)"/>
+<path d="M214.0 154.1 A312.8 220.0 0 0 1 352.2 83.5" fill="none" stroke="#C8792B" stroke-width="3" marker-end="url(#fl)"/>
+<rect x="345.0" y="29.8" width="230.0" height="80.4" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="349.0" cy="33.8" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="349.0" y="33.8">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="65.5">Positionnement</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="87.8">projet, expérience, acquis</tspan></text>
+<rect x="642.5" y="182.5" width="230.0" height="79.0" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="646.5" cy="186.5" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="646.5" y="186.5">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="757.5" y="218.3">Ce qui se transfère, ce qui</tspan><tspan x="757.5" y="237.8">reste à acquérir</tspan></text>
+<rect x="528.9" y="428.5" width="230.0" height="79.0" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="532.9" cy="432.5" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="532.9" y="432.5">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="643.9" y="464.2">Parcours individualisé à</tspan><tspan x="643.9" y="483.7">partir des situations</tspan></text>
+<rect x="161.1" y="428.5" width="230.0" height="79.0" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="165.1" cy="432.5" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="165.1" y="432.5">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="276.1" y="464.2">Immersion dans le</tspan><tspan x="276.1" y="483.7">nouveau métier</tspan></text>
+<rect x="47.5" y="192.3" width="230.0" height="59.5" rx="12" fill="#fff" stroke="#1F3A5F" stroke-width="2"/>
+<circle cx="51.5" cy="196.3" r="14" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="51.5" y="196.3">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="162.5" y="228.0">Bilan et suite du projet</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#256D74" text-anchor="middle" dominant-baseline="central"><tspan x="460.0" y="290.0">↺ ajuster le parcours aux points d'étape</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="660.0">Enchaînement proposé ; seuls les blocs avec une source sont appuyés. (PROPOSITION — à valider)</tspan></text>
+</g></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 692" width="380" height="692" role="img" aria-labelledby="t d">
+<title id="t">Les informations au stagiaire, du catalogue au premier jour</title><desc id="d">Étapes dans l'ordre : 1. Information publique sur la prestation (indicateur 1) ; 2. Analyse du besoin du bénéficiaire (indicateur 4) ; 3. Informations remises avant l'inscription définitive ; 4. Convocation ; 5. Début de la formation, puis plan de communication</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="13.2">Les informations au stagiaire, du catalogue</tspan><tspan x="0.0" y="32.8">au premier jour</tspan></text>
+<rect x="0" y="48" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 64.0)">
+<rect x="0.0" y="20.0" width="340.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="53.5" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="53.5">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="43.8">Information publique sur la</tspan><tspan x="185.0" y="63.2">prestation (indicateur 1)</tspan></text>
+<line x1="170.0" y1="91.0" x2="170.0" y2="123.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="127.0" width="340.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="160.5" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="160.5">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="150.8">Analyse du besoin du bénéficiaire</tspan><tspan x="185.0" y="170.2">(indicateur 4)</tspan></text>
+<line x1="170.0" y1="198.0" x2="170.0" y2="230.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="234.0" width="340.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="267.5" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="267.5">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="257.8">Informations remises avant</tspan><tspan x="185.0" y="277.2">l'inscription définitive</tspan></text>
+<line x1="170.0" y1="305.0" x2="170.0" y2="337.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="341.0" width="340.0" height="68.4" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="375.2" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="375.2">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="364.8">Convocation</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="386.9">conditions de déroulement (indicateur 9)</tspan></text>
+<line x1="170.0" y1="413.4" x2="170.0" y2="445.4" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="449.4" width="340.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="482.9" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="482.9">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="185.0" y="473.1">Début de la formation, puis plan de</tspan><tspan x="185.0" y="492.6">communication</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="608.8">Ordre proposé à partir du référentiel national qualité et de</tspan><tspan x="0.0" y="624.4">l'article L6353-8 du Code du travail. (PROPOSITION — à</tspan><tspan x="0.0" y="640.0">valider)</tspan></text>
+</g></svg>

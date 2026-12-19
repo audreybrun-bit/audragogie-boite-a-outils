@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 278" width="960" height="278" role="img" aria-labelledby="t d">
+<title id="t">De l'évaluation à l'attestation</title><desc id="d">Étapes dans l'ordre : 1. Objectifs annoncés dans le programme ; 2. Évaluation des acquis avec la grille (OUT-P10-01 ou OUT-P10-02) ; 3. Attestation remise à l'issue de la formation ; 4. Copie archivée</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="14.0">De l'évaluation à l'attestation</tspan></text>
+<rect x="0" y="30" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 66.0)">
+<rect x="0.0" y="0.0" width="195.5" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="97.8" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="97.8" y="0.0">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="97.8" y="66.2">Objectifs annoncés</tspan><tspan x="97.8" y="85.8">dans le programme</tspan></text>
+<line x1="201.5" y1="66.0" x2="235.5" y2="66.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="241.5" y="0.0" width="195.5" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="339.2" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="339.2" y="0.0">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="339.2" y="46.8">Évaluation des acquis</tspan><tspan x="339.2" y="66.2">avec la grille</tspan><tspan x="339.2" y="85.8">(OUT-P10-01 ou</tspan><tspan x="339.2" y="105.2">OUT-P10-02)</tspan></text>
+<line x1="443.0" y1="66.0" x2="477.0" y2="66.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="483.0" y="0.0" width="195.5" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="580.8" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="580.8" y="0.0">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="580.8" y="66.2">Attestation remise à</tspan><tspan x="580.8" y="85.8">l'issue de la formation</tspan></text>
+<line x1="684.5" y1="66.0" x2="718.5" y2="66.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="724.5" y="0.0" width="195.5" height="132.0" rx="10" fill="#E8EEF6"/>
+<circle cx="822.2" cy="0.0" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="822.2" y="0.0">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="822.2" y="76.0">◇ Copie archivée</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="226.0">Chaîne proposée ; la base légale actuelle de l'attestation reste à vérifier. (PROPOSITION — à valider)</tspan></text>
+</g></svg>

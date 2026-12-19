@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 733" width="380" height="733" role="img" aria-labelledby="t d">
+<title id="t">Briefing, simulation, débriefing</title><desc id="d">Étapes dans l'ordre : 1. Briefing ; 2. Simulation ; 3. Débriefing ; 4. Analyse et généralisation ; 5. Projection vers la prochaine situation</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="13.0">Briefing, simulation, débriefing</tspan></text>
+<rect x="0" y="28" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 44.0)">
+<g transform="translate(0 0)">
+<rect x="0.0" y="20.0" width="300.0" height="68.4" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="54.2" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="54.2">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="43.8">Briefing</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="66.0">problème confié, activité attendue</tspan></text>
+<line x1="150.0" y1="92.4" x2="150.0" y2="124.4" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="128.4" width="300.0" height="68.4" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="162.6" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="162.6">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="152.2">Simulation</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="174.4">apprendre en transformant la situation</tspan></text>
+<line x1="150.0" y1="200.8" x2="150.0" y2="232.8" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="236.8" width="300.0" height="85.3" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="279.5" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="279.5">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="260.6">Débriefing</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" fill="#556070" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="282.8">se remettre dans le contexte,</tspan><tspan x="165.0" y="299.7">reconstituer</tspan></text>
+<line x1="150.0" y1="326.1" x2="150.0" y2="358.1" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="362.1" width="300.0" height="47.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="385.9" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="385.9">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="385.9">Analyse et généralisation</tspan></text>
+<line x1="150.0" y1="413.6" x2="150.0" y2="445.6" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="449.6" width="300.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="483.1" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="483.1">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="473.4">Projection vers la prochaine</tspan><tspan x="165.0" y="492.9">situation</tspan></text>
+</g>
+<path d="M302.0 486.6 H328.0 V44 H306.0" fill="none" stroke="#C8792B" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#fl)"/>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#256D74" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="538.1">↺ la situation suivante est mieux maîtrisée,</tspan><tspan x="170.0" y="555.0">comme l'a observé Pastré sur simulateur</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="649.0">Les trois moments (briefing, séance, débriefing) sont ceux</tspan><tspan x="0.0" y="664.6">de Pastré (1997) repris par Samurçay et Rogalski (1998, p.</tspan><tspan x="0.0" y="680.2">350) ; le découpage du débriefing est une …</tspan></text>
+</g></svg>

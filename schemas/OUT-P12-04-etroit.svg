@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 734" width="380" height="734" role="img" aria-labelledby="t d">
+<title id="t">Parcours type d'une formation de formateurs</title><desc id="d">Étapes dans l'ordre : 1. Explorer ses conceptions de l'apprentissage ; 2. Découvrir les méthodes et les principes adultes ; 3. Préparer une séance (OUT-P4-10, OUT-P8-05) ; 4. Animer devant les pairs ; 5. Débriefer et analyser sa pratique (OUT-P8-06, OUT-P12-01)</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="13.2">Parcours type d'une formation de</tspan><tspan x="0.0" y="32.8">formateurs</tspan></text>
+<rect x="0" y="48" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 64.0)">
+<g transform="translate(0 0)">
+<rect x="0.0" y="20.0" width="300.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="53.5" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="53.5">1</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="43.8">Explorer ses conceptions de</tspan><tspan x="165.0" y="63.2">l'apprentissage</tspan></text>
+<line x1="150.0" y1="91.0" x2="150.0" y2="123.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="127.0" width="300.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="160.5" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="160.5">2</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="150.8">Découvrir les méthodes et les</tspan><tspan x="165.0" y="170.2">principes adultes</tspan></text>
+<line x1="150.0" y1="198.0" x2="150.0" y2="230.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="234.0" width="300.0" height="67.0" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="267.5" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="267.5">3</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="257.8">Préparer une séance</tspan><tspan x="165.0" y="277.2">(OUT-P4-10, OUT-P8-05)</tspan></text>
+<line x1="150.0" y1="305.0" x2="150.0" y2="337.0" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="341.0" width="300.0" height="47.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="364.8" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="364.8">4</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="364.8">Animer devant les pairs</tspan></text>
+<line x1="150.0" y1="392.5" x2="150.0" y2="424.5" stroke="#256D74" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="0.0" y="428.5" width="300.0" height="86.5" rx="10" fill="#E8EEF6"/>
+<circle cx="22.0" cy="471.8" r="15" fill="#1F3A5F"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="22.0" y="471.8">5</tspan></text>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#142A47" text-anchor="middle" dominant-baseline="central"><tspan x="165.0" y="452.2">Débriefer et analyser sa</tspan><tspan x="165.0" y="471.8">pratique (OUT-P8-06,</tspan><tspan x="165.0" y="491.2">OUT-P12-01)</tspan></text>
+</g>
+<path d="M302.0 485.0 H328.0 V44 H306.0" fill="none" stroke="#C8792B" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#fl)"/>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#256D74" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="545.0">↺ préparer la séance suivante</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="650.4">Enchaînement proposé ; contenus tirés du mini guide</tspan><tspan x="0.0" y="666.0">FOAD-SPIRIT et de Lanarès et al. (PROPOSITION — à</tspan><tspan x="0.0" y="681.6">valider)</tspan></text>
+</g></svg>

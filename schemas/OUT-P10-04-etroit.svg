@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 382" width="380" height="382" role="img" aria-labelledby="t d">
+<title id="t">Les quatre niveaux de Kirkpatrick et ce que couvre ce questionnaire</title><desc id="d">Étapes dans l'ordre : 1. Niveau 1, réactions ; 2. Niveau 2, apprentissages ; 3. Niveau 3, comportements ; 4. Niveau 4, résultats pour l'organisation</desc>
+<defs><marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#256D74"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(20 20)">
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="13.2">Les quatre niveaux de Kirkpatrick et ce que</tspan><tspan x="0.0" y="32.8">couvre ce questionnaire</tspan></text>
+<rect x="0" y="48" width="48" height="4" rx="2" fill="#C8792B"/>
+<g transform="translate(0 64.0)">
+<path d="M76.5 0.0 L263.5 0.0 L282.6 52.0 L57.4 52.0 Z" fill="#2F7F86" stroke="#fff" stroke-width="3"/>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="17.5">Niveau 4, résultats</tspan><tspan x="170.0" y="34.5">pour l'organisation</tspan></text>
+<circle cx="62.9" cy="26.0" r="12" fill="#fff"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F3A5F" text-anchor="middle" dominant-baseline="central"><tspan x="62.9" y="26.0">4</tspan></text>
+<path d="M57.4 52.0 L282.6 52.0 L301.8 119.5 L38.2 119.5 Z" fill="#256D74" stroke="#fff" stroke-width="3"/>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="69.5">Niveau 3, comportements</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="11" fill="#E8EEF6" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="89.0">questionnaire à froid, usage au</tspan><tspan x="170.0" y="103.3">travail</tspan></text>
+<circle cx="43.8" cy="85.8" r="12" fill="#fff"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F3A5F" text-anchor="middle" dominant-baseline="central"><tspan x="43.8" y="85.8">3</tspan></text>
+<path d="M38.2 119.5 L301.8 119.5 L320.9 172.7 L19.1 172.7 Z" fill="#2B4C74" stroke="#fff" stroke-width="3"/>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="136.9">Niveau 2, apprentissages</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="11" fill="#E8EEF6" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="156.6">tests, devoirs, observations</tspan></text>
+<circle cx="24.7" cy="146.1" r="12" fill="#fff"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F3A5F" text-anchor="middle" dominant-baseline="central"><tspan x="24.7" y="146.1">2</tspan></text>
+<path d="M19.1 172.7 L320.9 172.7 L340.0 225.9 L0.0 225.9 Z" fill="#1F3A5F" stroke="#fff" stroke-width="3"/>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="190.1">Niveau 1, réactions</tspan></text><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="11" fill="#E8EEF6" text-anchor="middle" dominant-baseline="central"><tspan x="170.0" y="209.8">questionnaire à chaud</tspan></text>
+<circle cx="5.6" cy="199.3" r="12" fill="#fff"/><text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1F3A5F" text-anchor="middle" dominant-baseline="central"><tspan x="5.6" y="199.3">1</tspan></text>
+</g>
+<text font-family="Plus Jakarta Sans, Arial, Liberation Sans, Helvetica, sans-serif" font-size="12" fill="#556070" text-anchor="start" dominant-baseline="central"><tspan x="0.0" y="314.1">Modèle de Kirkpatrick et Kirkpatrick (2006) présenté par la</tspan><tspan x="0.0" y="329.7">FAO (p. 119-120).</tspan></text>
+</g></svg>
