@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audragogie — boîte à outils de l'ingénierie pédagogique</title>
+  <meta name="claude:search" content="Site de boîte à outils pour l'ingénierie pédagogique. On y cherche des auteurs, concepts et outils classés selon les 12 phases d'un projet de formation, avec filtres, fiches, gabarits et un parcours à cocher. Charte bleu nuit, sarcelle et ocre, badges de fiabilité et d'alerte.">
+  <meta name="description" content="Auteurs, concepts et outils de l'ingénierie pédagogique, classés selon les 12 phases d'un projet de formation, avec leur statut de vérification.">
+  <meta name="theme-color" content="#1F3A5F">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Audragogie">
+  <meta property="og:title" content="Audragogie — boîte à outils de l'ingénierie pédagogique">
+  <meta property="og:description" content="Auteurs, concepts et outils de l'ingénierie pédagogique, classés selon les 12 phases d'un projet de formation, avec leur statut de vérification.">
+  <meta property="og:url" content="https://audreybrun-bit.github.io/audragogie/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/audragogie.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="entete-interieur">
+      <p class="logo">
+        <a href="#/"><span class="logo-marque" aria-hidden="true">Au</span><span><span class="logo-nom">Audragogie</span><span class="logo-role">Boîte à outils de l'ingénierie pédagogique</span></span></a>
+      </p>
+      <button type="button" class="bouton-menu" id="bouton-menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+      <nav aria-label="Navigation principale" class="nav-principale">
+        <ul class="menu" id="menu-principal">
+          <li><a href="#/" data-menu="accueil">Accueil</a></li>
+          <li><a href="#/recherche/auteurs" data-menu="recherche">Recherche</a></li>
+          <li><a href="#/outils" data-menu="outils">Boîte à outils</a></li>
+          <li><a href="#/parcours" data-menu="parcours">Parcours projet</a></li>
+          <li><a href="#/a-completer" data-menu="a-completer">À compléter</a></li>
+          <li><a href="#/a-propos" data-menu="a-propos">À propos</a></li>
+        </ul>
+      </nav>
+      <form class="recherche-globale" role="search" id="form-recherche-globale">
+        <label for="q-globale">Rechercher un auteur, un concept ou un outil</label>
+        <div class="ligne">
+          <input type="search" id="q-globale" name="q" autocomplete="off">
+          <button type="submit">Rechercher</button>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <p>Chargement des données…</p>
+    <noscript><p>Ce site a besoin de JavaScript pour afficher les fiches. Les données brutes restent lisibles dans le dossier <a href="data/">data</a>.</p></noscript>
+  </main>
+
+  <footer class="pied">
+    <div class="pied-interieur">
+      <div>
+        <p class="pied-nom">Audragogie</p>
+        <p>Les auteurs, concepts et outils du Master 2 Ingénierie pédagogique multimodale, reliés aux 12 phases d'un projet de formation.</p>
+        <p id="pied-donnees"></p>
+      </div>
+      <div>
+        <h2>Le site</h2>
+        <ul>
+          <li><a href="#/a-propos">Règles de fiabilité</a></li>
+          <li><a href="#/accessibilite">Accessibilité : non conforme</a></li>
+          <li><a href="#/mentions-legales">Mentions légales</a></li>
+          <li><a href="#/plan-du-site">Plan du site</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Autrice</h2>
+        <ul>
+          <li><a href="https://audreybrun-bit.github.io/">Portfolio d'Audrey Brun</a></li>
+          <li><a href="https://github.com/audreybrun-bit/audragogie">Code source sur GitHub</a></li>
+        </ul>
+      </div>
+      <small>Conçu et développé par Audrey Brun, Master 2 IPM. Les données sont générées depuis la base de recherche, sans saisie à la main.</small>
+    </div>
+  </footer>
+
+  <div id="annonce" class="sr-only" aria-live="polite"></div>
+
+  <!-- Données : copiées dans data/ par scripts/construire_site.py, jamais écrites à la main. -->
+  <script src="data/audragogie-donnees.js"></script>
+  <script src="assets/audragogie.js"></script>
+</body>
+</html>
